@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>التواصل معنا وحجز الصيانة | مركز صيانة الديب فريزر 19580</title>
+    <meta
+      name="description"
+      content="تواصل مع مركز صيانة الديب فريزر المعتمد لحجز زيارة منزلية فورية أو الاستفسار عن الأعطال عبر الخط الساخن 19580 أو واتساب 01289966660."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات مخصصة لنموذج حجز الصيانة وقنوات التواصل -->
+    <style>
+      .contact-booking-section {
+        background: #ffffff;
+      }
+
+      .contact-layout-grid {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 32px;
+        margin-top: 28px;
+        align-items: start;
+      }
+
+      .booking-form-card,
+      .contact-info-panel {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        padding: 28px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      }
+
+      .booking-form-card h3,
+      .contact-info-panel h3 {
+        margin-top: 0;
+        margin-bottom: 10px;
+        font-size: 1.3rem;
+        font-weight: 800;
+        color: #0f172a;
+      }
+
+      .form-sub-note {
+        margin-bottom: 22px;
+        color: #475569;
+        font-size: 0.94rem;
+        line-height: 1.7;
+      }
+
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      .form-group-item {
+        margin-bottom: 16px;
+      }
+
+      .form-group-item label {
+        display: block;
+        margin-bottom: 7px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        color: #0f172a;
+      }
+
+      .form-control-custom {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid #cbd5e1;
+        border-radius: 10px;
+        font-family: "Cairo", sans-serif;
+        font-size: 0.95rem;
+        color: #0f172a;
+        background-color: #f8fafc;
+        box-sizing: border-box;
+        transition: border-color 0.2s ease, background-color 0.2s ease;
+      }
+
+      .form-control-custom:focus {
+        outline: none;
+        border-color: #1d4ed8;
+        background-color: #ffffff;
+      }
+
+      textarea.form-control-custom {
+        min-height: 110px;
+        resize: vertical;
+      }
+
+      .form-submit-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 8px;
+      }
+
+      .contact-detail-box {
+        padding: 16px;
+        border-radius: 12px;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        margin-bottom: 14px;
+      }
+
+      .contact-detail-box:last-child {
+        margin-bottom: 0;
+      }
+
+      .contact-detail-label {
+        display: block;
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: #64748b;
+        margin-bottom: 4px;
+      }
+
+      .contact-detail-value {
+        font-size: 1.05rem;
+        font-weight: 800;
+        color: #0f172a;
+      }
+
+      .contact-detail-value a {
+        color: #1d4ed8;
+        text-decoration: none;
+      }
+
+      @media (max-width: 900px) {
+        .contact-layout-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .form-row-2 {
+          grid-template-columns: 1fr;
+        }
+
+        .booking-form-card,
+        .contact-info-panel {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <!-- اليمين: اللوجو + الشعار المميز والجذاب -->
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- الروابط -->
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta active"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- زرار الهامبرجر بـ 3 span -->
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. الهيدر الأساسي -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <!-- النص على اليمين -->
+        <div class="hero-content">
+          <h1 class="hero-title">
+            تواصل مع <span>مركز صيانة الديب فريزر</span> واحجز زيارتك فوراً
+          </h1>
+          <p class="hero-desc">
+            سجّل طلب الصيانة المنزلية أو استفسر عن عطل الديب فريزر الرأسي
+            والأفقي والنوفروست والإنفرتر عبر الخط الساخن <strong>19580</strong> أو
+            واتساب <strong>01289966660</strong> مع توجيه الفني المختص وتحديد
+            الموعد المناسب لمنزلك.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/201289966660?text=أرغب%20في%20حجز%20زيارة%20صيانة%20ديب%20فريزر%20عبر%20الخط%20الساخن%2019580"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >
+              تواصل فوري عبر واتساب
+            </a>
+            <a href="tel:19580" class="btn btn-outline"
+              >اتصل بالخط الساخن: 19580</a
+            >
+          </div>
+          <div class="hero-features">
+            <div class="h-feat"><span>✓</span> خط ساخن مباشر 19580</div>
+            <div class="h-feat"><span>✓</span> حجز سريع عبر واتساب</div>
+            <div class="h-feat"><span>✓</span> صيانة منزلية وضمان معتمد</div>
+          </div>
+        </div>
+
+        <!-- صورة الديب فريزر على الشمال -->
+        <div class="hero-visual">
+          <div class="freezer-card">
+            <div class="freezer-glow"></div>
+
+            <img
+              src="../assest/6.webp"
+              alt="التواصل مع مركز صيانة الديب فريزر وحجز الزيارات"
+              class="freezer-img"
+            />
+
+            <div class="floating-badge badge-top">
+              <span class="b-icon">📞</span>
+              <div>
+                <strong>حجز فوري</strong>
+                <small>الخط الساخن 19580</small>
+              </div>
+            </div>
+            <div class="floating-badge badge-bottom"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. قسم نظرة عامة على قنوات التواصل -->
+    <section class="about section-padding" id="contact-overview">
+      <div class="container about-grid">
+        <div class="about-stats-box">
+          <div class="stat-card primary-stat">
+            <span class="stat-num">19580</span>
+            <span class="stat-label">الخط الساخن لتسجيل البلاغات</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">24/7</span>
+            <span class="stat-label">استقبال الرسائل والاستفسارات</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">95%</span>
+            <span class="stat-label">من الإصلاحات تتم داخل المنزل</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">01289966660</span>
+            <span class="stat-label">واتساب الدعم الفني والحجز</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-tag">خدمة العملاء والدعم</span>
+          <h2 class="section-title">
+            كيف يتم تنظيم طلب الصيانة بعد التواصل معنا؟
+          </h2>
+          <p>
+            نحرص على تسهيل خطوات الحجز وتقليل وقت الانتظار من خلال جمع
+            البيانات الأساسية للجهاز ونوع العطل والمنطقة مسبقاً، ليتوجه إليك
+            الفني المناسب بالأدوات وقطع الغيار الملائمة.
+          </p>
+          <ul class="about-list">
+            <li>
+              <strong>تحديد العطل والموديل بدقة:</strong> معرفة نوع الديب فريزر
+              (رأسي أو أفقي / نوفروست أو ديفروست) والمشكلة الظاهرة.
+            </li>
+            <li>
+              <strong>تنسيق موعد الزيارة:</strong> الاتفاق على وقت مناسب داخل
+              المنزل مع توضيح خطوات الفحص والتكلفة قبل البدء.
+            </li>
+          </ul>
+          <div class="brands-strip">
+            <span>انتقل سريعاً إلى:</span>
+            <div class="brands-tags">
+              <a
+                href="#booking-form-section"
+                style="text-decoration: none; color: inherit"
+                ><span>نموذج الحجز</span></a
+              >
+              <a
+                href="#contact-channels"
+                style="text-decoration: none; color: inherit"
+                ><span>طرق التواصل</span></a
+              >
+              <a
+                href="#booking-steps"
+                style="text-decoration: none; color: inherit"
+                ><span>خطوات الخدمة</span></a
+              >
+              <a
+                href="#faq"
+                style="text-decoration: none; color: inherit"
+                ><span>الأسئلة الشائعة</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. قسم نموذج حجز الصيانة وبيانات التواصل -->
+    <section
+      class="section-padding bg-light contact-booking-section"
+      id="booking-form-section"
+    >
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">حجز زيارة فنية</span>
+          <h2 class="section-title">
+            احجز صيانة الديب فريزر أو أرسل استفسارك الآن
+          </h2>
+          <p class="section-sub">
+            املأ البيانات التالية لإرسال تفاصيل العطل مباشرة عبر واتساب أو
+            الاتصال بالخط الساخن 19580
+          </p>
+        </div>
+
+        <div class="contact-layout-grid">
+          <div class="booking-form-card">
+            <h3>نموذج طلب صيانة منزلية</h3>
+            <p class="form-sub-note">
+              عند إرسال النموذج سيتم تجهيز رسالة تفصيلية ببياناتك وفتح واتساب
+              مباشرة على الرقم <strong>01289966660</strong>، أو يمكنك الاتصال
+              فوراً على <strong>19580</strong>.
+            </p>
+
+            <form id="maintenanceBookingForm">
+              <div class="form-row-2">
+                <div class="form-group-item">
+                  <label for="clientName">الاسم بالكامل</label>
+                  <input
+                    type="text"
+                    id="clientName"
+                    class="form-control-custom"
+                    placeholder="اكتب اسمك"
+                    required
+                  />
+                </div>
+
+                <div class="form-group-item">
+                  <label for="clientPhone">رقم الهاتف</label>
+                  <input
+                    type="tel"
+                    id="clientPhone"
+                    class="form-control-custom"
+                    placeholder="01xxxxxxxxx"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group-item">
+                  <label for="clientGov">المحافظة والمنطقة</label>
+                  <input
+                    type="text"
+                    id="clientGov"
+                    class="form-control-custom"
+                    placeholder="مثال: الغربية - طنطا / القاهرة - مدينة نصر"
+                    required
+                  />
+                </div>
+
+                <div class="form-group-item">
+                  <label for="freezerBrand">ماركة الديب فريزر</label>
+                  <select id="freezerBrand" class="form-control-custom">
+                    <option value="كريازي">كريازي</option>
+                    <option value="توشيبا">توشيبا</option>
+                    <option value="فريش">فريش</option>
+                    <option value="الكتروستار">الكتروستار</option>
+                    <option value="إل جي">إل جي</option>
+                    <option value="سامسونج">سامسونج</option>
+                    <option value="بيكو">بيكو</option>
+                    <option value="ألاسكا">ألاسكا</option>
+                    <option value="وايت ويل">وايت ويل</option>
+                    <option value="وايت بوينت">وايت بوينت</option>
+                    <option value="ماركة أخرى">ماركة أخرى</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group-item">
+                <label for="freezerType">نوع الجهاز</label>
+                <select id="freezerType" class="form-control-custom">
+                  <option value="ديب فريزر رأسي نوفروست">
+                    ديب فريزر رأسي نوفروست
+                  </option>
+                  <option value="ديب فريزر أفقي / صندوقي">
+                    ديب فريزر أفقي / صندوقي
+                  </option>
+                  <option value="ديب فريزر إنفرتر / ديجيتال">
+                    ديب فريزر إنفرتر / ديجيتال
+                  </option>
+                  <option value="ديب فريزر عادي / ديفروست">
+                    ديب فريزر عادي / ديفروست
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-group-item">
+                <label for="faultDetails">وصف العطل أو كود الخطأ</label>
+                <textarea
+                  id="faultDetails"
+                  class="form-control-custom"
+                  placeholder="مثال: ضعف التجميد، تراكم ثلج، الموتور لا يعمل، تسريب مياه، أو كود ظاهر على الشاشة..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary">
+                  إرسال الطلب عبر واتساب
+                </button>
+                <a href="tel:19580" class="btn btn-outline">
+                  اتصال مباشر: 19580
+                </a>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact-info-panel" id="contact-channels">
+            <h3>قنوات التواصل المباشرة</h3>
+            <p class="form-sub-note">
+              اختر الوسيلة الأسرع للتواصل مع فريق الدعم الفني وحجز مواعيد
+              الصيانة المنزلية.
+            </p>
+
+            <div class="contact-detail-box">
+              <span class="contact-detail-label">الخط الساخن الموحد</span>
+              <div class="contact-detail-value">
+                <a href="tel:19580">19580</a>
+              </div>
+            </div>
+
+            <div class="contact-detail-box">
+              <span class="contact-detail-label">واتساب خدمة العملاء والحجز</span>
+              <div class="contact-detail-value">
+                <a
+                  href="https://wa.me/201289966660"
+                  target="_blank"
+                  rel="noopener"
+                  >01289966660</a
+                >
+              </div>
+            </div>
+
+            <div class="contact-detail-box">
+              <span class="contact-detail-label">نطاق الخدمة</span>
+              <div class="contact-detail-value">
+                صيانة منزلية في المحافظات والمناطق المغطاة
+              </div>
+            </div>
+
+            <div class="contact-detail-box">
+              <span class="contact-detail-label">الأجهزة المشمولة</span>
+              <div class="contact-detail-value">
+                ديب فريزر رأسي، أفقي، نوفروست، وإنفرتر
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. خطوات التواصل والخدمة -->
+    <section class="services section-padding" id="booking-steps">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">آلية العمل</span>
+          <h2 class="section-title">
+            خطوات بسيطة من لحظة التواصل حتى إتمام الصيانة
+          </h2>
+          <p class="section-sub">
+            نعمل بنظام واضح يضمن سرعة الاستجابة ودقة التشخيص داخل منزلك
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card service-card">
+            <div class="card-icon">📞</div>
+            <h3>1. التواصل وتحديد العطل</h3>
+            <p>
+              اتصل على <strong>19580</strong> أو راسلنا عبر واتساب
+              <strong>01289966660</strong> مع توضيح ماركة الجهاز ونوعه والعطل
+              الظاهر.
+            </p>
+            <a
+              href="tel:19580"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اتصل الآن 19580 ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🗓️</div>
+            <h3>2. تأكيد موعد الزيارة</h3>
+            <p>
+              يتم تنسيق الموعد المناسب لوقتك وتوجيه الفني المختص إلى عنوانك
+              لتفقد الديب فريزر بدقة.
+            </p>
+            <a
+              href="#booking-form-section"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              حجز موعد ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🔍</div>
+            <h3>3. الفحص وتوضيح التكلفة</h3>
+            <p>
+              يفحص الفني دائرة التبريد، الموتور، الحساسات، أو الكارتة ويوضح
+              سبب العطل والإصلاح المطلوب قبل التنفيذ.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تصفح موسوعة الأعطال ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">✅</div>
+            <h3>4. الإصلاح والضمان</h3>
+            <p>
+              يتم تنفيذ الإصلاح داخل المنزل في أغلب الحالات واختبار كفاءة
+              التجميد مع ضمان معتمد على الخدمة.
+            </p>
+            <a
+              href="../خدمتنا/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تعرف على خدماتنا ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. الأسئلة الشائعة حول التواصل والحجز -->
+    <section class="faults section-padding bg-light" id="faq">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">أسئلة شائعة</span>
+          <h2 class="section-title">
+            الأسئلة الأكثر شيوعاً حول التواصل والحجز 19580
+          </h2>
+          <p class="section-sub">
+            إجابات سريعة حول مواعيد الزيارات، الفحص المنزلي، وطرق التواصل
+          </p>
+        </div>
+
+        <div class="faults-accordion" id="faqList">
+          <div class="fault-item active">
+            <button class="fault-question">
+              <span>ما أسرع طريقة لحجز صيانة فورية للديب فريزر؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                يمكنك الاتصال مباشرة على الخط الساخن <strong>19580</strong> أو
+                إرسال رسالة عبر واتساب <strong>01289966660</strong> متضمنة
+                المحافظة والمنطقة ونوع العطل لتسجيل طلبك فوراً.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>هل تتم الصيانة داخل المنزل أم يلزم نقل الجهاز؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                تُجرى أغلب أعمال الفحص والإصلاح داخل المنزل أمام العميل دون
+                حاجة لنقل الديب فريزر إلى ورشة خارجية.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>هل يمكن الاستفسار عن عطل أو كود خطأ قبل حجز الزيارة؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                نعم، يمكنك التواصل عبر واتساب <strong>01289966660</strong> أو
+                الخط الساخن <strong>19580</strong> وشرح الأعراض أو الكود الظاهر
+                للحصول على توجيه مبدئي وحجز الزيارة عند الحاجة.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>هل يشمل التواصل جميع ماركات وأنواع الديب فريزر؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                نعم، نستقبل طلبات الصيانة لمختلف ماركات الديب فريزر الرأسي
+                والأفقي والنوفروست والإنفرتر والعادي.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="https://wa.me/201289966660"
+        target="_blank"
+        rel="noopener"
+        class="float-btn whatsapp-btn"
+        aria-label="تواصل عبر واتساب"
+      >
+        <span class="float-icon">💬</span>
+        <div class="float-text">
+          <small>خدمة العملاء</small>
+          <strong>واتساب</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- 7. الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع ماركات الديب فريزر بالمنزل بأحدث التقنيات
+            وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+
+    <!-- تجهيز رسالة الحجز وإرسالها عبر واتساب -->
+    <script>
+      (function () {
+        var bookingForm = document.getElementById("maintenanceBookingForm");
+        if (!bookingForm) return;
+
+        bookingForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          var clientName = document.getElementById("clientName").value.trim();
+          var clientPhone = document.getElementById("clientPhone").value.trim();
+          var clientGov = document.getElementById("clientGov").value.trim();
+          var freezerBrand = document.getElementById("freezerBrand").value;
+          var freezerType = document.getElementById("freezerType").value;
+          var faultDetails = document.getElementById("faultDetails").value.trim();
+
+          var messageText =
+            "طلب صيانة ديب فريزر (الخط الساخن 19580)\n" +
+            "الاسم: " + clientName + "\n" +
+            "الهاتف: " + clientPhone + "\n" +
+            "العنوان / المنطقة: " + clientGov + "\n" +
+            "الماركة: " + freezerBrand + "\n" +
+            "نوع الجهاز: " + freezerType + "\n" +
+            "تفاصيل العطل: " + faultDetails;
+
+          var whatsappUrl =
+            "https://wa.me/201289966660?text=" + encodeURIComponent(messageText);
+
+          window.open(whatsappUrl, "_blank", "noopener");
+        });
+      })();
+    </script>
+  </body>
+</html>

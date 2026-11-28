@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>موسوعة أعطال الديب فريزر | مركز الصيانة المعتمد 19580</title>
+    <meta
+      name="description"
+      content="موسوعة شاملة لتشخيص أعطال الديب فريزر الرأسي والأفقي والنوفروست والإنفرتر، جداول الأعطال وأكواد الأعطال وحلولها عبر الخط الساخن 19580."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات مخصصة لجداول الأعطال وأكواد الأعطال -->
+    <style>
+      .encyclopedia-table-wrap {
+        width: 100%;
+        overflow-x: auto;
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+        border: 1px solid #e2e8f0;
+        margin-top: 24px;
+      }
+
+      .encyclopedia-table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 720px;
+        text-align: right;
+      }
+
+      .encyclopedia-table thead {
+        background: #0f172a;
+        color: #ffffff;
+      }
+
+      .encyclopedia-table th {
+        padding: 16px 18px;
+        font-weight: 800;
+        font-size: 0.95rem;
+        border-bottom: 2px solid #1e293b;
+        white-space: nowrap;
+      }
+
+      .encyclopedia-table td {
+        padding: 15px 18px;
+        border-bottom: 1px solid #e2e8f0;
+        color: #1e293b;
+        font-size: 0.92rem;
+        line-height: 1.7;
+        vertical-align: top;
+      }
+
+      .encyclopedia-table tbody tr:hover {
+        background-color: #f8fafc;
+      }
+
+      .encyclopedia-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .error-code-badge {
+        display: inline-block;
+        background: #eff6ff;
+        color: #1d4ed8;
+        border: 1px solid #bfdbfe;
+        font-weight: 800;
+        padding: 4px 10px;
+        border-radius: 8px;
+        font-family: monospace, sans-serif;
+        font-size: 0.95rem;
+        direction: ltr;
+      }
+
+      .severity-tag {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 700;
+      }
+
+      .severity-high {
+        background: #fef2f2;
+        color: #b91c1c;
+      }
+
+      .severity-medium {
+        background: #fffbeb;
+        color: #b45309;
+      }
+
+      .severity-low {
+        background: #f0fdf4;
+        color: #15803d;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <!-- اليمين: اللوجو + الشعار المميز والجذاب -->
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- الروابط -->
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- زرار الهامبرجر بـ 3 span -->
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. الهيدر الأساسي -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <!-- النص على اليمين -->
+        <div class="hero-content">
+          <h1 class="hero-title">
+            موسوعة <span>أعطال الديب فريزر</span> وجداول الأكواد والحلول
+          </h1>
+          <p class="hero-desc">
+            مرجع فني متكامل يساعدك على تحديد سبب العطل بدقة في الديب فريزر
+            الرأسي والأفقي والنوفروست والإنفرتر، مع جداول مفصلة للأعطال
+            الشائعة وأكواد الأعطال الرقمية وطرق الحل المعتمدة عبر الخط
+            الساخن 19580.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/201289966660?text=لدي%20عطل%20أو%20كود%20خطأ%20في%20الديب%20فريزر%20وأرغب%20في%20المساعدة"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >
+              أبلغ عن عطل عبر واتساب
+            </a>
+            <a href="tel:19580" class="btn btn-outline"
+              >اتصل بالخط الساخن: 19580</a
+            >
+          </div>
+          <div class="hero-features">
+            <div class="h-feat"><span>✓</span> جداول أعطال وحلول فورية</div>
+            <div class="h-feat"><span>✓</span> دليل أكواد الأعطال الرقمية</div>
+            <div class="h-feat"><span>✓</span> دعم فني فوري 19580</div>
+          </div>
+        </div>
+
+        <!-- صورة الديب فريزر على الشمال -->
+        <div class="hero-visual">
+          <div class="freezer-card">
+            <div class="freezer-glow"></div>
+
+            <img
+              src="../assest/7.webp"
+              alt="موسوعة أعطال الديب فريزر وتشخيص الأعطال"
+              class="freezer-img"
+            />
+
+            <div class="floating-badge badge-top">
+              <span class="b-icon">🛠️</span>
+              <div>
+                <strong>أكواد وحلول</strong>
+                <small>تشخيص دقيق للأعطال</small>
+              </div>
+            </div>
+            <div class="floating-badge badge-bottom"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. قسم نظرة عامة وتصنيف الأعطال -->
+    <section class="about section-padding" id="faults-overview">
+      <div class="container about-grid">
+        <div class="about-stats-box">
+          <div class="stat-card primary-stat">
+            <span class="stat-num">+16</span>
+            <span class="stat-label">عطل شائع ومفصل في الموسوعة</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">12</span>
+            <span class="stat-label">كود عطل رقمي وحلوله العملية</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">95%</span>
+            <span class="stat-label">من الأعطال تُعالج بالمنزل</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">19580</span>
+            <span class="stat-label">خط ساخن لتسجيل بلاغات الأعطال</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-tag">دليل الأعطال</span>
+          <h2 class="section-title">
+            كيف تستخدم موسوعة الأعطال وجداول الأكواد؟
+          </h2>
+          <p>
+            جمعنا في هذه الصفحة بطاقات الأعطال الشائعة إلى جانب جدول شامل
+            للأعطال وأسبابها وحلولها، وجدول خاص بأكواد الأعطال التي تظهر على
+            شاشات الديب فريزر الديجيتال والإنفرتر لتسهيل التشخيص قبل وصول
+            الفني.
+          </p>
+          <ul class="about-list">
+            <li>
+              <strong>تحديد مبكر للمشكلة:</strong> معرفة الجزء المتأثر مثل
+              الثرموستات، السخان، الحساس، الفريون، أو الكارتة.
+            </li>
+            <li>
+              <strong>تجنب تفاقم التلف:</strong> إرشادات سريعة لتقليل الخسائر
+              لحين وصول فني الصيانة المختص إلى منزلك.
+            </li>
+          </ul>
+          <div class="brands-strip">
+            <span>انتقل سريعاً إلى القسم:</span>
+            <div class="brands-tags">
+              <a
+                href="#faults-cooling"
+                style="text-decoration: none; color: inherit"
+                ><span>أعطال التبريد</span></a
+              >
+              <a
+                href="#faults-motor"
+                style="text-decoration: none; color: inherit"
+                ><span>الموتور والكهرباء</span></a
+              >
+              <a
+                href="#faults-table"
+                style="text-decoration: none; color: inherit"
+                ><span>جدول الأعطال</span></a
+              >
+              <a
+                href="#error-codes-table"
+                style="text-decoration: none; color: inherit"
+                ><span>جدول أكواد الأعطال</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. القسم الأول: أعطال التبريد وتراكم الثلج -->
+    <section class="services section-padding bg-light" id="faults-cooling">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الأول • التبريد والثلج</span>
+          <h2 class="section-title">
+            أعطال ضعف التجميد وتراكم الثلج وذوبان الطعام
+          </h2>
+          <p class="section-sub">
+            تشخيص المشكلات المرتبطة بانخفاض كفاءة التجميد أو انسداد المجاري
+            الهوائية بالثلج
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card service-card">
+            <div class="card-icon">❄️</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/ضعف-التجميد-وعدم-تجميد-الطعام/"
+                style="text-decoration: none; color: inherit"
+                >عطل ضعف التجميد وعدم تجميد الطعام</a
+              >
+            </h3>
+            <p>
+              يحدث نتيجة نقص أو تسريب الفريون، ضعف كفاءة الكباس، خلل في
+              الثرموستات أو الحساس، أو انسداد الفلتر والكابلري.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/ضعف-التجميد-وعدم-تجميد-الطعام/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🧊</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/تراكم-الثلج-بكثافة-داخل-الفريزر/"
+                style="text-decoration: none; color: inherit"
+                >عطل تراكم الثلج بكثافة داخل الديب فريزر</a
+              >
+            </h3>
+            <p>
+              يرتبط بتلف سخان الإذابة، الثرموديسك، أو التايمر في النوفروست، أو
+              دخول هواء رطب باستمرار بسبب ضعف جوان الباب.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/تراكم-الثلج-بكثافة-داخل-الفريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🌡️</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/تجميد-الادراج-العليا-وضعف-السفلية/"
+                style="text-decoration: none; color: inherit"
+                >تجميد الأدراج العلوية وضعف التبريد في السفلية</a
+              >
+            </h3>
+            <p>
+              غالباً ينتج عن تراكم الثلج حول المبخر أو ضعف مروحة توزيع الهواء
+              البارد أو سد فتحات التهوية الداخلية بالعبوات.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/تجميد-الادراج-العليا-وضعف-السفلية/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">📉</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/ذوبان-الطعام-مفاجئا-رغم-تشغيل-الجهاز/"
+                style="text-decoration: none; color: inherit"
+                >ذوبان الطعام فجأة رغم إضاءة الجهاز</a
+              >
+            </h3>
+            <p>
+              قد تعمل اللمبات أو المروحة بينما يكون الكباس متوقفاً بسبب
+              الأوفرلود أو الريليه أو عطل في الكارتة الإلكترونية.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/ذوبان-الطعام-مفاجئا-رغم-تشغيل-الجهاز/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. القسم الثاني: أعطال الموتور والكهرباء والكارتة -->
+    <section class="services section-padding" id="faults-motor">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الثاني • الموتور والكهرباء</span>
+          <h2 class="section-title">
+            أعطال توقف الموتور، استمرار التشغيل، والكارتة الإلكترونية
+          </h2>
+          <p class="section-sub">
+            فحص مشكلات بدء التشغيل، فصل الموتور، وتأثر الدوائر الكهربائية
+            بالجهد
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card service-card">
+            <div class="card-icon">🔌</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/توقف-موتور-الديب-فريزر-نهائيا/"
+                style="text-decoration: none; color: inherit"
+                >عطل توقف موتور الديب فريزر عن العمل</a
+              >
+            </h3>
+            <p>
+              الأسباب الشائعة تشمل تلف الريليه أو الأوفرلود، انقطاع التيار أو
+              ضعف الجهد، تلف الثرموستات أو الكارتة، أو احتراق ملفات الكباس.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/توقف-موتور-الديب-فريزر-نهائيا/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🔄</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/عمل-الموتور-باستمرار-دون-فصل/"
+                style="text-decoration: none; color: inherit"
+                >عطل عمل الموتور باستمرار دون فصل</a
+              >
+            </h3>
+            <p>
+              يحدث بسبب تلف حساس الحرارة أو الثرموستات، تسريب غاز التبريد، عدم
+              إحكام غلق الباب، أو تراكم الأتربة على المكثف.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/عمل-الموتور-باستمرار-دون-فصل/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">⚡</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/فصل-الكهرباء-او-ضرب-الفيوز-عند-التشغيل/"
+                style="text-decoration: none; color: inherit"
+                >فصل الكهرباء أو ضرب القاطع عند التشغيل</a
+              >
+            </h3>
+            <p>
+              غالباً يشير إلى قفلة كهربائية في سخان الإذابة، الموتور، مجموعة
+              التشغيل، أو رطوبة وصلت إلى التوصيلات الكهربائية.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/فصل-الكهرباء-او-ضرب-الفيوز-عند-التشغيل/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🖥️</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/اعطال-الكارتة-الالكترونية-والشاشة/"
+                style="text-decoration: none; color: inherit"
+                >أعطال الكارتة الإلكترونية ولوحة التحكم</a
+              >
+            </h3>
+            <p>
+              تظهر في صورة عدم استجابة الأزرار، وميض الشاشة، أو عدم إرسال
+              إشارة التشغيل للموتور والمروحة، وغالباً تنتج عن تذبذب الجهد.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/اعطال-الكارتة-الالكترونية-والشاشة/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. القسم الثالث: أعطال المياه، الصرف، والباب -->
+    <section class="services section-padding bg-light" id="faults-water-door">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الثالث • المياه والباب</span>
+          <h2 class="section-title">
+            أعطال تسريب المياه، انسداد الصرف، وكاوتش الباب
+          </h2>
+          <p class="section-sub">
+            معالجة تسربات الماء الداخلية أو الخارجية ومشكلات عزل الباب والهواء
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card service-card">
+            <div class="card-icon">💧</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/تسريب-المياه-من-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >عطل تسريب المياه أسفل أو داخل الفريزر</a
+              >
+            </h3>
+            <p>
+              ينتج غالباً عن انسداد فتحة أو خرطوم الصرف بالثلج أو الشوائب، أو
+              خروج حوض الصرف الخلفي عن مكانه أو تشققه.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/تسريب-المياه-من-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🚪</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/تلف-كاوتش-باب-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >عطل تلف أو ارتخاء كاوتش باب الفريزر</a
+              >
+            </h3>
+            <p>
+              يؤدي إلى تسرب الهواء البارد وتكون شبورة أو ثلج كثيف حول الباب،
+              ويحتاج إلى فحص المغناطيس أو استبدال الجوان.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/تلف-كاوتش-باب-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🔩</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/ثقل-فتح-الباب-او-ميل-المفصلات/"
+                style="text-decoration: none; color: inherit"
+                >ثقل فتح الباب أو ميل المفصلات</a
+              >
+            </h3>
+            <p>
+              قد يكون طبيعياً بسبب تفريغ الهواء بعد الغلق، أو ناتجاً عن ميل
+              في مفصلات الباب أو عدم استواء أرجل الجهاز على الأرض.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/ثقل-فتح-الباب-او-ميل-المفصلات/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🌫️</div>
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/تكثف-البخار-والرطوبة-على-الجسم/"
+                style="text-decoration: none; color: inherit"
+                >تكثف الرطوبة أو السخونة على الجوانب</a
+              >
+            </h3>
+            <p>
+              سخونة الجوانب الخفيفة طبيعية أثناء التبريد، لكن الرطوبة العالية
+              أو الحرارة الزائدة قد تدل على ضعف العزل أو سوء التهوية.
+            </p>
+            <a
+              href="../موسوعة-الاعطال/تكثف-البخار-والرطوبة-على-الجسم/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              تشخيص العطل والحلول ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. القسم الرابع: أعطال الأصوات، الروائح، ولمبات الإنذار -->
+    <section class="governorates section-padding" id="faults-noise-alerts">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الرابع • الأصوات والإنذار</span>
+          <h2 class="section-title">
+            أعطال الأصوات العالية، لمبات الإنذار، والروائح
+          </h2>
+          <p class="section-sub">
+            إشارات تحذيرية مبكرة تساعدك على اكتشاف الخلل قبل توقف الجهاز
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/صوت-عالي-او-اهتزاز-في-الفريزر/"
+                style="text-decoration: none; color: inherit"
+                >صوت عالي أو اهتزاز في الديب فريزر</a
+              >
+            </h3>
+            <p>
+              قد يكون سببه احتكاك ريش المروحة بالثلج، ارتخاء قواعد الموتور، أو
+              عدم استواء أرضية الجهاز.
+            </p>
+            <div class="gov-meta">✓ فحص ميكانيكي وفني</div>
+            <a
+              href="../موسوعة-الاعطال/صوت-عالي-او-اهتزاز-في-الفريزر/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              تفاصيل العطل ←
+            </a>
+          </div>
+
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/اضاءة-لمبة-الانذار-او-صفارة-التنبيه/"
+                style="text-decoration: none; color: inherit"
+                >إضاءة لمبة الإنذار أو صوت التنبيه</a
+              >
+            </h3>
+            <p>
+              ينبه عادة إلى ارتفاع درجة الحرارة الداخلية أو ترك الباب مفتوحاً
+              أو عطل في حساس الحرارة.
+            </p>
+            <div class="gov-meta">✓ مؤشر تحذير حراري</div>
+            <a
+              href="../موسوعة-الاعطال/اضاءة-لمبة-الانذار-او-صفارة-التنبيه/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              تفاصيل العطل ←
+            </a>
+          </div>
+
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/ظهور-رائحة-احتراق-او-سخونة-فيشة/"
+                style="text-decoration: none; color: inherit"
+                >ظهور رائحة احتراق أو سخونة الفيشة</a
+              >
+            </h3>
+            <p>
+              يتطلب فصل الكهرباء فوراً والاتصال بالصيانة لتفقد مجموعة
+              التشغيل أو الكابل أو الفيشة.
+            </p>
+            <div class="gov-meta">✓ تنبيه سلامة فوري</div>
+            <a
+              href="../موسوعة-الاعطال/ظهور-رائحة-احتراق-او-سخونة-فيشة/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              تفاصيل العطل ←
+            </a>
+          </div>
+
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../موسوعة-الاعطال/ظهور-روائح-كريهة-داخل-الفريزر/"
+                style="text-decoration: none; color: inherit"
+                >ظهور روائح غير مرغوبة داخل الفريزر</a
+              >
+            </h3>
+            <p>
+              قد تنتج عن بقايا متسربة في مجرى الصرف أو أطعمة غير مغلفة جيداً
+              أو ذوبان جزئي سابق.
+            </p>
+            <div class="gov-meta">✓ نظافة وفحص صرف</div>
+            <a
+              href="../موسوعة-الاعطال/ظهور-روائح-كريهة-داخل-الفريزر/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              تفاصيل العطل ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. جدول الأعطال الشائعة وأسبابها وحلولها -->
+    <section class="about section-padding bg-light" id="faults-table">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">جدول مرجعي • الأعطال والحلول</span>
+          <h2 class="section-title">
+            جدول أعطال الديب فريزر وأسبابها وطريقة الحل
+          </h2>
+          <p class="section-sub">
+            ملخص عملي لأكثر الأعطال انتشاراً في الديب فريزر الرأسي والأفقي
+            والنوفروست
+          </p>
+        </div>
+
+        <div class="encyclopedia-table-wrap">
+          <table class="encyclopedia-table">
+            <thead>
+              <tr>
+                <th>العطل الظاهر</th>
+                <th>السبب الفني المحتمل</th>
+                <th>الحل والإجراء المناسب</th>
+                <th>درجة الأولوية</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ضعف التجميد أو ذوبان الأطعمة</strong></td>
+                <td>
+                  نقص أو تسريب الفريون، خلل في الثرموستات أو حساس الحرارة، أو
+                  ضعف كفاءة الكباس.
+                </td>
+                <td>
+                  فحص دائرة التبريد والضغوط، معالجة التسريب وشحن الفريون
+                  المطابق، أو تغيير الحساس/الثرموستات.
+                </td>
+                <td><span class="severity-tag severity-high">عاجل</span></td>
+              </tr>
+              <tr>
+                <td><strong>تراكم الثلج بكثافة على المبخر</strong></td>
+                <td>
+                  تلف سخان الإذابة، الثرموديسك، أو التايمر، أو تسرب هواء رطب
+                  بسبب كاوتش الباب.
+                </td>
+                <td>
+                  إذابة الثلج بالكامل دون آلات حادة، واختبار واستبدال الجزء
+                  التالف في دائرة الديفروست أو ضبط الجوان.
+                </td>
+                <td><span class="severity-tag severity-medium">متوسط</span></td>
+              </tr>
+              <tr>
+                <td><strong>توقف الموتور تماماً عن العمل</strong></td>
+                <td>
+                  تلف الريليه أو الأوفرلود، ضعف الجهد الكهربائي، عطل الكارتة،
+                  أو تلف ملفات الموتور.
+                </td>
+                <td>
+                  قياس الجهد والفحص الكهربائي لمجموعة التشغيل والكارتة،
+                  واستبدال القطعة التالفة بواسطة فني مختص.
+                </td>
+                <td><span class="severity-tag severity-high">عاجل</span></td>
+              </tr>
+              <tr>
+                <td><strong>عمل الموتور باستمرار دون فصل</strong></td>
+                <td>
+                  تلف حساس الحرارة أو الثرموستات، تسريب غاز، انسداد المكثف
+                  بالأتربة، أو فتح الباب المتكرر.
+                </td>
+                <td>
+                  تنظيف شبكة التهوية الخلفية، فحص إحكام الباب، ومعايرة أو
+                  تغيير منظم الحرارة والحساس.
+                </td>
+                <td><span class="severity-tag severity-medium">متوسط</span></td>
+              </tr>
+              <tr>
+                <td><strong>تسريب المياه أسفل أو داخل الجهاز</strong></td>
+                <td>
+                  انسداد فتحة أو خرطوم الصرف بالثلج أو الشوائب، أو ميل حوض
+                  تجميع المياه الخلفي.
+                </td>
+                <td>
+                  تسليك مجرى الصرف وتنظيفه جيداً، والتأكد من استواء الجهاز
+                  وثبات حوض الصرف في مكانه.
+                </td>
+                <td><span class="severity-tag severity-low">تنبيه</span></td>
+              </tr>
+              <tr>
+                <td><strong>صوت عالي أو اهتزاز مزعج</strong></td>
+                <td>
+                  احتكاك مروحة التوزيع بطبقة ثلج، ارتخاء مسامير الموتور، أو
+                  عدم استواء الأرجل.
+                </td>
+                <td>
+                  ضبط أرجل الديب فريزر على أرضية مستوية، وفحص ريش المروحة
+                  وقواعد الموتور وتثبيتها.
+                </td>
+                <td><span class="severity-tag severity-medium">متوسط</span></td>
+              </tr>
+              <tr>
+                <td><strong>رائحة احتراق أو فصل القاطع الكهربائي</strong></td>
+                <td>
+                  قفلة كهربائية في سخان الإذابة أو مجموعة التشغيل أو الكابل أو
+                  سخونة الفيشة.
+                </td>
+                <td>
+                  فصل التيار الكهربائي فوراً وعدم إعادة التشغيل، والاتصال بالخط
+                  الساخن 19580 للفحص الآمن.
+                </td>
+                <td><span class="severity-tag severity-high">خطر فوري</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. جدول أكواد الأعطال الشائعة وحلولها -->
+    <section class="about section-padding" id="error-codes-table">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">جدول مرجعي • شاشات الديجيتال والإنفرتر</span>
+          <h2 class="section-title">
+            جدول أكواد أعطال الديب فريزر ومعناها وحلها
+          </h2>
+          <p class="section-sub">
+            دليل سريع لأكواد الخطأ المتداولة في الموديلات الرقمية والإنفرتر
+            (قد تختلف الرموز قليلاً حسب الماركة والموديل)
+          </p>
+        </div>
+
+        <div class="encyclopedia-table-wrap">
+          <table class="encyclopedia-table">
+            <thead>
+              <tr>
+                <th>كود العطل</th>
+                <th>معنى الكود والجزء المتأثر</th>
+                <th>الحل الفني المقترح</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="error-code-badge">E1 / dS / rS</span></td>
+                <td>
+                  عطل أو قراءة غير صحيحة في <strong>حساس حرارة الفريزر</strong>
+                  أو دائرة الاستشعار الداخلية.
+                </td>
+                <td>
+                  فحص توصيلات الحساس والتأكد من عدم وجود رطوبة أو قطع،
+                  واستبدال الحساس التالف إذا لزم الأمر.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="error-code-badge">E2 / dF / Fd</span></td>
+                <td>
+                  مشكلة في <strong>حساس أو دائرة إذابة الثلج (Defrost)</strong>
+                  أو تراكم ثلج يعيق الإذابة.
+                </td>
+                <td>
+                  إذابة الثلج بالكامل، وفحص سخان الإذابة وحساس الديفروست
+                  والفيوز الحراري والكارتة.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="error-code-badge">E3 / E4</span></td>
+                <td>
+                  ارتفاع غير طبيعي في درجة الحرارة أو خلل في <strong>حساس
+                  البيئة / حساس إضافي</strong>.
+                </td>
+                <td>
+                  التأكد من غلق الباب بإحكام وسلامة التهوية، وفحص حساس
+                  الحرارة ذي الصلة بالكود.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="error-code-badge">E5 / CF</span></td>
+                <td>
+                  خلل في <strong>مروحة التوزيع أو مروحة التبريد</strong> أو عدم
+                  وصول إشارة دوران المروحة للكارتة.
+                </td>
+                <td>
+                  التأكد من عدم إعاقة المروحة بالثلج، وفحص موتور المروحة
+                  والتوصيلات والكارتة.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="error-code-badge">E6 / Comm</span></td>
+                <td>
+                  انقطاع أو ضعف الاتصال بين <strong>الكارتة الرئيسية وكارتة
+                  الإنفرتر أو لوحة العرض</strong>.
+                </td>
+                <td>
+                  فصل الكهرباء لعدة دقائق ثم إعادة التشغيل، وفحص كابلات الربط
+                  ودوائر الاتصال على الكارتة.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="error-code-badge">E7 / H</span></td>
+                <td>
+                  تنبيه <strong>ارتفاع حرارة الفريزر (High Temp)</strong> أو
+                  انقطاع التبريد لفترة طويلة.
+                </td>
+                <td>
+                  مراجعة غلق الباب وكمية الطعام الساخن المضاف، وفحص دائرة
+                  التبريد والكباس في حال استمرار الكود.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="error-code-badge">E8 / L</span></td>
+                <td>
+                  مشكلة في <strong>جهد الكهرباء (منخفض أو مرتفع)</strong> أو خلل
+                  في دوائر الحماية والإنفرتر.
+                </td>
+                <td>
+                  قياس الجهد الكهربائي واستخدام منظم جهد مناسب، وفحص كارتة
+                  التحكم أو الإنفرتر.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="error-code-badge">dO / dr</span></td>
+                <td>
+                  تنبيه <strong>فتح الباب</strong> لفترة طويلة أو عدم إحكام إغلاق
+                  باب الديب فريزر.
+                </td>
+                <td>
+                  غلق الباب بإحكام وإزالة أي عوائق من الأدراج، وفحص حساس
+                  الباب وكاوتش الإغلاق.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. الأسئلة الشائعة حول تشخيص الأعطال -->
+    <section class="faults section-padding bg-light" id="faq">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">أسئلة شائعة</span>
+          <h2 class="section-title">
+            إجابات سريعة حول تشخيص الأعطال وحجز الصيانة 19580
+          </h2>
+          <p class="section-sub">
+            تعرف على خطوات التعامل الآمن مع العطل قبل وصول الفني إلى منزلك
+          </p>
+        </div>
+
+        <div class="faults-accordion" id="faqList">
+          <div class="fault-item active">
+            <button class="fault-question">
+              <span>ماذا أفعل فوراً عند ملاحظة ضعف التجميد في الديب فريزر؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                تأكد أولاً من إحكام غلق الباب وسلامة ضبط درجة الحرارة وعدم انسداد
+                فتحات التهوية، ثم تواصل مع الخط الساخن <strong>19580</strong>
+                لفحص دائرة التبريد والحساسات والثرموستات داخل المنزل.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>متى يكون عطل الديب فريزر خطيراً ويستدعي فصل الكهرباء؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                افصل الكهرباء فوراً إذا لاحظت رائحة احتراق، أو سخونة زائدة في
+                الكابل أو الفيشة، أو فصل قاطع الكهرباء المتكرر، ثم اطلب الفني
+                عبر <strong>19580</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>هل يتم إصلاح معظم أعطال الموسوعة في نفس الزيارة بالمنزل؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                نعم، يتم تشخيص العطل وتحديد القطعة أو الإجراء المطلوب بدقة،
+                وتُعالج أغلب الأعطال في المنزل دون الحاجة لنقل الجهاز.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>ما البيانات المطلوبة عند الإبلاغ عن عطل أو كود عبر 19580؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                يكفي ذكر ماركة الديب فريزر، نوعه (رأسي أو أفقي / نوفروست أو
+                عادي)، وصف العطل أو الكود الذي ظهر على الشاشة، والمنطقة لتحديد
+                موعد الزيارة المناسب.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="https://wa.me/201289966660"
+        target="_blank"
+        rel="noopener"
+        class="float-btn whatsapp-btn"
+        aria-label="تواصل عبر واتساب"
+      >
+        <span class="float-icon">💬</span>
+        <div class="float-text">
+          <small>خدمة العملاء</small>
+          <strong>واتساب</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- 11. الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع ماركات الديب فريزر بالمنزل بأحدث التقنيات
+            وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

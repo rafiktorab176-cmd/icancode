@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المدونات والنصائح الفنية | مركز صيانة الديب فريزر المعتمد</title>
+    <meta
+      name="description"
+      content="مقالات ونصائح فنية شاملة حول صيانة الديب فريزر، حل مشكلة تراكم الثلج، ضبط درجات الحرارة، الحفاظ على الموتور، وتقليل استهلاك الكهرباء عبر الخط الساخن 19580."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <!-- اليمين: اللوجو + الشعار المميز والجذاب -->
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- الروابط -->
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link active">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- زرار الهامبرجر بـ 3 span -->
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. الهيدر الأساسي -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <!-- النص على اليمين -->
+        <div class="hero-content">
+          <h1 class="hero-title">
+            مدونة <span>صيانة الديب فريزر</span> وأدلة الوقاية من الأعطال
+          </h1>
+          <p class="hero-desc">
+            مكتبة مقالات وإرشادات عملية كتبها مهندسو الصيانة لمساعدتك في الحفاظ
+            على كفاءة التجميد، إطالة عمر الكباس، تقليل فاتورة الكهرباء، والتعامل
+            السليم مع الأعطال الطارئة قبل وصول الفني.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/201289966660?text=أرغب%20في%20استشارة%20فنية%20بخصوص%20الديب%20فريزر"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >
+              اسأل مهندس صيانة عبر واتساب
+            </a>
+            <a href="tel:19580" class="btn btn-outline"
+              >اتصل بالخط الساخن: 19580</a
+            >
+          </div>
+          <div class="hero-features">
+            <div class="h-feat"><span>✓</span> +16 مقال ودليل فني</div>
+            <div class="h-feat"><span>✓</span> نصائح توفير الكهرباء</div>
+            <div class="h-feat"><span>✓</span> إرشادات الصيانة الوقائية</div>
+          </div>
+        </div>
+
+        <!-- صورة الديب فريزر على الشمال -->
+        <div class="hero-visual">
+          <div class="freezer-card">
+            <div class="freezer-glow"></div>
+
+            <img
+              src="../assest/8.webp"
+              alt="مدونة ونصائح صيانة الديب فريزر"
+              class="freezer-img"
+            />
+
+            <div class="floating-badge badge-top">
+              <span class="b-icon">📚</span>
+              <div>
+                <strong>دليل شامل</strong>
+                <small>نصائح فنية مجانية</small>
+              </div>
+            </div>
+            <div class="floating-badge badge-bottom"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. قسم نظرة عامة وتصنيفات المدونة -->
+    <section class="about section-padding" id="blog-overview">
+      <div class="container about-grid">
+        <div class="about-stats-box">
+          <div class="stat-card primary-stat">
+            <span class="stat-num">+16</span>
+            <span class="stat-label">مقال فني متخصص في الديب فريزر</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">4</span>
+            <span class="stat-label">أقسام رئيسية لتغطية كل الحالات</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">30%</span>
+            <span class="stat-label">توفير في الكهرباء بالاستخدام السليم</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">19580</span>
+            <span class="stat-label">خط ساخن للاستفسار وحجز الزيارات</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <span class="section-tag">المعرفة الفنية</span>
+          <h2 class="section-title">
+            لماذا نشارك هذه المقالات مع عملائنا؟
+          </h2>
+          <p>
+            أكثر من 60% من أعطال الديب فريزر الشائعة مثل احتراق الموتور أو
+            انسداد الصرف وتراكم الثلج تبدأ من عادات استخدام بسيطة يمكن تجنبها
+            بسهولة. هدفنا تزويدك بالمعلومة الصحيحة قبل تفاقم العطل.
+          </p>
+          <ul class="about-list">
+            <li>
+              <strong>تشخيص أولي سريع:</strong> التمييز بين الإعداد الخاطئ
+              لدرجة الحرارة وبين العطل الفني الفعلي.
+            </li>
+            <li>
+              <strong>حماية الطعام والموتور:</strong> خطوات عملية للتصرف عند
+              انقطاع الكهرباء أو ضعف التجميد المفاجئ.
+            </li>
+          </ul>
+          <div class="brands-strip">
+            <span>تصفح حسب القسم:</span>
+            <div class="brands-tags">
+              <a
+                href="#cat-cooling"
+                style="text-decoration: none; color: inherit"
+                ><span>التبريد والثلج</span></a
+              >
+              <a
+                href="#cat-motor"
+                style="text-decoration: none; color: inherit"
+                ><span>الموتور والكهرباء</span></a
+              >
+              <a
+                href="#cat-maintenance"
+                style="text-decoration: none; color: inherit"
+                ><span>النظافة والاستخدام</span></a
+              >
+              <a
+                href="#cat-buying"
+                style="text-decoration: none; color: inherit"
+                ><span>الشراء والمقارنات</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. القسم الأول: مقالات التبريد وتراكم الثلج -->
+    <section class="services section-padding bg-light" id="cat-cooling">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الأول • كفاءة التجميد</span>
+          <h2 class="section-title">
+            مقالات حل ضعف التبريد وتراكم الثلج
+          </h2>
+          <p class="section-sub">
+            كل ما يخص ضبط درجات الحرارة، دوائر النوفروست، وأسباب ذوبان الطعام
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card service-card">
+            <div class="card-icon">❄️</div>
+            <h3>
+              <a
+                href="../المدونات/اسباب-ضعف-تجميد-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >أسباب ضعف تجميد الديب فريزر وحلولها</a
+              >
+            </h3>
+            <p>
+              تعرف على الأسباب الـ 7 وراء عدم تجميد الطعام جيداً، من ضبط
+              الثرموستات الخاطئ وحتى نقص شحنة الفريون أو تلف الحساس.
+            </p>
+            <a
+              href="../المدونات/اسباب-ضعف-تجميد-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🧊</div>
+            <h3>
+              <a
+                href="../المدونات/مشكلة-تراكم-الثلج-في-النوفروست/"
+                style="text-decoration: none; color: inherit"
+                >لماذا يتراكم الثلج في الديب فريزر النوفروست؟</a
+              >
+            </h3>
+            <p>
+              شرح مبسط لدائرة إذابة الثلج (السخان، الثرموديسك، التايمر) وكيف
+              تؤدي قطعة واحدة تالفة إلى انسداد فتحات الهواء بالثلج.
+            </p>
+            <a
+              href="../المدونات/مشكلة-تراكم-الثلج-في-النوفروست/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🌡️</div>
+            <h3>
+              <a
+                href="../المدونات/ضبط-درجة-حرارة-الديب-فريزر-المثالية/"
+                style="text-decoration: none; color: inherit"
+                >الدرجة المثالية لضبط الديب فريزر صيفاً وشتاءً</a
+              >
+            </h3>
+            <p>
+              دليل ضبط المؤشر الرقمي أو البكرة اليدوية في الصيف والشتاء لتحقيق
+              أعلى تجميد (-18 درجة) دون إجهاد الموتور.
+            </p>
+            <a
+              href="../المدونات/ضبط-درجة-حرارة-الديب-فريزر-المثالية/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">💧</div>
+            <h3>
+              <a
+                href="../المدونات/اسباب-تسريب-المياه-اسفل-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >أسباب تسريب المياه أسفل الديب فريزر وكيفية تنظيف الصرف</a
+              >
+            </h3>
+            <p>
+              خطوات آمنة لتسليك خرطوم الصرف المسدود ومنع تجمع المياه أسفل
+              الأدراج أو على أرضية المطبخ.
+            </p>
+            <a
+              href="../المدونات/اسباب-تسريب-المياه-اسفل-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. القسم الثاني: مقالات الموتور والكهرباء والأصوات -->
+    <section class="services section-padding" id="cat-motor">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الثاني • الحماية الفنية</span>
+          <h2 class="section-title">
+            مقالات الموتور والكهرباء والأصوات المزعجة
+          </h2>
+          <p class="section-sub">
+            كيف تحمي الكباس والكارتة الإلكترونية من تقلبات التيار وتتعرف على
+            علامات التلف المبكرة
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card service-card">
+            <div class="card-icon">⚡</div>
+            <h3>
+              <a
+                href="../المدونات/حماية-الديب-فريزر-من-انقطاع-الكهرباء/"
+                style="text-decoration: none; color: inherit"
+                >كيف تحمي الديب فريزر عند انقطاع الكهرباء المتكرر؟</a
+              >
+            </h3>
+            <p>
+              أهمية منظم الجهد (الاستبليزر) ومؤخر التشغيل لحماية الكارتة
+              والموتور، وكم ساعة يحتفظ الفريزر بالبرودة أثناء الانقطاع.
+            </p>
+            <a
+              href="../المدونات/حماية-الديب-فريزر-من-انقطاع-الكهرباء/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🔊</div>
+            <h3>
+              <a
+                href="../المدونات/اسباب-الصوت-العالي-في-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >تفسير الأصوات العالية والاهتزاز في الديب فريزر</a
+              >
+            </h3>
+            <p>
+              الفرق بين صوت مروحة التوزيع المحتكة بالثلج، صوت قواعد الموتور،
+              وصوت تكتكة مجموعة التشغيل (الريليه والأوفرلود).
+            </p>
+            <a
+              href="../المدونات/اسباب-الصوت-العالي-في-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🔌</div>
+            <h3>
+              <a
+                href="../المدونات/اسباب-عمل-موتور-الديب-فريزر-باستمرار/"
+                style="text-decoration: none; color: inherit"
+                >لماذا يعمل موتور الديب فريزر باستمرار دون فصل؟</a
+              >
+            </h3>
+            <p>
+              استمرار عمل الكباس يرفع فاتورة الكهرباء ويعرضه للتلف؛ تعرف على
+              دور الثرموستات، كاوتش الباب، وتهوية السربنتينة.
+            </p>
+            <a
+              href="../المدونات/اسباب-عمل-موتور-الديب-فريزر-باستمرار/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🚨</div>
+            <h3>
+              <a
+                href="../المدونات/معاني-لمبات-الديب-فريزر-واكواد-الاعطال/"
+                style="text-decoration: none; color: inherit"
+                >دليل لمبات التنبيه (الحمراء والصفراء) وأكواد الأعطال</a
+              >
+            </h3>
+            <p>
+              متى تكون اللمبة الحمراء مؤشراً طبيعياً لوضع التجميد السريع، ومتى
+              تعني ارتفاع درجة الحرارة وضرورة التدخل الفني؟
+            </p>
+            <a
+              href="../المدونات/معاني-لمبات-الديب-فريزر-واكواد-الاعطال/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. القسم الثالث: مقالات النظافة والاستخدام اليومي -->
+    <section class="services section-padding bg-light" id="cat-maintenance">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الثالث • العناية اليومية</span>
+          <h2 class="section-title">
+            نصائح التنظيف، كاوتش الباب، وتوفير الكهرباء
+          </h2>
+          <p class="section-sub">
+            خطوات بسيطة تمنع الروائح الكريهة وتحافظ على إحكام غلق الباب وكفاءة
+            الجهاز
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card service-card">
+            <div class="card-icon">🧼</div>
+            <h3>
+              <a
+                href="../المدونات/الطريقة-الصحيحة-لتنظيف-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >الطريقة الآمنة لتنظيف الديب فريزر وإزالة الروائح</a
+              >
+            </h3>
+            <p>
+              مواد طبيعية آمنة للتنظيف الداخلي دون الإضرار بالبلاستيك أو
+              الحساسات، وتحذير من استخدام الآلات الحادة لإزالة الثلج.
+            </p>
+            <a
+              href="../المدونات/الطريقة-الصحيحة-لتنظيف-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🚪</div>
+            <h3>
+              <a
+                href="../المدونات/اختبار-وتغيير-كاوتش-باب-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >اختبار الورقة لفحص كاوتش باب الديب فريزر وإصلاحه</a
+              >
+            </h3>
+            <p>
+              كيف تتأكد في 10 ثوانٍ من سلامة جوان الباب المطاطي، ومتى يحتاج
+              إلى تنظيف بالماء الدافئ أو استبدال كامل.
+            </p>
+            <a
+              href="../المدونات/اختبار-وتغيير-كاوتش-باب-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">💡</div>
+            <h3>
+              <a
+                href="../المدونات/نصائح-تقليل-استهلاك-كهرباء-الديب-فريزر/"
+                style="text-decoration: none; color: inherit"
+                >8 عادات تقلل استهلاك الديب فريزر للكهرباء بنسبة 30%</a
+              >
+            </h3>
+            <p>
+              ترتيب الأدراج، ترك مسافة تهوية خلف الجهاز، وعدم إدخال الأطعمة
+              الساخنة مباشرة للحفاظ على كفاءة الطاقة.
+            </p>
+            <a
+              href="../المدونات/نصائح-تقليل-استهلاك-كهرباء-الديب-فريزر/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+
+          <div class="slide-card service-card">
+            <div class="card-icon">🚚</div>
+            <h3>
+              <a
+                href="../المدونات/قواعد-نقل-الديب-فريزر-عند-العزال/"
+                style="text-decoration: none; color: inherit"
+                >قواعد نقل الديب فريزر من منزل لآخر دون إتلاف الموتور</a
+              >
+            </h3>
+            <p>
+              لماذا يُمنع نقل الديب فريزر مائلاً أو أفقياً، وكم ساعة يجب
+              الانتظار قبل توصيل الفيشة بعد النقل؟
+            </p>
+            <a
+              href="../المدونات/قواعد-نقل-الديب-فريزر-عند-العزال/"
+              class="card-action"
+              style="display: inline-block; text-decoration: none"
+            >
+              اقرأ المقال كاملاً ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. القسم الرابع: أدلة المقارنة والشراء والصيانة الدورية -->
+    <section class="governorates section-padding" id="cat-buying">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">القسم الرابع • أدلة الاختيار</span>
+          <h2 class="section-title">
+            مقارنات الموديلات وأدلة الفحص الدوري
+          </h2>
+          <p class="section-sub">
+            معلومات تساعدك على فهم الفروق التقنية بين الأنظمة المختلفة قبل
+            الشراء أو الصيانة
+          </p>
+        </div>
+
+        <div class="horizontal-slider auto-scroll-slider">
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../المدونات/الفرق-بين-الديب-فريزر-الرأسي-والأفقي/"
+                style="text-decoration: none; color: inherit"
+                >الفرق بين الديب فريزر الرأسي والأفقي من حيث الصيانة</a
+              >
+            </h3>
+            <p>
+              مقارنة شاملة في استهلاك الكهرباء، سهولة التنظيم، وتكلفة قطع
+              الغيار بين الموديلات الرأسية ذات الأدراج والصندوقية.
+            </p>
+            <div class="gov-meta">✓ دليل مقارنة فني</div>
+            <a
+              href="../المدونات/الفرق-بين-الديب-فريزر-الرأسي-والأفقي/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              اقرأ المقارنة ←
+            </a>
+          </div>
+
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../المدونات/الفرق-بين-النوفروست-والديفروست/"
+                style="text-decoration: none; color: inherit"
+                >النوفروست أم الديفروست: أيهما أنسب لاحتياجاتك؟</a
+              >
+            </h3>
+            <p>
+              توضيح آلية عمل كل نظام، مميزات منع تكون الثلج في النوفروست،
+              وبساطة دوائر التبريد في الديفروست.
+            </p>
+            <div class="gov-meta">✓ مقارنة أنظمة التبريد</div>
+            <a
+              href="../المدونات/الفرق-بين-النوفروست-والديفروست/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              اقرأ التفاصيل ←
+            </a>
+          </div>
+
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../المدونات/مميزات-موتور-الديب-فريزر-الانفرتر/"
+                style="text-decoration: none; color: inherit"
+                >كيف يعمل موتور الديب فريزر الإنفرتر وما متطلبات صيانته؟</a
+              >
+            </h3>
+            <p>
+              تعرف على تقنية السرعات المتغيرة للكباس الإنفرتر وكيف تحافظ على
+              ثبات درجة التجميد وتقلل الضوضاء.
+            </p>
+            <div class="gov-meta">✓ تقنيات حديثة</div>
+            <a
+              href="../المدونات/مميزات-موتور-الديب-فريزر-الانفرتر/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              اقرأ المقال ←
+            </a>
+          </div>
+
+          <div class="slide-card gov-card">
+            <h3>
+              <a
+                href="../المدونات/جدول-الصيانة-الوقائية-السنوية/"
+                style="text-decoration: none; color: inherit"
+                >جدول الفحص الوقائي للديب فريزر قبل دخول فصل الصيف</a
+              >
+            </h3>
+            <p>
+              خطوات فحص المكثف الخلفي، الجوان، والتهوية في بداية الصيف لتجنب
+              الأعطال المفاجئة في أوقات الذروة.
+            </p>
+            <div class="gov-meta">✓ خطة وقاية موسمية</div>
+            <a
+              href="../المدونات/جدول-الصيانة-الوقائية-السنوية/"
+              class="btn-gov"
+              style="display: inline-block; text-align: center; text-decoration: none"
+            >
+              تصفح الجدول ←
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. الأسئلة الشائعة السريعة من المدونة -->
+    <section class="faults section-padding bg-light" id="faq">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">ملخص النصائح</span>
+          <h2 class="section-title">
+            إجابات سريعة على أكثر تساؤلات القراء 19580
+          </h2>
+          <p class="section-sub">
+            ملخص لأهم الإرشادات العملية قبل طلب زيارة الفني إلى المنزل
+          </p>
+        </div>
+
+        <div class="faults-accordion" id="faqList">
+          <div class="fault-item active">
+            <button class="fault-question">
+              <span>كم ساعة يجب الانتظار قبل تشغيل الديب فريزر بعد نقله؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                يُنصح بترك الديب فريزر واقفاً في مكانه لمدة تتراوح بين
+                <strong>4 إلى 6 ساعات</strong> قبل توصيله بالكهرباء، لضمان عودة
+                زيت التبريد إلى قاع الكباس وعدم تلف الموتور عند بدء التشغيل.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>هل يجوز استخدام سكين أو آلة حادة لإزالة الثلج المتراكم؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                لا مطلقاً؛ استخدام أي آلة حادة قد يسبب ثقباً في مواسير الفريون
+                الداخلية، مما يؤدي لتسرب الغاز وتكلفة إصلاح مرتفعة. افصل
+                الكهرباء واترك الثلج يذوب طبيعياً.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>ما المسافة المناسبة بين الديب فريزر والحائط؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                يجب ترك مسافة لا تقل عن <strong>10 إلى 15 سم</strong> من الخلف
+                والجوانب لضمان تهوية شبكة التبريد (المكثف) ومنع سخونة الموتور
+                وزيادة استهلاك الكهرباء.
+              </p>
+            </div>
+          </div>
+
+          <div class="fault-item">
+            <button class="fault-question">
+              <span>متى يجب الاتصال فوراً بمركز الصيانة 19580؟</span>
+              <span class="fault-toggle">+</span>
+            </button>
+            <div class="fault-answer">
+              <p>
+                عند سماع صوت طقطقة متكررة من الخلف دون عمل الموتور، أو ظهور
+                رائحة احتراق، أو استمرار ارتفاع درجة الحرارة رغم سلامة الكهرباء
+                وضبط المؤشر، تواصل فوراً على <strong>19580</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="https://wa.me/201289966660"
+        target="_blank"
+        rel="noopener"
+        class="float-btn whatsapp-btn"
+        aria-label="تواصل عبر واتساب"
+      >
+        <span class="float-icon">💬</span>
+        <div class="float-text">
+          <small>خدمة العملاء</small>
+          <strong>واتساب</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- 9. الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع ماركات الديب فريزر بالمنزل بأحدث التقنيات
+            وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>
