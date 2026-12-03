@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      كيف تحمي الديب فريزر من تذبذب وانقطاع التيار الكهربائي؟ | مدونة الصيانة
+      19580
+    </title>
+    <meta
+      name="description"
+      content="دليل شامل ومفصل لحماية الديب فريزر من تذبذب وانقطاع التيار الكهربائي: المدة اللازمة للانتظار قبل إعادة التشغيل، اختيار منظم الجهد المناسب حسب السعة، حماية الكارتة والإنفرتر، وأخطاء التوصيل الشائعة."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>حماية الديب فريزر من تذبذب وانقطاع الكهرباء</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">حماية الأجهزة والوقاية الكهربائية</span>
+            <h1 class="section-title">
+              كيف تحمي الديب فريزر من تذبذب وانقطاع التيار الكهربائي؟
+            </h1>
+            <p class="hero-desc">
+              ارتفاع أو انخفاض الجهد المفاجئ وعودة الكهرباء المتكررة في ثوانٍ
+              من أكثر الأسباب شيوعاً لتلف الموتور أو الكارتة الإلكترونية؛ إليك
+              الدليل الشامل لحماية جهازك وتأمين دائرة الكهرباء بالمنزل.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 7 دقائق</span>
+              <span>⚡ حماية الموتور والكارتة والإنفرتر</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن تأثير تذبذب وانقطاع الكهرباء على الديب فريزر -->
+      <section class="section-padding" id="power-risks">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">لماذا يحدث التلف؟</span>
+            <h2 class="section-title">
+              ماذا يفعل تذبذب الجهد وعودة التيار السريعة داخل الديب فريزر؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                يعتمد الديب فريزر على ضاغط (موتور) يعمل بضغط غاز الفريون، وعند
+                توقف التيار فجأة يظل الضغط مرتفعاً داخل الدائرة لبضع دقائق:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>إقلاع الموتور تحت ضغط مرتفع:</strong> إذا عادت
+                  الكهرباء خلال ثوانٍ وحاول الموتور البدء فوراً قبل تعادل
+                  الضغوط، يسحب أمبيراً عالياً يرهق الملفات وقد يتلف مجموعة
+                  التشغيل (الريلاي والأوفرلود).
+                </li>
+                <li>
+                  <strong>انخفاض الجهد (ضعف الكهرباء):</strong> تشغيل الضاغط
+                  على فولت منخفض يرفع درجة حرارة ملفاته ويمنعه من الإقلاع
+                  السليم، مما يؤدي إلى فصل الأوفرلود المتكرر أو احتراق الموتور.
+                </li>
+                <li>
+                  <strong>الارتفاع المفاجئ في التيار (Surge):</strong> موجات
+                  الارتفاع اللحظي عند عودة الكهرباء قد تصيب لوحة التحكم الرقمية
+                  (الكارتة) أو الحساسات بأعطال مفاجئة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">5–10</span>
+                <span class="stat-label"
+                  >دقائق انتظار قبل إعادة التوصيل بعد الانقطاع</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">220V</span>
+                <span class="stat-label"
+                  >الجهد القياسي المستقر للتشغيل الآمن</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">0</span>
+                <span class="stat-label"
+                  >مشتركات كهربائية رديئة مع أجهزة ثقيلة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">4–6</span>
+                <span class="stat-label"
+                  >ساعات احتفاظ بالبرودة عند إغلاق الباب</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن خطوات التصرف عند انقطاع التيار وعودته -->
+      <section class="section-padding bg-light" id="outage-steps">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">دليل الطوارئ</span>
+            <h2 class="section-title">
+              ماذا تفعل لحظة انقطاع الكهرباء وبعد عودتها مباشرة؟
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">أثناء الانقطاع</span>
+                <h3>1. افصل الفيشة وأبقِ الباب مغلقاً</h3>
+                <p>
+                  انزع الفيشة من المقبس إذا لم يكن لديك جهاز حماية مزود بتأخير
+                  زمني، ولا تفتح باب أو غطاء الديب فريزر للحفاظ على مخزون
+                  الهواء البارد بالداخل لأطول فترة ممكنة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">لحظة عودة الكهرباء</span>
+                <h3>2. انتظر من 5 إلى 10 دقائق قبل التوصيل</h3>
+                <p>
+                  في الدقائق الأولى لعودة التيار قد تتذبذب الفولتية أو ينقطع
+                  التيار ويعود مرة أخرى؛ الانتظار يمنح الشبكة فرصة للاستقرار
+                  ويسمح بتعادل ضغط الفريون داخل المواسير.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">بعد إعادة التشغيل</span>
+                <h3>3. راقب صوت الإقلاع وعودة التبريد</h3>
+                <p>
+                  بعد توصيل الفيشة، تأكد أن صوت الموتور منتظم دون تكتكة متكررة
+                  كل دقيقة، وتحقق من عودة التجميد الطبيعي خلال الساعات
+                  التالية.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن مقارنة وسائل الحماية الكهربائية المتاحة -->
+      <section class="section-padding" id="protection-devices">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أجهزة الحماية</span>
+            <h2 class="section-title">
+              الفرق بين جهاز الحماية (Protector) ومنظم الجهد (Stabilizer)
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>وسيلة الحماية</th>
+                  <th>وظيفتها الأساسية</th>
+                  <th>متى تكون الخيار الأنسب؟</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>مقبس الحماية بالتأخير الزمني (Fridge Guard)</strong>
+                  </td>
+                  <td>
+                    يفصل التيار عند الخروج عن حدود الجهد الآمن ويؤخر التوصيل
+                    3–5 دقائق بعد العودة
+                  </td>
+                  <td>
+                    مناسب جداً في المناطق التي تشهد انقطاعات متكررة مع استقرار
+                    نسبي للجهد باقي اليوم
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>منظم الجهد الأوتوماتيكي (Stabilizer)</strong>
+                  </td>
+                  <td>
+                    يرفع الجهد المنخفض أو يخفض المرتفع لتثبيت الكهرباء قرب 220
+                    فولت مع تأخير زمني
+                  </td>
+                  <td>
+                    الأفضل في المناطق التي تعاني من ضعف مستمر في الكهرباء أو
+                    تذبذب واضح طوال اليوم
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>المشترك الكهربائي العادي</strong></td>
+                  <td>
+                    توزيع التيار فقط دون حماية حقيقية من الانخفاض أو التأخير
+                    الزمني
+                  </td>
+                  <td>
+                    لا يُنصح به للديب فريزر خاصة عند مشاركته مع أجهزة عالية
+                    الاستهلاك
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن جدول اختيار قدرة الاستبليزر حسب حجم الديب فريزر -->
+      <section class="section-padding bg-light" id="stabilizer-sizing">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">دليل الشراء الصحيح</span>
+            <h2 class="section-title">
+              كيف تختار قدرة منظم الجهد المناسبة لسعة الديب فريزر؟
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>فئة وحجم الديب فريزر</th>
+                  <th>طبيعة سحب الإقلاع</th>
+                  <th>القدرة المقترحة للمنظم / الحماية</th>
+                  <th>ملاحظة فنية مهمة</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>ديب فريزر صغير (4 – 5 درج أو أفقي صغير)</strong>
+                  </td>
+                  <td>تيار بدء متوسط لحظة الإقلاع</td>
+                  <td>منظم 1000 إلى 1500 فولت أمبير (VA)</td>
+                  <td>تأكد من وجود خاصية التأخير الزمني (Delay) مدمجة</td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong
+                      >ديب فريزر متوسط وكبير (6 – 7 درج أو صندوقي كبير)</strong
+                    >
+                  </td>
+                  <td>تيار بدء أعلى خاصة في الصيف</td>
+                  <td>منظم 1500 إلى 2000 فولت أمبير (VA)</td>
+                  <td>اختر ملفات نحاسية وجودة تلامس تتحمل التشغيل المستمر</td>
+                </tr>
+                <tr>
+                  <td><strong>ديب فريزر إنفرتر ديجيتال حديث</strong></td>
+                  <td>إقلاع تدريجي مع حساسية عالية للجهد</td>
+                  <td>منظم جهد إلكتروني أو سيرفو عالي الدقة</td>
+                  <td>يُحمي البوردة الإلكترونية الحساسة من الارتفاع اللحظي</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن حماية الكارتة الإلكترونية وموديلات الإنفرتر -->
+      <section class="section-padding" id="inverter-pcb-care">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الموديلات الديجيتال</span>
+            <h2 class="section-title">
+              عناية خاصة بالكارتة الإلكترونية والديب فريزر الإنفرتر
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                الموديلات المزودة بشاشة ديجيتال أو ضاغط إنفرتر توفر استهلاك
+                الكهرباء وتضبط التبريد بدقة، لكنها تحتوي على دوائر إلكترونية
+                أكثر تأثراً بتقلبات التيار:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تجنب الرطوبة قرب لوحة العرض:</strong> لا تمسح الشاشة
+                  الديجيتال أو أزرار التحكم بفوطة مبللة بالماء حتى لا تتسرب
+                  الرطوبة إلى البوردة مع تغيرات الكهرباء.
+                </li>
+                <li>
+                  <strong>مراقبة أكواد الأعطال على الشاشة:</strong> عند ظهور
+                  رمز خطأ بعد انقطاع التيار، افصل الفيشة 10 دقائق لإعادة تهيئة
+                  الكارتة، وإذا استمر الرمز اطلب فحصاً فنياً.
+                </li>
+                <li>
+                  <strong>فحص التأريض (الأرضي) في المقبس:</strong> وجود توصيل
+                  أرضي سليم يقلل الشحنات الزائدة ويحمي المكونات الإلكترونية
+                  والهيكل المعدني.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">170–250V</span>
+                <span class="stat-label"
+                  >نطاق عمل أوسع في بعض موديلات الإنفرتر</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">10 دقائق</span>
+                <span class="stat-label"
+                  >لإعادة ضبط الكارتة بعد انقطاع مفاجئ</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">100%</span>
+                <span class="stat-label">فحص أمان للكارتة والحساسات بالمنزل</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >دعم فني فوري لجميع الموديلات الديجيتال</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن أخطاء كهربائية يومية شائعة تضر الديب فريزر -->
+      <section class="section-padding bg-light" id="common-electrical-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">احذر هذه الأخطاء</span>
+            <h2 class="section-title">
+              أخطاء كهربائية يومية تقصر عمر الديب فريزر دون أن تشعر
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>توصيل الديب فريزر والثلاجة على مشترك واحد</h3>
+                <p>
+                  عندما يقلع الجهازان في نفس اللحظة يتضاعف تيار البدء على السلك
+                  والمقبس، مما يسبب سخونة الفيشة وضعف الجهد الواصل للموتورين.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>استخدام فيشة حائط مرتخية أو تالفة</h3>
+                <p>
+                  الشرز الكهربائي الناتج عن ارتخاء الفيشة داخل البريزة يسبب
+                  تقطيعاً لحظياً متكرراً للتيار، وهو أخطر على الموتور من
+                  الانقطاع الكامل.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>تجاهل صوت الأوفرلود المتكرر</h3>
+                <p>
+                  سماع صوت «تكة» كل دقيقتين مع عدم برودة الجهاز يعني أن الضاغط
+                  يحاول الإقلاع ويفشل؛ تركه موصولاً بالكهرباء يعرض الملفات
+                  للتلف الكامل.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن قواعد التوصيل الكهربائي الآمن في المنزل -->
+      <section class="section-padding" id="wiring-rules">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تجهيز المكان</span>
+            <h2 class="section-title">
+              قواعد توصيل الديب فريزر بالكهرباء لتجنب السخونة والأعطال
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>مقبس حائط مباشر ومستقل:</strong> وصل الديب فريزر بفيشة
+                  حائطية سليمة ومثبتة بإحكام، وتجنب توصيله مع غسالة أو
+                  ميكروويف أو سخان على نفس المشترك.
+                </li>
+                <li>
+                  <strong>سلامة الكابل والفيشة:</strong> افحص سلك الكهرباء
+                  والفيشة دورياً للتأكد من عدم وجود سخونة زائدة أو ارتخاء أو تشقق
+                  في العزل.
+                </li>
+                <li>
+                  <strong>تهوية جيدة حول الموتور:</strong> اترك مسافة كافية خلف
+                  وجانبي الجهاز حتى لا ترتفع حرارة الضاغط بالتزامن مع إجهاد
+                  الكهرباء.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">علامات تستدعي التدخل الفوري</span>
+                <h3>كيف تعرف أن الكهرباء أثرت على الديب فريزر؟</h3>
+                <p>
+                  إذا سمعت صوت <strong>«تكتكة» متكررة</strong> من الخلف دون
+                  دوران الموتور، أو توقفت الشاشة الديجيتال عن الإضاءة، أو لاحظت
+                  ارتفاع حرارة الجوانب مع ضعف التجميد، فافصل الجهاز فوراً واطلب
+                  فحصاً فنياً.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن خطة تأمين الديب فريزر قبل السفر أو الغياب الطويل -->
+      <section class="section-padding bg-light" id="travel-checklist">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">قبل السفر</span>
+            <h2 class="section-title">
+              كيف تؤمّن الديب فريزر كهربائياً إذا كنت مسافراً لعدة أيام؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">إذا بقي الجهاز يعمل أثناء سفرك</span>
+                <h3>تأمين التشغيل المستمر دون قلق</h3>
+                <ul class="about-list">
+                  <li>تأكد من تركيب جهاز حماية أو منظم جهد يعمل بكفاءة.</li>
+                  <li>تأكد من إحكام غلق الباب وسلامة الكاوتش قبل المغادرة.</li>
+                  <li>
+                    اضبط الحرارة على ‎-18°C‎ وتجنب تكديس أطعمة طازجة قبل السفر
+                    مباشرة.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date"
+                  >إذا قررت إيقاف الجهاز أثناء السفر الطويل</span
+                >
+                <h3>طريقة الفصل والتخزين الآمن</h3>
+                <ul class="about-list">
+                  <li>أفرغ الديب فريزر تماماً وافصل الفيشة من الحائط.</li>
+                  <li>نظف الداخل وجففه جيداً لمنع الرطوبة والعفن.</li>
+                  <li>
+                    اترك الباب موارباً قليلاً لتهوية الداخل طوال فترة الإغلاق.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. سكشن الأسئلة الشائعة حول الكهرباء وحماية الديب فريزر -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن كهرباء وحماية الديب فريزر
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                هل جهاز الحماية الصغير يغني عن الاستبليزر？
+              </summary>
+              <div class="faq-answer">
+                مقبس الحماية ممتاز للفصل التلقائي والتأخير الزمني عند انقطاع
+                وعودة الكهرباء، أما إذا كانت الكهرباء ضعيفة باستمرار في منطقتك
+                فمنظم الجهد (الاستبليزر) ضروري لرفع الفولت لمستوى التشغيل
+                الآمن.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                لماذا يصدر الديب فريزر صوت تكة ثم يفصل بعد عودة الكهرباء؟
+              </summary>
+              <div class="faq-answer">
+                هذا الصوت غالباً هو فصل الأوفرلود لحماية الموتور عندما يحاول
+                الإقلاع تحت ضغط مرتفع أو جهد منخفض؛ افصل الفيشة 10 دقائق ثم أعد
+                التجربة، وإذا تكرر الصوت فهناك عطل يحتاج فحصاً فنياً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يفقد الديب فريزر الضبط عند انقطاع التيار؟
+              </summary>
+              <div class="faq-answer">
+                معظم الموديلات الحديثة تحتفظ بإعداداتها، لكن يُنصح بمراجعة
+                الشاشة أو مؤشر التبريد بعد استقرار الكهرباء للتأكد من عودته
+                إلى ‎-18°C‎.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن تغيير الفيشة أو السلك التالف للديب فريزر في المنزل؟
+              </summary>
+              <div class="faq-answer">
+                نعم، يقوم الفني بفحص الكابل ومجموعة التشغيل والكارتة وقياس
+                الأمبير واستبدال أي جزء تالف بقطع أصلية داخل المنزل.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">نصائح التوفير • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  دون إجهاد الموتور أو زيادة فاتورة الكهرباء.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">⚡</div>
+              <div class="blog-body">
+                <span class="blog-date">صيانة وقائية • 5 دقائق قراءة</span>
+                <h3>خطوات تنظيف الديب فريزر النوفروست والديفروست بأمان</h3>
+                <p>
+                  الطريقة الصحيحة لإذابة الثلج وتنظيف الأدراج والمكثف الخلفي دون
+                  إتلاف مواسير الفريون الحساسة.
+                </p>
+                <a
+                  href="../خطوات-تنظيف-الديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>ء

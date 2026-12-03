@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      دليل لمبات التنبيه (الحمراء والصفراء) وأكواد الأعطال في الديب فريزر |
+      مدونة الصيانة 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل شامل ومفصل عن لمبات التنبيه الحمراء والصفراء وأكواد الأعطال في الديب فريزر: متى تكون اللمبة الحمراء مؤشراً طبيعياً للتجميد السريع أو بعد التحميل، ومتى تعني ارتفاع درجة الحرارة أو خللاً في الحساسات أو الكارتة، وأخطاء شائعة يجب تجنبها."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>دليل لمبات التنبيه (الحمراء والصفراء) وأكواد الأعطال</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">المؤشرات الضوئية وأكواد الأعطال</span>
+            <h1 class="section-title">
+              دليل لمبات التنبيه (الحمراء والصفراء) وأكواد الأعطال في الديب
+              فريزر
+            </h1>
+            <p class="hero-desc">
+              متى تكون اللمبة الحمراء مؤشراً طبيعياً لوضع التجميد السريع أو بعد
+              التحميل، ومتى تعني ارتفاع درجة الحرارة أو خللاً يستدعي الفحص؟
+              وكيف تفهم دلالة اللمبة الصفراء وأكواد الأعطال على الشاشة
+              الديجيتال؟ إليك الدليل الكامل لقراءة التنبيهات والتصرف الصحيح.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 9 دقائق</span>
+              <span>🚨 اللمبة الحمراء، اللمبة الصفراء، وأكواد الأعطال</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن كيف تقرأ مؤشرات الديب فريزر قبل القلق؟ -->
+      <section class="section-padding" id="indicators-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">قراءة المؤشرات</span>
+            <h2 class="section-title">
+              كيف تفرّق بين التنبيه المؤقت العادي ومؤشر العطل الفعلي؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                تختلف دلالات اللمبات التحذيرية والرموز باختلاف طراز الديب
+                فريزر والشركة المصنعة، لكنها في العموم تنقسم إلى أوضاع تشغيل
+                مؤقتة وإشارات تحذير حرارية أو فنية:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>حالات مؤقتة شائعة:</strong> مثل بدء تشغيل الجهاز
+                  لأول مرة، أو تفعيل وضع التجميد السريع، أو إدخال كمية كبيرة من
+                  الأطعمة، أو بقاء الباب مفتوحاً لفترة؛ غالباً ما يختفي
+                  التنبيه بعد استقرار درجة التجميد.
+                </li>
+                <li>
+                  <strong>تنبيهات استمرار ارتفاع الحرارة:</strong> إذا استمر
+                  مؤشر الحرارة المرتفعة لفترة طويلة مع ليونة الأطعمة أو عدم
+                  انخفاض الحرارة، فقد يشير ذلك إلى تسرب هواء أو خلل في التبريد
+                  أو الإذابة.
+                </li>
+                <li>
+                  <strong>أكواد الأعطال الرقمية:</strong> تظهر غالباً في
+                  الموديلات الديجيتال للإشارة إلى خلل محتمل في حساس أو
+                  مروحة أو منظومة إذابة أو دائرة تحكم، وتختلف رموزها حسب كل
+                  ماركة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">حمراء</span>
+                <span class="stat-label"
+                  >قد تدل على وضع خاص أو ارتفاع حرارة حسب الموديل</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">صفراء</span>
+                <span class="stat-label"
+                  >غالباً ترتبط بوضع التجميد السريع أو تنبيه تشغيلي</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">-18°C</span>
+                <span class="stat-label"
+                  >المرجع القياسي لاستقرار التجميد الآمن</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >تشخيص التنبيهات وأكواد الأعطال بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن اللمبة الحمراء واللمبة الصفراء وأكواد الأعطال -->
+      <section class="section-padding bg-light" id="red-yellow-codes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تفصيل المؤشرات</span>
+            <h2 class="section-title">
+              اللمبة الحمراء، اللمبة الصفراء، وأكواد الأعطال على الشاشة
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المؤشر الأحمر</span>
+                <h3>متى تكون اللمبة الحمراء طبيعية ومتى تدل على مشكلة؟</h3>
+                <p>
+                  في بعض الموديلات تظهر عند التشغيل الأول أو بعد تحميل كمية
+                  طعام أو تفعيل وضع التجميد السريع وتنطفئ مع وصول التبريد
+                  للمستوى المطلوب، بينما استمرارها مع ضعف التجميد أو عدم
+                  إغلاق الباب جيداً يستدعي الفحص.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المؤشر الأصفر</span>
+                <h3>دلالة اللمبة الصفراء في الديب فريزر</h3>
+                <p>
+                  غالباً ما ترتبط في عدد من الموديلات بوضع التجميد السريع
+                  (Super Freeze) أو مؤشر حالة/تنبيه تشغيلي، ويجب مراجعة دليل
+                  الموديل لمعرفة ما إذا كانت مفعّلة يدوياً أو تعمل تلقائياً.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الشاشة الديجيتال</span>
+                <h3>فهم أكواد الأعطال ورموز الخطأ</h3>
+                <p>
+                  تظهر الرموز أو الحروف والأرقام عند رصد قراءة غير طبيعية أو
+                  انقطاع إشارة في أحد المكونات؛ وبما أن الرموز تختلف بين
+                  الماركات، فإن تسجيل الكود بدقة يساعد الفني على التشخيص
+                  السريع.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول مقارنة التنبيهات والسيناريوهات -->
+      <section class="section-padding" id="alerts-comparison-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">مرجع سريع</span>
+            <h2 class="section-title">
+              كيف تتصرف عند ظهور المؤشرات أو أكواد الأعطال؟
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>حالة التنبيه أو المؤشر</th>
+                  <th>الاحتمال الشائع</th>
+                  <th>الإجراء الأول المقترح</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>إضاءة مؤقتة بعد فتح الباب أو إضافة أطعمة</strong>
+                  </td>
+                  <td>
+                    ارتفاع مؤقت في درجة الحرارة الداخلية أثناء استعادة التجميد
+                  </td>
+                  <td>
+                    إغلاق الباب بإحكام وتقليل فتحه ومراقبة اختفاء التنبيه
+                    بعد فترة مناسبة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>استمرار لمبة التنبيه مع ليونة الأطعمة</strong>
+                  </td>
+                  <td>
+                    تسرب هواء عبر الباب، أو تراكم ثلج، أو خلل في التبريد أو
+                    الإذابة
+                  </td>
+                  <td>
+                    فحص كاوتش الباب والتهوية والتجميد، وطلب فحص فني إذا استمرت
+                    المشكلة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>ظهور كود خطأ على الشاشة الديجيتال</strong>
+                  </td>
+                  <td>
+                    رصد خلل في حساس أو دائرة تحكم أو تبريد حسب كود الماركة
+                  </td>
+                  <td>
+                    تسجيل الكود، وإعادة ضبط أو فصل آمن قصير عند الحاجة، وطلب
+                    فحص فني إذا تكرر
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>وميض متكرر مصحوب بصوت أو توقف تبريد</strong>
+                  </td>
+                  <td>
+                    تأثر بالكهرباء أو مشكلة فنية تتطلب تقييماً متخصصاً
+                  </td>
+                  <td>
+                    تجنب التشغيل القسري المتكرر والتواصل للفحص الفني
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن خطوات الفحص الأولي عند ظهور التنبيه -->
+      <section class="section-padding bg-light" id="initial-alert-check">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">خطوات عملية</span>
+            <h2 class="section-title">
+              ماذا تفحص فوراً عندما تظهر لمبة تنبيه أو كود عطل؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                قبل الحكم بوجود عطل كبير، تساعدك هذه الفحوصات البسيطة على جمع
+                معلومات دقيقة واستبعاد الأسباب السريعة:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تحقق من غلق الباب والأدراج:</strong> تأكد أن الباب
+                  أو الغطاء مغلق بالكامل وأن الكاوتش سليم ولا توجد فجوة تسمح
+                  بدخول الهواء الدافئ.
+                </li>
+                <li>
+                  <strong>راجع الأوضاع والإعدادات:</strong> تأكد مما إذا كان
+                  وضع التجميد السريع مفعّلاً أو إذا حدث تغيير في ضبط الحرارة
+                  أو انقطاع كهرباء مؤخر.
+                </li>
+                <li>
+                  <strong>سجّل الكود والملاحظات:</strong> إذا ظهرت شاشة أو
+                  كود أو صوت تنبيه، دوّن الرمز بدقة ولاحظ هل يترافق مع ضعف
+                  تجميد أو تراكم ثلج.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الباب</span>
+                <span class="stat-label"
+                  >إحكام الغلق يجنب إنذارات الحرارة الزائدة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الكود</span>
+                <span class="stat-label"
+                  >تسجيل رمز الخطأ بدقة يسرّع التشخيص</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">التبريد</span>
+                <span class="stat-label"
+                  >مراقبة صلابة الأطعمة تبين مدى خطورة الحالة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الأمان</span>
+                <span class="stat-label"
+                  >تجنب الفك العشوائي والاعتماد على فحص مختص</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند التعامل مع لمبات التنبيه وأكواد الأعطال -->
+      <section class="section-padding" id="alert-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند ظهور لمبات التنبيه أو الأكواد
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تجاهل التنبيه المستمر مع ضعف التجميد</h3>
+                <p>
+                  إهمال مؤشر الحرارة المرتفعة أو ضعف التبريد قد يعرض الأطعمة
+                  المجمدة للتلف ويزيد الحمل على الجهاز بمرور الوقت.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تعميم معنى لمبة أو كود بين كل الماركات</h3>
+                <p>
+                  قد تختلف دلالة نفس اللون أو الكود بين موديل وآخر، لذا يُفضّل
+                  الرجوع لدليل الموديل أو الاستعانة بفني مختص لتفسير الرمز
+                  بدقة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>تكرار الفصل والوصل العشوائي دون تشخيص</h3>
+                <p>
+                  فصل الجهاز وإعادة تشغيله مراراً دون معرفة السبب قد لا يحل
+                  المشكلة الأساسية إذا كان هناك خلل فني مستمر.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="alert-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص والدعم الفني</span>
+            <h2 class="section-title">
+              متى تحتاج إلى فحص فني للمبات التنبيه وأكواد الأعطال؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>استمرار التنبيه لفترة طويلة:</strong> إذا لم يختفِ
+                  مؤشر التنبيه أو كود الخطأ بعد التأكد من غلق الباب واستقرار
+                  الأوضاع.
+                </li>
+                <li>
+                  <strong>تراجع التجميد أو تراكم الثلج:</strong> عندما يرافق
+                  التنبيه ضعف واضح في التجميد أو تكون ثلج غير معتاد.
+                </li>
+                <li>
+                  <strong>أصوات غير طبيعية أو انقطاع التبريد:</strong> إذا ظهر
+                  مع التنبيه صوت تكة متكرر أو احتكاك أو توقف ملحوظ في
+                  التبريد.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً للديب فريزر</h3>
+                <p>
+                  إذا ظهرت لمبة تنبيه مستمرة أو كود عطل على شاشة الديب فريزر
+                  مع ضعف في التجميد أو أداء غير منتظم، يمكنك حجز زيارة فحص
+                  منزلي أو التواصل عبر الخط الساخن.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن لمبات التنبيه وأكواد الأعطال
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                هل اللمبة الحمراء في الديب فريزر تعني دائماً وجود عطل؟
+              </summary>
+              <div class="faq-answer">
+                ليس بالضرورة؛ ففي بعض الموديلات قد تظهر عند التشغيل الأول أو
+                بعد تحميل كمية أطعمة أو أثناء وضع التجميد السريع وتختفي مع
+                انخفاض الحرارة للمستوى المطلوب، بينما استمرارها مع ضعف
+                التجميد أو عدم إحكام الباب يستدعي الفحص.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ماذا تفعل لمبة التنبيه الصفراء غالباً؟
+              </summary>
+              <div class="faq-answer">
+                ترتبط في عدد من الموديلات بوضع التجميد السريع أو تنبيه تشغيلي،
+                ويُستحسن مراجعة دليل الجهاز الخاص بموديلك لتأكيد دلالتها في
+                طرازك تحديداً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يختفي كود العطل تلقائياً بعد زوال السبب المؤقت؟
+              </summary>
+              <div class="faq-answer">
+                بعض التنبيهات المؤقتة قد تزول بعد استقرار الظروف، بينما تشير
+                أكواد الأعطال المستمرة إلى مشكلة تحتاج إلى فحص وتقييم فني
+                للمكون المعني.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ما أهم معلومة أجهزها قبل التواصل لطلب الفحص؟
+              </summary>
+              <div class="faq-answer">
+                جهّز نوع وموديل الديب فريزر، ورمز الكود أو لون وميض اللمبة،
+                وهل التجميد ضعيف أو طبيعي، وأي أصوات أو ملاحظات أخرى ظهرت
+                مؤخراً.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">نصائح التوفير • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  دون إجهاد الموتور أو زيادة فاتورة الكهرباء.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">⚡</div>
+              <div class="blog-body">
+                <span class="blog-date">صيانة وقائية • 5 دقائق قراءة</span>
+                <h3>خطوات تنظيف الديب فريزر النوفروست والديفروست بأمان</h3>
+                <p>
+                  الطريقة الصحيحة لإذابة الثلج وتنظيف الأدراج والمكثف الخلفي دون
+                  إتلاف مواسير الفريون الحساسة.
+                </p>
+                <a
+                  href="../خطوات-تنظيف-الديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

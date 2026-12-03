@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      تفسير الأصوات العالية والاهتزاز في الديب فريزر | مدونة الصيانة 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل شامل ومفصل لتفسير الأصوات العالية والاهتزاز في الديب فريزر: عدم استواء الجهاز، تلامس المواسير، مشاكل المروحة أو الضاغط والأوفرلود، جدول تشخيص الأصوات، ومتى تطلب فني صيانة."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>تفسير الأصوات العالية والاهتزاز في الديب فريزر</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشخيص الأصوات والاهتزاز</span>
+            <h1 class="section-title">
+              تفسير الأصوات العالية والاهتزاز في الديب فريزر وكيفية التعامل
+              معها
+            </h1>
+            <p class="hero-desc">
+              التشغيل الطبيعي للديب فريزر يصدر همهمة منتظمة منخفضة، أما ظهور
+              أصوات عالية أو اهتزاز أو طقطقة أو تكرار صوت التكة والفصل فقد
+              يكون ناتجاً عن عدم استواء الجهاز أو تلامس خارجي أو مشكلة في
+              المروحة أو الضاغط؛ إليك الدليل الكامل لتفسير هذه الأصوات وتحديد
+              الخطوة المناسبة.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 9 دقائق</span>
+              <span>🔊 الاهتزاز، المروحة، الضاغط، وصوت التكة والفصل</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على الأصوات الطبيعية وغير الطبيعية -->
+      <section class="section-padding" id="sound-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">التمييز الأولي</span>
+            <h2 class="section-title">
+              متى يكون الصوت طبيعياً ومتى يدل الاهتزاز على مشكلة؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                أثناء عمل الديب فريزر، تصدر بعض الأصوات الخفيفة المرتبطة بدورة
+                التبريد وحركة الهواء، بينما تشير الأصوات الحادة أو المرتفعة
+                أو الاهتزاز الواضح إلى وجود خلل ميكانيكي أو احتكاك أو إجهاد
+                تشغيلي:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>الأصوات التشغيلية الخفيفة:</strong> همهمة هادئة
+                  منتظمة للضاغط أو صوت حركة هواء خفيف في الموديلات النوفروست
+                  تُعد مألوفة طالما لم تتحول إلى ضجيج أو اهتزاز مزعج.
+                </li>
+                <li>
+                  <strong>الاهتزاز والرنين الخارجي:</strong> غالباً ما يظهر عند
+                  عدم استواء الأرضية، أو ارتخاء التثبيت، أو تلامس المواسير
+                  والأجزاء الخلفية مع الهيكل أو الجدار.
+                </li>
+                <li>
+                  <strong>الأصوات الحادة أو المتقطعة:</strong> مثل الاحتكاك أو
+                  الخربشة أو تكرار صوت «التكة» مع فصل سريع، وهي مؤشرات تستدعي
+                  فحصاً أدق لتجنب تلف المكونات.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">استواء</span>
+                <span class="stat-label"
+                  >ثبات الأرجل والأرضية يقلل الاهتزاز والرنين</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">تلامس</span>
+                <span class="stat-label"
+                  >احتكاك المواسير أو الأغطية يسبب ضوضاء معدنية</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">مروحة</span>
+                <span class="stat-label"
+                  >ثلج أو خلل بالمروحة يسبب احتكاكاً أو صفير</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص أعطال الصوت والاهتزاز بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب الشائعة للأصوات العالية والاهتزاز -->
+      <section class="section-padding bg-light" id="common-noise-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الرئيسية</span>
+            <h2 class="section-title">
+              أبرز أسباب الأصوات العالية والاهتزاز في الديب فريزر
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الوضع والأرضية</span>
+                <h3>عدم استواء الجهاز أو تلامس المواسير</h3>
+                <p>
+                  وقوف الديب فريزر على أرضية غير مستوية أو مائلة، أو تلامس
+                  المواسير الخلفية أو الأغطية مع الهيكل، يسبب اهتزازاً واضحاً
+                  وصوت طقطقة أو رنين عند دوران الموتور.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">توزيع الهواء النوفروست</span>
+                <h3>مشاكل مروحة التبريد أو تراكم الثلج</h3>
+                <p>
+                  تكون ثلج ملامس لريش المروحة، أو ارتخاء تثبيتها، أو تلف
+                  محاملها يسبب صوت احتكاك أو خربشة أو ضجيجاً يزداد أثناء
+                  التشغيل.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الضاغط ومجموعة التشغيل</span>
+                <h3>اهتزاز الضاغط أو تكرار صوت التكة والفصل</h3>
+                <p>
+                  تراجع قواعد تثبيت الضاغط أو إجهاده أو مشكلة في عناصر
+                  الإقلاع/الحماية أو عدم استقرار الكهرباء قد يسبب اهتزازاً
+                  أقوى أو صوت «تكة» متكرر مع توقف مبكر.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تفسير كل صوت بالسبب والإجراء -->
+      <section class="section-padding" id="sound-diagnosis-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">دليل التشخيص السمعي</span>
+            <h2 class="section-title">
+              كيف تفسّر طبيعة الصوت أو الاهتزاز في الديب فريزر؟
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>نوع الصوت أو الاهتزاز</th>
+                  <th>السبب الأكثر احتمالاً</th>
+                  <th>التصرف الأول المقترح</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>اهتزاز أو رنين منخفض مستمر</strong>
+                  </td>
+                  <td>
+                    عدم استواء الأرضية، أو ارتخاء أرجل/قواعد، أو تلامس أجزاء
+                    خارجية
+                  </td>
+                  <td>
+                    التأكد من استواء وقوف الجهاز وعدم وجود احتكاك خارجي واضح
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>صوت احتكاك أو خربشة أو طقطقة</strong>
+                  </td>
+                  <td>
+                    تلامس مواسير أو أغطية، أو ثلج ملامس للمروحة، أو خلل في
+                    المروحة
+                  </td>
+                  <td>
+                    تجنب العبث بالأجزاء الداخلية وطلب فحص فني إذا استمر الصوت
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>صوت «تكة» متكررة ثم فصل سريع</strong>
+                  </td>
+                  <td>
+                    محاولة إقلاع متكررة للضاغط، أو فصل الأوفرلود، أو عدم
+                    استقرار الجهد
+                  </td>
+                  <td>
+                    فصل التيار مؤقتاً والانتظار ثم طلب فحص فني إذا تكرر الصوت
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>صوت مرتفع مصحوب بضعف التجميد</strong>
+                  </td>
+                  <td>
+                    تراكم ثلج يعيق التبريد، أو مشكلة في المروحة/دورة التبريد،
+                    أو إجهاد الضاغط
+                  </td>
+                  <td>
+                    مراقبة التجميد وعدم إهمال الصوت وطلب فحص فني متخصص
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن العوامل البيئية والداخلية المؤثرة على الضوضاء -->
+      <section class="section-padding bg-light" id="environment-internal-factors">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">عوامل إضافية</span>
+            <h2 class="section-title">
+              عوامل داخلية ومحيطة قد تزيد من صوت واهتزاز الجهاز
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                أحياناً لا يكون السبب عطلاً معقداً في الموتور، بل عاملاً
+                محيطاً أو داخلياً يضخّم الصوت أو يجعل الاهتزاز أكثر وضوحاً:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>طبيعة الأرضية والمكان:</strong> الأرضيات غير المستوية
+                  أو الملساء جداً أو الفراغات الضيقة حول الجهاز قد تزيد من
+                  انتقال الاهتزاز أو صدى الصوت.
+                </li>
+                <li>
+                  <strong>تراكم الثلج الكثيف:</strong> الجليد المتراكم قد يضغط
+                  على أجزاء داخلية أو يلامس المروحة، مما يضيف صوتاً غير
+                  معتاد ويضعف التبريد.
+                </li>
+                <li>
+                  <strong>عدم استقرار التيار الكهربائي:</strong> تذبذب الجهد أو
+                  انخفاضه قد يجعل الإقلاع أكثر صعوبة ويصحبه صوت فصل أو
+                  تردد غير مستقر.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">أرضية</span>
+                <span class="stat-label"
+                  >الاستواء الجيد يقلل الاهتزاز والضوضاء</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">تهوية</span>
+                <span class="stat-label"
+                  >مسافة مناسبة تحسن التبريد وتقلل الإجهاد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">ثلج</span>
+                <span class="stat-label"
+                  >تراكم الجليد قد يسبب احتكاكاً أو إعاقة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">جهد</span>
+                <span class="stat-label"
+                  >استقرار الكهرباء يدعم إقلاعاً أكثر سلاسة</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند التعامل مع الصوت والاهتزاز -->
+      <section class="section-padding" id="noise-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تجنب هذه الأخطاء</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند ظهور صوت عالٍ أو اهتزاز
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تجاهل صوت «التكة» والفصل المتكرر</h3>
+                <p>
+                  ترك الجهاز يحاول الإقلاع ويفصل باستمرار قد يجهد ملفات
+                  الضاغط ومجموعة التشغيل، لذلك يُنصح بفصله مؤقتاً وفحصه.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>سحب أو إمالة الجهاز بعنف دون حذر</h3>
+                <p>
+                  تحريك الديب فريزر أو إمالته بشكل مفاجئ أو غير متزن قد يضغط
+                  على المواسير أو التوصيلات أو يسبب انزلاقاً غير آمن.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>الاعتماد على الكشط أو الفك العشوائي</h3>
+                <p>
+                  محاولة فك أجزاء داخلية أو إزالة ثلج بأدوات حادة قد تلحق
+                  ضرراً بالمواسير أو المروحة أو الحساسات.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن الفحص الآمن ومتى تطلب فني صيانة -->
+      <section class="section-padding bg-light" id="noise-service-section">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص والدعم الفني</span>
+            <h2 class="section-title">
+              متى تحتاج إلى فحص فني للأصوات العالية والاهتزاز؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>استمرار الصوت بعد ضبط الاستواء:</strong> إذا بقي
+                  الاهتزاز أو الصوت العالي واضحاً رغم ثبات الجهاز واستوائه.
+                </li>
+                <li>
+                  <strong>ارتباط الصوت بضعف أو توقف التجميد:</strong> عند
+                  ملاحظة تراجع التبريد أو ارتفاع حرارة الجوانب مع صوت غير
+                  طبيعي.
+                </li>
+                <li>
+                  <strong>أصوات احتكاك أو طرق أو تكة متكررة:</strong> هذه
+                  الحالات تستدعي تقييماً فنياً للمروحة أو الضاغط أو منظومة
+                  التبريد.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً للديب فريزر</h3>
+                <p>
+                  إذا كان الديب فريزر يصدر صوتاً مرتفعاً أو اهتزازاً غير
+                  معتاد، يمكنك حجز زيارة فحص منزلي أو التواصل عبر الخط الساخن
+                  لتحديد السبب بدقة وأمان.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة حول الأصوات والاهتزاز -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن الأصوات العالية والاهتزاز في الديب فريزر
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                هل اهتزاز الديب فريزر يعني بالضرورة تلف الموتور؟
+              </summary>
+              <div class="faq-answer">
+                ليس بالضرورة؛ فكثيراً ما ينتج الاهتزاز عن عدم استواء الأرضية
+                أو تلامس المواسير والأغطية، لكن الاهتزاز الشديد أو المستمر
+                المصحوب بأصوات غير طبيعية أو ضعف تبريد يستدعي الفحص.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                لماذا يزداد الصوت أحياناً في الديب فريزر النوفروست؟
+              </summary>
+              <div class="faq-answer">
+                قد يرتبط ذلك بمروحة التبريد نتيجة تراكم ثلج يلامس الريش أو
+                خلل في المروحة نفسها أو خلل في دورة الإذابة، كما قد يرتبط
+                بأسباب عامة مثل عدم الاستواء أو الضاغط.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ماذا يعني صوت «تكة» ثم توقف بعد ثوانٍ أو دقائق؟
+              </summary>
+              <div class="faq-answer">
+                غالباً يشير إلى محاولة إقلاع متكررة للضاغط أو فصل حماية
+                الأوفرلود بسبب إجهاد الإقلاع أو ضعف الجهد أو خلل في عناصر
+                التشغيل، ويُنصح بفصل الكهرباء مؤقتاً وطلب فحص فني إذا تكرر.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                متى يجب فصل الديب فريزر فوراً عند سماع صوت غير معتاد؟
+              </summary>
+              <div class="faq-answer">
+                يُستحسن فصل الكهرباء مؤقتاً إذا كان الصوت حاداً أو مصحوباً
+                بطقطقة/تكة متكررة أو سخونة غير معتادة أو رائحة أو توقف
+                التجميد، ثم التواصل لفحص الجهاز.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">نصائح التوفير • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  دون إجهاد الموتور أو زيادة فاتورة الكهرباء.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">⚡</div>
+              <div class="blog-body">
+                <span class="blog-date">صيانة وقائية • 5 دقائق قراءة</span>
+                <h3>خطوات تنظيف الديب فريزر النوفروست والديفروست بأمان</h3>
+                <p>
+                  الطريقة الصحيحة لإذابة الثلج وتنظيف الأدراج والمكثف الخلفي دون
+                  إتلاف مواسير الفريون الحساسة.
+                </p>
+                <a
+                  href="../خطوات-تنظيف-الديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

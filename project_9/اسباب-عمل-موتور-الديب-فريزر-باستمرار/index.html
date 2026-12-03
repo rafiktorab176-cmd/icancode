@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      لماذا يعمل ماتور الديب فريزر باستمرار؟ الأسباب والحلول | مدونة الصيانة
+      19580
+    </title>
+    <meta
+      name="description"
+      content="دليل شامل ومفصل عن أسباب عمل ماتور الديب فريزر باستمرار دون فصل: تلف كاوتش الباب وتراكم الثلج، ضعف التهوية أو اتساخ المكثف، خلل الحساس أو الثرموستات، نقص الفريون أو ضعف الضاغط، ومتى تطلب فني صيانة."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>لماذا يعمل ماتور الديب فريزر باستمرار؟</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشغيل الضاغط ودورة التبريد</span>
+            <h1 class="section-title">
+              لماذا يعمل ماتور الديب فريزر باستمرار؟ الأسباب الشائعة وكيفية
+              التصرف
+            </h1>
+            <p class="hero-desc">
+              الديب فريزر يعمل بنظام دورات تشغيل وفصل تلقائية بعد الوصول إلى
+              درجة التجميد المطلوبة، وعندما يستمر الماتور في العمل لفترات طويلة
+              دون راحة فقد يكون السبب تسرب حرارة عبر الباب أو ضعف تهوية أو تراكم
+              ثلج أو خللاً في الحساس أو دائرة التبريد؛ إليك الدليل الكامل لفهم
+              الأسباب ومعالجتها بأمان.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 9 دقائق</span>
+              <span>⚙️ الماتور، الكاوتش، التهوية، الحساس، ودورة التبريد</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن كيف يعمل الماتور ومتى يكون العمل الطويل مقبولاً أو غير طبيعي؟ -->
+      <section class="section-padding" id="motor-cycle-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">دورات التشغيل والفصل</span>
+            <h2 class="section-title">
+              متى يستمر ماتور الديب فريزر في العمل ومتى يُعد ذلك مشكلة؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                يستمر الضاغط في الدوران طالما أن درجة الحرارة الداخلية أعلى من
+                المستوى المضبوط أو أن طرد الحرارة للخارج بطيء، ويختلف الأمر بين
+                حالة مؤقتة وأخرى مستمرة:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>إطالة مؤقتة طبيعية:</strong> قد يطول زمن التشغيل
+                  مؤقتاً بعد إدخال كمية كبيرة من الأطعمة غير المجمدة، أو فتح
+                  الباب كثيراً، أو ارتفاع حرارة الجو المحيط، ثم يعود للانتظام
+                  بعد استقرار الحرارة.
+                </li>
+                <li>
+                  <strong>عمل مستمر دون وصول للبرودة المطلوبة:</strong> إذا ظل
+                  الماتور شغالاً لساعات طويلة متواصلة والتجميد ضعيف أو غير
+                  مستقر، فهذا يشير غالباً إلى تسرب حراري أو إعاقة تبريد أو خلل
+                  فني.
+                </li>
+                <li>
+                  <strong>عمل مستمر مع عدم الفصل رغم برودة عالية:</strong> قد
+                  يرتبط بخلل في قراءة حساس الحرارة أو الثرموستات أو لوحة التحكم
+                  ويستدعي فحصاً متخصصاً لتجنب إجهاد الجهاز وزيادة استهلاك
+                  الكهرباء.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">-18°C</span>
+                <span class="stat-label"
+                  >الدرجة القياسية الموصى بها للتجميد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">كاوتش</span>
+                <span class="stat-label"
+                  >تسرب الهواء الدافئ يطيل زمن عمل الماتور</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">تهوية</span>
+                <span class="stat-label"
+                  >ضعف طرد الحرارة يبطئ استقرار التبريد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label">فحص وتشخيص تشغيل الماتور بالمنزل</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب المتعلقة بالعزل والتهوية وتراكم الثلج -->
+      <section class="section-padding bg-light" id="door-ventilation-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الأكثر تكراراً</span>
+            <h2 class="section-title">
+              أسباب عمل الماتور باستمرار بسبب الباب، التهوية، وتراكم الثلج
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">عزل الباب والكاوتش</span>
+                <h3>عدم إحكام غلق الباب أو تلف الكاوتش</h3>
+                <p>
+                  تسرب الهواء الدافئ من الخارج بسبب كاوتش متشقق أو غير محكم أو
+                  ميلان الباب يرفع الحرارة الداخلية باستمرار، فيضطر الماتور
+                  للاستمرار في محاولة الوصول للبرودة المطلوبة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">طرد الحرارة للخارج</span>
+                <h3>ضعف التهوية حول الجهاز أو اتساخ المكثف</h3>
+                <p>
+                  تراكم الأتربة على شبكة المكثف أو وضع الديب فريزر في مكان مغلق
+                  أو شديد الحرارة يبطئ طرد الحرارة، فيستغرق التبريد وقتاً أطول
+                  ويزداد زمن عمل الماتور.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">إعاقة التبادل الحراري</span>
+                <h3>تراكم الثلج الكثيف أو سد فتحات الهواء</h3>
+                <p>
+                  تكون طبقة ثلج سميكة أو حجب فتحات الهواء يقلل كفاءة انتقال
+                  البرودة، مما يجعل الماتور يعمل لفترات أطول دون أن تنخفض حرارة
+                  الأدراج بالسرعة المعتادة.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن الأسباب الفنية في التحكم ودائرة التبريد -->
+      <section class="section-padding" id="technical-continuous-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الفنية</span>
+            <h2 class="section-title">
+              خلل الحساس والثرموستات ومشاكل دائرة التبريد والضاغط
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عندما تكون التهوية جيدة والباب مغلقاً بإحكام ومع ذلك يستمر
+                الماتور في العمل دون فصل طبيعي، غالباً ما يكون السبب فنياً
+                ويحتاج إلى فحص متخصص:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>خلل حساس الحرارة أو الثرموستات أو الكارتة:</strong>
+                  عدم استشعار درجة الحرارة بدقة أو استمرار إشارة التشغيل قد يمنع
+                  فصل الماتور في توقيته الطبيعي.
+                </li>
+                <li>
+                  <strong>نقص أو تسرب غاز الفريون:</strong> ضعف كفاءة الدورة
+                  التبريدية يجعل الوصول إلى درجة التجميد المطلوبة بطيئاً أو
+                  متعثراً، فيستمر الماتور في العمل لفترات طويلة.
+                </li>
+                <li>
+                  <strong>تراجع كفاءة الضاغط (الماتور):</strong> مع طول العمر
+                  التشغيلي أو الإجهاد المتكرر قد تضعف كفاءة ضغط الغاز داخل
+                  الموتور، مما يطيل زمن التشغيل ويضعف التجميد.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">Sensor</span>
+                <span class="stat-label"
+                  >حساس الحرارة أو الثرموستات يضبط الفصل والتشغيل</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فريون</span>
+                <span class="stat-label"
+                  >نقص الغاز يبطئ التبريد ويطيل التشغيل</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">مكثف</span>
+                <span class="stat-label"
+                  >تراكم الغبار يعيق طرد الحرارة للخارج</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">كارتة</span>
+                <span class="stat-label"
+                  >تتحكم في أوامر التشغيل والإذابة في الموديلات الحديثة</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن جدول ربط الأعراض المصاحبة بالسبب والإجراء -->
+      <section class="section-padding bg-light" id="continuous-run-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">مرجع التشخيص</span>
+            <h2 class="section-title">
+              كيف تربط استمرار عمل الماتور بالأعراض الأخرى؟
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>الحالة المصاحبة لعمل الماتور المستمر</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء الأول المقترح</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>التجميد ضعيف مع رطوبة أو ثلج قرب الباب</strong>
+                  </td>
+                  <td>
+                    تسرب هواء دافئ بسبب كاوتش غير محكم أو فتح متكرر أو عدم
+                    استواء الباب
+                  </td>
+                  <td>فحص كاوتش الباب وغلق الجهاز بإحكام وتقليل فتح الباب</td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>التجميد ضعيف مع حرارة مرتفعة حول الجهاز</strong>
+                  </td>
+                  <td>
+                    ضعف التهوية حول الديب فريزر، أو اتساخ المكثف، أو نقص الفريون
+                    أو ضعف الضاغط
+                  </td>
+                  <td>
+                    توفير مساحة تهوية وتنظيف الغبار وطلب فحص فني إذا استمر الضعف
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>تجميد مرتفع جداً أو مفرط دون فصل الماتور</strong>
+                  </td>
+                  <td>
+                    خلل في الثرموستات أو حساس الحرارة أو الكارتة، أو ضبط الحرارة
+                    على مستوى منخفض جداً
+                  </td>
+                  <td>
+                    مراجعة ضبط الحرارة أولاً ثم طلب فحص فني لتقييم التحكم
+                    والحساس
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>حدث ذلك بعد تحميل كمية كبيرة أو فصل كهرباء</strong>
+                  </td>
+                  <td>حمل حراري إضافي أو محاولة استعادة البرودة بعد انقطاع</td>
+                  <td>
+                    ترك الجهاز يعمل مع إغلاق الباب ومراقبة عودته للانتظام خلال
+                    ساعات
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن عادات الاستخدام التي تطيل فترة عمل الماتور -->
+      <section class="section-padding" id="habits-prolong-motor">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">عادات التشغيل</span>
+            <h2 class="section-title">
+              ممارسات يومية تجعل الماتور يعمل لفترات أطول دون حاجة
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">ممارسة #1</span>
+                <h3>إدخال أطعمة ساخنة أو كميات كبيرة دفعة واحدة</h3>
+                <p>
+                  وضع أطعمة دافئة أو كمية كبيرة غير مجمدة مرة واحدة يرفع الحرارة
+                  الداخلية بشدة، مما يطيل عمل الماتور لاستعادة التجميد.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">ممارسة #2</span>
+                <h3>كثرة فتح الباب أو تركه مفتوحاً لوقت طويل</h3>
+                <p>
+                  كل فتح للباب يدخل هواءً دافئاً ورطباً ويفقد جزءاً من البرودة
+                  المخزنة، فيضطر الماتور للعمل لفترة أطول لتعويض الفاقد.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">ممارسة #3</span>
+                <h3>تكديس المحتويات أمام فتحات الهواء</h3>
+                <p>
+                  حجب فتحات الهواء يبطئ توزيع البرودة داخل الأدراج، فيبقى
+                  الاستشعار الحراري منخفض الكفاءة ويطول زمن التشغيل.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن الفحص ومتى تطلب فني صيانة -->
+      <section class="section-padding bg-light" id="motor-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص والدعم الفني</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً إذا استمر الماتور في العمل؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>استمرار العمل لساعات طويلة مع ضعف التجميد:</strong>
+                  إذا لم تتحسن برودة الأدراج رغم غلق الباب بإحكام وتوفير
+                  التهوية.
+                </li>
+                <li>
+                  <strong>عدم الفصل رغم برودة زائدة أو تجمد مفرط:</strong> قد
+                  يدل على مشكلة في التحكم أو الحساس أو الثرموستات تحتاج فحصاً.
+                </li>
+                <li>
+                  <strong>ظهور أصوات غير معتادة أو سخونة زائدة:</strong> إذا
+                  صاحب التشغيل المستمر صوت احتكاك أو تكة متكررة أو حرارة غير
+                  مألوفة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً للديب فريزر</h3>
+                <p>
+                  إذا كان ماتور الديب فريزر يعمل باستمرار دون فصل منتظم أو
+                  بالتزامن مع ضعف التجميد، يمكنك حجز فحص منزلي أو الاتصال بالخط
+                  الساخن لتشخيص الحالة بأمان.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة حول عمل الماتور المستمر -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن عمل ماتور الديب فريزر باستمرار
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                هل عمل ماتور الديب فريزر باستمرار يضر به؟
+              </summary>
+              <div class="faq-answer">
+                التشغيل الطويل المتواصل يرفع استهلاك الكهرباء ويزيد الإجهاد
+                التشغيلي على الماتور ومكونات التبريد، خاصة إذا كان ناتجاً عن ضعف
+                التهوية أو تسرب حرارة أو خلل في الدائرة، لذلك يُنصح بمعرفة السبب
+                ومعالجته مبكراً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل تلف كاوتش الباب يجعل الماتور يعمل دون توقف؟
+              </summary>
+              <div class="faq-answer">
+                نعم، تسرب الهواء الدافئ عبر كاوتش غير محكم يرفع الحرارة داخل
+                الجهاز باستمرار ويزيد الرطوبة وتراكم الثلج، مما يطيل فترة عمل
+                الماتور لمحاولة الحفاظ على التجميد.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل نقص الفريون يسبب استمرار عمل الماتور مع ضعف التجميد؟
+              </summary>
+              <div class="faq-answer">
+                نعم، نقص أو تسرب غاز الفريون يقلل من كفاءة سحب الحرارة من
+                الداخل، فيبقى الماتور شغالاً لفترات طويلة بينما يكون التجميد
+                أضعف من المعتاد، وهذه الحالة تتطلب فحصاً فنياً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ماذا أفعل أولاً إذا لاحظت أن الماتور لا يفصل؟
+              </summary>
+              <div class="faq-answer">
+                تأكد من إحكام غلق الباب وسلامة الكاوتش، ومراجعة ضبط الحرارة،
+                وعدم حجب فتحات الهواء، وتوفير تهوية جيدة حول الجهاز؛ وإذا استمر
+                التشغيل غير المنتظم أو ضعف التجميد فاطلب فحصاً فنياً.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">نصائح التوفير • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  دون إجهاد الموتور أو زيادة فاتورة الكهرباء.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">⚡</div>
+              <div class="blog-body">
+                <span class="blog-date">صيانة وقائية • 5 دقائق قراءة</span>
+                <h3>خطوات تنظيف الديب فريزر النوفروست والديفروست بأمان</h3>
+                <p>
+                  الطريقة الصحيحة لإذابة الثلج وتنظيف الأدراج والمكثف الخلفي دون
+                  إتلاف مواسير الفريون الحساسة.
+                </p>
+                <a
+                  href="../خطوات-تنظيف-الديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>
