@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل عمل الموتور باستمرار دون فصل | موسوعة الأعطال 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل عمل الموتور باستمرار دون فصل في الديب فريزر: تلف حساس الحرارة أو الترموستات، تسريب غاز التبريد، عدم إحكام غلق الباب، أو تراكم الأتربة على المكثف، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل عمل الموتور باستمرار دون فصل</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">فصل الموتور وتأثر الدوائر</span>
+            <h1 class="section-title">
+              عطل عمل الموتور باستمرار دون فصل
+            </h1>
+            <p class="hero-desc">
+              يحدث بسبب تلف حساس الحرارة أو الترموستات، تسريب غاز التبريد، عدم
+              إحكام غلق الباب، أو تراكم الأتربة على المكثف[span_0](start_span)[span_0](end_span). تعرف على
+              أسباب استمرار تشغيل الموتور دون راحة، وكيف يرفع ذلك الحمل
+              والاستهلاك ويؤثر على عمر الجهاز وكفاءة التجميد.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>🔄 عمل الموتور باستمرار، حساس الحرارة، تسريب الغاز، المكثف</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على استمرار عمل الموتور -->
+      <section class="section-padding" id="continuous-run-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">لماذا لا يفصل الموتور؟</span>
+            <h2 class="section-title">
+              كيف يؤدي خلل التحكم أو التبريد أو الغلق إلى عمل الموتور دون فصل؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                في الظروف الطبيعية يمر الموتور بدورات تشغيل وفصل متوازنة بعد
+                وصول التبريد إلى المستوى المطلوب، وعندما يستمر الموتور في
+                العمل دون فصل فهذا يشير إلى أن الدائرة لا تصل إلى نقطة الفصل
+                أو أن هناك خللاً في الاستشعار أو التبريد[span_1](start_span)[span_1](end_span):
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>خلل الاستشعار أو التحكم:</strong> تلف حساس الحرارة أو
+                  الترموستات قد يجعل الجهاز يقرأ حرارة أعلى من الواقع أو لا
+                  يصدر أمر الفصل في الوقت المناسب[span_2](start_span)[span_2](end_span).
+                </li>
+                <li>
+                  <strong>نقص التبريد أو تسرب الغاز:</strong> تسريب غاز
+                  التبريد يضعف قدرة التجميد، فيظل الموتور شغالاً محاولاً
+                  الوصول للدرجة المطلوبة دون جدوى[span_3](start_span)[span_3](end_span).
+                </li>
+                <li>
+                  <strong>تسرب الحرارة وسوء تبديدها:</strong> عدم إحكام غلق
+                  الباب يدخل حرارة ورطوبة باستمرار، وتراكم الأتربة على المكثف
+                  يضعف طرد الحرارة، مما يطيل زمن التشغيل[span_4](start_span)[span_4](end_span).
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الحساس والترموستات</span>
+                <span class="stat-label"
+                  >تلفهما قد يمنع أو يؤخر فصل الموتور[span_5](start_span)[span_5](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">غاز التبريد</span>
+                <span class="stat-label"
+                  >تسريبه يطيل التشغيل لضعف كفاءة التبريد[span_6](start_span)[span_6](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الباب والمكثف</span>
+                <span class="stat-label"
+                  >عدم إحكام الغلق أو غبار المكثف يزيد الحمل[span_7](start_span)[span_7](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص وتشخيص استمرار عمل الموتور بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب الرئيسية للعطل -->
+      <section class="section-padding bg-light" id="continuous-run-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الجذرية</span>
+            <h2 class="section-title">
+              الأسباب الرئيسية لعمل موتور الديب فريزر باستمرار دون فصل
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">التحكم الحراري</span>
+                <h3>تلف حساس الحرارة أو الترموستات</h3>
+                <p>
+                  عند تلف حساس الحرارة أو الترموستات قد تبقى دائرة التشغيل
+                  مفعّلة باستمرار أو لا تستجيب للوصول إلى درجة التجميد
+                  المطلوبة، فيستمر الموتور في العمل دون فصل[span_8](start_span)[span_8](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">دائرة التبريد</span>
+                <h3>تسريب غاز التبريد</h3>
+                <p>
+                  نقص أو تسريب غاز التبريد يقلل من كفاءة التبريد داخل الحجرات،
+                  فيستمر الموتور في الدوران في محاولة لتعويض نقص التبريد دون
+                  بلوغ الدرجة المناسبة بسهولة[span_9](start_span)[span_9](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الغلق والتهوية</span>
+                <h3>عدم إحكام غلق الباب أو تراكم الأتربة على المكثف</h3>
+                <p>
+                  تسرب الهواء الدافئ بسبب عدم إحكام غلق الباب أو تراكم
+                  الأتربة على المكثف يرفع الحمل الحراري على الديب فريزر
+                  ويجعل الموتور يعمل لفترات متواصلة دون فصل[span_10](start_span)[span_10](end_span).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="continuous-run-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              جدول تشخيص أسباب عمل الموتور دون فصل والحلول المناسبة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>الموتور شغال باستمرار والتجميد ضعيف أو غير مكتمل</strong>
+                  </td>
+                  <td>
+                    تسريب غاز التبريد أو عدم إحكام غلق الباب أو تراكم الأتربة
+                    على المكثف
+                  </td>
+                  <td>
+                    فحص إحكام الباب وتنظيف المكثف، وفحص الدائرة والغاز بواسطة
+                    فني متخصص لمعالجة التسريب وإعادة الشحن بعد الإصلاح
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>الموتور لا يفصل رغم وصول البرودة أو استقرار الوضع</strong>
+                  </td>
+                  <td>
+                    تلف حساس الحرارة أو الترموستات أو خلل في منظومة التحكم
+                  </td>
+                  <td>
+                    اختبار حساس الحرارة والترموستات ودائرة التحكم واستبدال
+                    القطعة التالفة بأخرى متوافقة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>استمرار التشغيل مع تكون صقيع أو رطوبة قرب الباب</strong>
+                  </td>
+                  <td>
+                    عدم إحكام غلق الباب أو ضعف الجوان
+                  </td>
+                  <td>
+                    فحص جوان الباب واستواء الغلق، وتنظيف أو إصلاح أو استبدال
+                    الجوان عند الحاجة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>سخونة ملحوظة حول الجهاز مع عمل متواصل للموتور</strong>
+                  </td>
+                  <td>
+                    تراكم الأتربة على المكثف أو ضعف التهوية حول الجهاز
+                  </td>
+                  <td>
+                    فصل الكهرباء وتنظيف المكثف من الأتربة وتحسين التهوية حول
+                    الديب فريزر
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن فحوصات أولية لتخفيف الحمل على الموتور -->
+      <section class="section-padding bg-light" id="continuous-run-checks">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">خطوات أولية</span>
+            <h2 class="section-title">
+              ماذا يمكنك مراجعته سريعاً عند استمرار عمل الموتور؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                مراجعة الجوان والباب والمكثف تساعد على استبعاد الأسباب السريعة
+                وتخفيف الحمل الحراري ريثما يتم الفحص الكامل[span_11](start_span)[span_11](end_span):
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تأكد من إحكام غلق الباب:</strong> افحص الجوان وتأكد
+                  من غلق الباب بالكامل وعدم وجود ما يمنع إغلاقه[span_12](start_span)[span_12](end_span).
+                </li>
+                <li>
+                  <strong>تفقد المكثف والتهوية:</strong> تأكد من نظافة المكثف من
+                  الأتربة وعدم حجب التهوية خلف أو حول الجهاز[span_13](start_span)[span_13](end_span).
+                </li>
+                <li>
+                  <strong>راقب كفاءة التبريد واطلب الفحص:</strong> إذا استمر
+                  الموتور دون فصل أو لاحظت ضعف التبريد أو شكا في الحساس أو
+                  الترموستات أو تسريب الغاز، فاحجز فحصاً فنياً[span_14](start_span)[span_14](end_span).
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">غلق محكم</span>
+                <span class="stat-label"
+                  >يمنع دخول الحرارة المستمرة من الباب[span_15](start_span)[span_15](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">مكثف نظيف</span>
+                <span class="stat-label"
+                  >يساعد على تصريف الحرارة بكفاءة[span_16](start_span)[span_16](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فحص التحكم</span>
+                <span class="stat-label"
+                  >التأكد من سلامة الحساس والترموستات[span_17](start_span)[span_17](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فحص الغاز</span>
+                <span class="stat-label"
+                  >اكتشاف أي تسريب لغاز التبريد مبكراً[span_18](start_span)[span_18](end_span)</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند استمرار عمل الموتور -->
+      <section class="section-padding" id="continuous-run-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند عمل الموتور باستمرار دون فصل
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تجاهل استمرار التشغيل لفترات طويلة</h3>
+                <p>
+                  ترك الموتور يعمل باستمرار دون فصل يرفع استهلاك الكهرباء
+                  ويزيد الإجهاد الحراري والميكانيكي على مكونات الجهاز.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>إهمال تراكم الأتربة على المكثف أو عدم إحكام الباب</h3>
+                <p>
+                  عدم معالجة غبار المكثف أو تسرب الهواء عبر الباب يبقي الحمل
+                  مرتفعاً ويمنع استقرار الدورات الطبيعية[span_19](start_span)[span_19](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>تخمين السبب دون فحص الحساس والترموستات وغاز التبريد</h3>
+                <p>
+                  تعدد الأسباب المحتملة يتطلب فحصاً منظماً لتحديد ما إذا كان
+                  الخلل في الحساس أو الترموستات أو غاز التبريد أو الغلق
+                  والتهوية[span_20](start_span)[span_20](end_span).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="continuous-run-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تحتاج إلى فحص فني لعطل عمل الموتور باستمرار؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>عدم فصل الموتور لفترات طويلة:</strong> يستدعي فحص
+                  حساس الحرارة، الترموستات، غاز التبريد، الباب، والمكثف.
+                </li>
+                <li>
+                  <strong>تراجع التجميد مع تشغيل مستمر للموتور:</strong> قد
+                  يدل على تسريب غاز التبريد أو تسرب هواء أو سوء تهوية.
+                </li>
+                <li>
+                  <strong>الرغبة في الحفاظ على كفاءة الجهاز وتقليل الاستهلاك:</strong>
+                  التشخيص المبكر يحمي الموتور ويحافظ على أداء التجميد.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً لتشخيص استمرار تشغيل الموتور</h3>
+                <p>
+                  إذا كان موتور الديب فريزر يعمل باستمرار دون فصل، يمكنك حجز
+                  زيارة فحص منزلي أو التواصل عبر الخط الساخن لتحديد السبب
+                  وإصلاحه.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن عطل عمل الموتور باستمرار دون فصل
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                ما أسباب عمل موتور الديب فريزر باستمرار دون فصل؟
+              </summary>
+              <div class="faq-answer">
+                يحدث ذلك بسبب تلف حساس الحرارة أو الترموستات، تسريب غاز
+                التبريد، عدم إحكام غلق الباب، أو تراكم الأتربة على المكثف.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف يسبب تسريب غاز التبريد استمرار عمل الموتور؟
+              </summary>
+              <div class="faq-answer">
+                عند تسرب غاز التبريد تنخفض قدرة الدائرة على سحب الحرارة
+                وتحقيق التجميد المطلوب، فيستمر الموتور في العمل محاولاً الوصول
+                للدرجة المضبوطة[span_21](start_span)[span_21](end_span).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يؤثر عدم إحكام غلق الباب أو غبار المكثف على فصل الموتور؟
+              </summary>
+              <div class="faq-answer">
+                نعم، دخول الهواء الدافئ بسبب عدم إحكام غلق الباب أو ضعف تبديد
+                الحرارة بسبب تراكم الأتربة على المكثف يزيد الحمل الحراري
+                ويطيل زمن تشغيل الموتور قبل الوصول للفصل[span_22](start_span)[span_22](end_span).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ما دور حساس الحرارة والترموستات في هذا العطل؟
+              </summary>
+              <div class="faq-answer">
+                تلف حساس الحرارة أو الترموستات قد يؤدي إلى عدم استشعار الوصول
+                للحرارة المطلوبة أو عدم فصل دائرة التشغيل في وقتها الطبيعي.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">أعطال ومقالات مرتبطة بالموتور والتبريد</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">🔌</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل توقف موتور الديب فريزر عن العمل</h3>
+                <p>
+                  تعرف على أسباب توقف الموتور مثل الريليه أو الأوفرلود،
+                  انقطاع التيار أو ضعف الجهد، الترموستات أو الكارتة، أو احتراق
+                  ملفات الكباس[span_23](start_span)[span_23](end_span).
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل ضعف التجميد وعدم تجميد الطعام في الديب فريزر</h3>
+                <p>
+                  تعرف على أسباب ضعف التجميد مثل نقص أو تسرب الفريون، ضعف
+                  الكباس، خلل الترموستات أو الحساس، أو انسداد الفلتر
+                  والكابلري[span_24](start_span)[span_24](end_span).
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 8 دقائق قراءة</span>
+                <h3>
+                  8 عادات تقلل استهلاك الكهرباء للديب فريزر بنسبة تصل إلى 30%
+                </h3>
+                <p>
+                  عادات يومية ودورية بسيطة تخفف الحمل عن الموتور وتخفض فاتورة
+                  الكهرباء مع ثبات التجميد.
+                </p>
+                <a
+                  href="../تقليل-استهلاك-الكهرباء-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل إضاءة لمبة الإنذار أو صوت التنبيه في الديب فريزر | موسوعة الأعطال
+      19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل إضاءة لمبة الإنذار أو صوت التنبيه في الديب فريزر: ينبه عادةً إلى ارتفاع درجة الحرارة الداخلية أو ترك الباب مفتوحاً أو عطل في حساس الحرارة، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل إضاءة لمبة الإنذار أو صوت التنبيه</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">مؤشر تحذير حراري</span>
+            <h1 class="section-title">
+              عطل إضاءة لمبة الإنذار أو صوت التنبيه في الديب فريزر
+            </h1>
+            <p class="hero-desc">
+              ينبه عادةً إلى ارتفاع درجة الحرارة الداخلية أو ترك الباب مفتوحاً
+              أو عطل في حساس الحرارة. تعرف على دلالات لمبة الإنذار وصوت التنبيه
+              وكيفية التحقق السريع من الباب والحرارة قبل طلب الفحص الفني.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span
+                >🚨 لمبة الإنذار، صوت التنبيه، ارتفاع الحرارة، الباب مفتوح، حساس
+                الحرارة</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على لمبة الإنذار وصوت التنبيه -->
+      <section class="section-padding" id="alarm-light-sound-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تمييز الحالة بدقة</span>
+            <h2 class="section-title">
+              ما دلالة إضاءة لمبة الإنذار أو صدور صوت التنبيه؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                إضاءة لمبة الإنذار أو انطلاق صوت التنبيه هي إشارة تحذيرية مبكرة
+                تساعدك على اكتشاف تغيّر ظروف التشغيل داخل الفريزر:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>ارتفاع درجة الحرارة الداخلية:</strong> قد يرتفع
+                  الإنذار عند وضع كمية كبيرة من الأطعمة غير المبردة دفعة واحدة،
+                  أو بعد انقطاع الكهرباء، أو عند ضعف كفاءة التبريد.
+                </li>
+                <li>
+                  <strong>ترك الباب مفتوحاً أو غير محكم الغلق:</strong> إذا لم
+                  يُغلق الباب جيداً أو بقي مفتوحاً لفترة، يتسرب الهواء البارد
+                  وترتفع الحرارة الداخلية فيعمل التنبيه.
+                </li>
+                <li>
+                  <strong>عطل في حساس الحرارة:</strong> قد تعطي قراءة غير دقيقة
+                  لدرجة الحرارة أو ترسل إشارة تحذير رغم استقرار حالة التجميد
+                  الفعلية.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">حرارة داخلية</span>
+                <span class="stat-label"
+                  >ارتفاع درجة الحرارة الداخلية من أبرز أسباب التنبيه</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الباب مفتوح</span>
+                <span class="stat-label"
+                  >ترك الباب مفتوحاً أو موارباً يطلق إنذار التنبيه</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">حساس الحرارة</span>
+                <span class="stat-label"
+                  >عطل حساس الحرارة قد يسبب إنذاراً أو قراءة غير سليمة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص الحساس ودائرة التبريد بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب والاحتمالات الرئيسية -->
+      <section class="section-padding bg-light" id="alarm-light-sound-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب والاحتمالات</span>
+            <h2 class="section-title">
+              الأسباب الرئيسية لإضاءة لمبة الإنذار أو صوت التنبيه
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">التبريد والحرارة</span>
+                <h3>ارتفاع درجة الحرارة الداخلية</h3>
+                <p>
+                  عندما تتجاوز الحرارة داخل الكابينة الحد المسموح به بسبب حمل
+                  حراري جديد أو ضعف التبريد، تضيء لمبة الإنذار أو يصدر صوت
+                  التنبيه لتنبيهك مبكراً لحماية الأطعمة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">إغلاق الباب</span>
+                <h3>ترك الباب مفتوحاً</h3>
+                <p>
+                  ترك الباب مفتوحاً أو عدم إحكام غلقه بسبب عائق أو تلف الجوان
+                  يؤدي إلى دخول الهواء الدافئ وارتفاع الحرارة وتفعيل صوت أو ضوء
+                  التنبيه.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">التحكم والاستشعار</span>
+                <h3>عطل في حساس الحرارة</h3>
+                <p>
+                  حدوث خلل أو عطل في حساس الحرارة قد يؤدي إلى تنبيه متكرر أو غير
+                  متوقع، أو يؤثر على متابعة درجة الحرارة الحقيقية داخل الفريزر.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="alarm-light-sound-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              جدول تشخيص لمبة الإنذار أو صوت التنبيه والحلول المناسبة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong
+                      >صوت تنبيه أو إنذار يظهر بعد فتح الباب أو عدم إحكام
+                      غلقه</strong
+                    >
+                  </td>
+                  <td>ترك الباب مفتوحاً أو عدم إحكام إغلاقه</td>
+                  <td>
+                    غلق الباب بإحكام والتأكد من عدم وجود عبوات تعيق الغلق أو
+                    تمنع التصاق الكاوتش
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong
+                      >إضاءة لمبة الإنذار مع شعور بدفء داخل الفريزر أو بعد تحميل
+                      أطعمة</strong
+                    >
+                  </td>
+                  <td>ارتفاع درجة الحرارة الداخلية</td>
+                  <td>
+                    تقليل فتح الباب، والتأكد من عدم تكديس الأطعمة ومن استقرار
+                    التبريد ومراقبة انخفاض الإنذار تدريجياً
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong
+                      >استمرار الإنذار أو تكراره رغم إغلاق الباب واستقرار
+                      التجميد</strong
+                    >
+                  </td>
+                  <td>عطل في حساس الحرارة أو خلل في دائرة التحكم</td>
+                  <td>
+                    فحص واختبار حساس الحرارة ودائرة التبريد بواسطة فني متخصص
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>إنذار متواصل مع ضعف ملحوظ في التجميد</strong>
+                  </td>
+                  <td>
+                    ارتفاع درجة الحرارة الداخلية نتيجة خلل في التبريد أو حساس
+                    الحرارة
+                  </td>
+                  <td>
+                    طلب فحص فني عاجل لتشخيص سبب ارتفاع الحرارة ومعالجته قبل تلف
+                    المخزون الغذائي
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن خطوات الفحص السريع -->
+      <section class="section-padding bg-light" id="alarm-light-sound-steps">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">خطوات عملية</span>
+            <h2 class="section-title">
+              خطوات سريعة عند إضاءة لمبة الإنذار أو صدور صوت التنبيه
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عند ظهور التنبيه، يساعد التحقق السريع من النقاط التالية على
+                تحديد ما إذا كان السبب ترك الباب مفتوحاً أو ارتفاع درجة الحرارة
+                الداخلية أو عطل في حساس الحرارة:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تأكد من غلق الباب بإحكام:</strong> افحص أن الباب مغلق
+                  تماماً وأن لا شيء يعيق غلقه أو يبقي الكاوتش مفتوحاً.
+                </li>
+                <li>
+                  <strong>تحقق من درجة الحرارة الداخلية:</strong> لاحظ هل يوجد
+                  ارتفاع في درجة الحرارة الداخلية نتيجة حمل حراري حديث أو ضعف
+                  تجميد.
+                </li>
+                <li>
+                  <strong>راقب استمرار الإنذار دون سبب واضح:</strong> إذا استمر
+                  التنبيه رغم إحكام الباب وبرودة الفريزر فقد يشير ذلك إلى عطل في
+                  حساس الحرارة ويستدعي فحصاً فنياً.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">غلق محكم</span>
+                <span class="stat-label"
+                  >يمنع تسرب البرودة المرتبط بترك الباب مفتوحاً</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">مراقبة الحرارة</span>
+                <span class="stat-label"
+                  >تساعد على اكتشاف ارتفاع درجة الحرارة الداخلية مبكراً</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فحص الحساس</span>
+                <span class="stat-label"
+                  >ضروري عند استمرار التنبيه دون مبرر حراري واضح</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">حماية الأطعمة</span>
+                <span class="stat-label"
+                  >الاستجابة السريعة تحافظ على سلامة التجميد</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة مع لمبة الإنذار وصوت التنبيه -->
+      <section class="section-padding" id="alarm-light-sound-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند ظهور لمبة الإنذار أو صوت التنبيه
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تجاهل التنبيه لفترات طويلة دون التحقق من الباب</h3>
+                <p>
+                  قد يكون السبب ببساطة ترك الباب مفتوحاً أو غير محكم الغلق،
+                  وإهماله يؤدي إلى ارتفاع درجة الحرارة الداخلية وتراكم الثلج.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>فتح الباب مراراً لمتابعة حالة الإنذار</h3>
+                <p>
+                  كثرة فتح الباب تزيد من دخول الهواء الدافئ وتبطئ عودة درجة
+                  الحرارة الداخلية إلى وضعها الطبيعي.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>
+                  إهمال الإنذار المستمر الذي يُرجح وجود عطل في حساس الحرارة
+                </h3>
+                <p>
+                  استمرار الإشارة التحذيرية دون مبرر واضح قد يدل على عطل في حساس
+                  الحرارة أو مشكلة في التبريد تستدعي فحصاً متخصصاً.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section
+        class="section-padding bg-light"
+        id="alarm-light-sound-service-call"
+      >
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً لإضاءة لمبة الإنذار أو صوت التنبيه؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>استمرار الإنذار رغم غلق الباب بإحكام:</strong> قد يدل
+                  على عطل في حساس الحرارة أو استمرار ارتفاع درجة الحرارة
+                  الداخلية.
+                </li>
+                <li>
+                  <strong>ارتفاع درجة الحرارة الداخلية مع ضعف التجميد:</strong>
+                  يستدعي فحص منظومة التبريد لتحديد السبب ومعالجته.
+                </li>
+                <li>
+                  <strong>تكرر صوت التنبيه أو لمبة الإنذار بشكل منتظم:</strong>
+                  للتأكد من سلامة حساس الحرارة ودائرة التحكم.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً للحساس والتبريد</h3>
+                <p>
+                  إذا استمرت لمبة الإنذار في الإضاءة أو تكرر صوت التنبيه بسبب
+                  ارتفاع درجة الحرارة الداخلية أو احتمال وجود عطل في حساس
+                  الحرارة، يمكنك حجز زيارة فحص منزلي أو الاتصال بالخط الساخن.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن إضاءة لمبة الإنذار أو صوت التنبيه
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                إلى ماذا ينبه عادةً إضاءة لمبة الإنذار أو صوت التنبيه في الديب
+                فريزر؟
+              </summary>
+              <div class="faq-answer">
+                ينبه عادةً إلى ارتفاع درجة الحرارة الداخلية أو ترك الباب مفتوحاً
+                أو عطل في حساس الحرارة.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ماذا أفعل أولاً عند سماع صوت التنبيه أو رؤية لمبة الإنذار؟
+              </summary>
+              <div class="faq-answer">
+                تحقق أولاً من غلق الباب بإحكام وعدم تركه مفتوحاً، ثم راقب ما إذا
+                كان هناك ارتفاع في درجة الحرارة الداخلية أو استمرار للتنبيه
+                يستدعي فحص حساس الحرارة.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن أن يضيء الإنذار بسبب عطل في حساس الحرارة فقط؟
+              </summary>
+              <div class="faq-answer">
+                نعم، قد يرتبط الإنذار بعطل في حساس الحرارة، ولذلك يُنصح بفحص
+                الحساس والتبريد إذا استمر التنبيه رغم غلق الباب.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                متى يجب طلب فحص فني لإنذار الديب فريزر؟
+              </summary>
+              <div class="faq-answer">
+                عند استمرار لمبة الإنذار أو صوت التنبيه رغم التأكد من غلق الباب،
+                أو إذا صاحب الإنذار ارتفاع مستمر في درجة الحرارة الداخلية وضعف
+                في التجميد.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">
+              أعطال ومقالات مرتبطة بالباب والثلج وتسريب المياه
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">🚪</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل تلف أو ارتخاء كاوتش باب الفريزر</h3>
+                <p>
+                  تعرف على كيف يؤدي تلف أو ارتخاء كاوتش الباب إلى تسرب الهواء
+                  البارد وتكون شبورة أو ثلج كثيف حول الباب وفحص المغناطيس أو
+                  استبدال الجوان.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">💧</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل تسريب المياه أسفل أو داخل الفريزر</h3>
+                <p>
+                  تعرف على أسباب تسريب المياه مثل انسداد فتحة أو خرطوم الصرف
+                  بالثلج أو الشوائب أو خروج حوض الصرف الخلفي عن مكانه أو تشققه.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 8 دقائق قراءة</span>
+                <h3>
+                  8 عادات تقلل استهلاك الكهرباء للديب فريزر بنسبة تصل إلى 30%
+                </h3>
+                <p>
+                  عادات تساعد على الحفاظ على كفاءة الفريزر وتقليل تسرب البرودة
+                  والحمل على التبريد.
+                </p>
+                <a
+                  href="../تقليل-استهلاك-الكهرباء-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

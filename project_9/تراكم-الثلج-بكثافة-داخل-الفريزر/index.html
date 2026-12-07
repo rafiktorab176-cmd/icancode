@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل تراكم الثلج بكثافة داخل الديب فريزر | موسوعة الأعطال 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل تراكم الثلج بكثافة داخل الديب فريزر: تلف سخان الإذابة، الثرموديسك، أو التايمر في النوفروست، أو دخول هواء رطب باستمرار بسبب ضعف جوان الباب، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل تراكم الثلج بكثافة داخل الديب فريزر</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشخيص الأعطال والحلول</span>
+            <h1 class="section-title">
+              عطل تراكم الثلج بكثافة داخل الديب فريزر
+            </h1>
+            <p class="hero-desc">
+              يرتبط بتلف سخان الإذابة، الثرموديسك، أو التايمر في النوفروست، أو
+              دخول هواء رطب باستمرار بسبب ضعف جوان الباب. تعرف على أسباب تكون
+              الثلج الكثيف، وكيفية تشخيصه ومعالجته قبل إعاقة الأدراج أو إضعاف
+              التبريد.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>🧊 تراكم الثلج، سخان الإذابة، الثرموديسك، جوان الباب</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على تراكم الثلج الكثيف -->
+      <section class="section-padding" id="frost-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">لماذا يتراكم الثلج؟</span>
+            <h2 class="section-title">
+              كيف يتكون الثلج بكثافة داخل الديب فريزر؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                يتكون الثلج عندما تتكثف الرطوبة داخل الحجرات الباردة وتتجمد؛
+                وفي النوفروست يُفترض أن تمنع دورة الإذابة تراكم الطبقات
+                السميكة، بينما في الديفروست يتراكم الثلج تدريجياً مع الوقت:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تعطل دورة الإذابة في النوفروست:</strong> تلف سخان
+                  الإذابة، أو الثرموديسك، أو التايمر (أو عناصر التحكم
+                  المسؤولة عن الإذابة) يمنع إذابة الصقيع المتكون على المبخر،
+                  فيتراكم الثلج ويعيق مرور الهواء.
+                </li>
+                <li>
+                  <strong>دخول الهواء الرطب باستمرار:</strong> ضعف جوان الباب أو
+                  عدم إحكام غلقه أو فتح الباب لفترات طويلة يدخل هواءً محملاً
+                  بالرطوبة يترجم إلى صقيع وثلج متزايد.
+                </li>
+                <li>
+                  <strong>أثر تراكم الثلج على الأداء:</strong> يؤدي الثلج
+                  الكثيف إلى صعوبة فتح وسحب الأدراج، وانخفاض انسياب التبريد،
+                  وزيادة زمن تشغيل الموتور.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الإذابة</span>
+                <span class="stat-label"
+                  >تلف السخان أو الثرموديسك أو التايمر يوقف إذابة النوفروست</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الجوان</span>
+                <span class="stat-label"
+                  >ضعف كاوتش الباب يسبب دخول رطوبة مستمرة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الهواء</span>
+                <span class="stat-label"
+                  >انسداد المجاري بالثلج يضعف توزيع التجميد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >تشخيص وإصلاح تراكم الثلج بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب الرئيسية لتراكم الثلج -->
+      <section class="section-padding bg-light" id="frost-main-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الجذرية</span>
+            <h2 class="section-title">
+              الأسباب الشائعة لتراكم الثلج بكثافة داخل الديب فريزر
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">منظومة الإذابة في النوفروست</span>
+                <h3>تلف سخان الإذابة، الثرموديسك، أو التايمر</h3>
+                <p>
+                  في موديلات النوفروست، إذا تعطل سخان الإذابة أو الثرموديسك أو
+                  التايمر (أو انسد مسار التصريف)، يتراكم الصقيع ويتحول إلى
+                  كتل ثلجية تعيق التبريد وحركة الأدراج.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تسرب الرطوبة</span>
+                <h3>دخول هواء رطب باستمرار بسبب ضعف جوان الباب</h3>
+                <p>
+                  تآكل أو تشقق أو ارتخاء جوان الباب يسمح بتسرب الهواء الرطب
+                  إلى الداخل بشكل متواصل، مما يغذي تكون الثلج حتى لو كانت
+                  منظومة التبريد تعمل.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">عوامل تشغيلية</span>
+                <h3>إهمال الإذابة الدورية في الديفروست أو فتح الباب كثيراً</h3>
+                <p>
+                  في الديفروست يؤدي تأجيل الإذابة إلى سماكة طبقة الثلج، كما أن
+                  كثرة فتح الباب أو وضع أطعمة دافئة مكشوفة يرفع الرطوبة
+                  الداخلية في مختلف الموديلات.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="frost-diagnosis-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              جدول تشخيص أسباب تراكم الثلج والحلول المناسبة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>تراكم ثلج كثيف خلف الأدراج أو على المبخر في النوفروست</strong>
+                  </td>
+                  <td>
+                    تلف سخان الإذابة، أو الثرموديسك، أو التايمر، أو خلل في
+                    مسار التصريف
+                  </td>
+                  <td>
+                    فحص السخان والثرموديسك والـتايمر ودائرة الإذابة وتسليك
+                    التصريف بواسطة فني متخصص واستبدال القطعة التالفة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>تكون ثلج أو صقيع قرب حواف الباب مع رطوبة أو ندى</strong>
+                  </td>
+                  <td>
+                    دخول هواء رطب باستمرار بسبب ضعف جوان الباب أو عدم إحكام
+                    غلق الباب
+                  </td>
+                  <td>
+                    تنظيف الجوان وفحص إحكامه، وضبط استواء الباب أو تغيير
+                    كاوتش الباب التالف
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>طبقة ثلج متزايدة في ديب فريزر ديفروست</strong>
+                  </td>
+                  <td>
+                    تأخر دورة الإذابة الدورية أو زيادة الرطوبة داخل الحوض
+                  </td>
+                  <td>
+                    إذابة الثلج بأمان دون أدوات حادة، وتغطية الأطعمة جيداً،
+                    والتأكد من إحكام غلق الغطاء
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>ثلج كثيف مصحوب بضعف ملحوظ في التجميد</strong>
+                  </td>
+                  <td>
+                    انسداد مجاري الهواء بالثلج أو استمرار تسرب الهواء الدافئ
+                    الرطب
+                  </td>
+                  <td>
+                    إزالة الثلج وإعادة ضبط دورة الإذابة والغلق، وفحص كفاءة
+                    التبريد بعد إذابة الثلج بالكامل
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن خطوات آمنة للتعامل مع الثلج المتراكم -->
+      <section class="section-padding bg-light" id="safe-frost-handling">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تعامل آمن</span>
+            <h2 class="section-title">
+              كيف تتعامل مع الثلج المتراكم دون إتلاف الديب فريزر؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                إزالة الثلج بطريقة آمنة تحمي المواسير والأدراج وتساعد الفني
+                على تحديد السبب بدقة:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تجنب الأدوات الحادة نهائياً:</strong> لا تكشط الثلج
+                  بالسكين أو المفك أو أي جسم حاد حتى لا تثقب مواسير التبريد أو
+                  تخدش البطانة الداخلية.
+                </li>
+                <li>
+                  <strong>لا تسحب الأدراج بالقوة وهي محشورة بالثلج:</strong>
+                  قد يؤدي ذلك إلى كسر مجاري الحركة أو تشقق الأدراج.
+                </li>
+                <li>
+                  <strong>تحقق من جوان الباب:</strong> افحص الجوان حول كامل
+                  محيط الباب للتأكد من وجود تسرب هواء رطب مستمر يحتاج
+                  للمعالجة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">ممنوع الحاد</span>
+                <span class="stat-label"
+                  >تجنب السكاكين لحماية مواسير التبريد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">رفق بالأدراج</span>
+                <span class="stat-label"
+                  >تجنب كسر الأدراج والمجاري أثناء الفحص</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فحص الجوان</span>
+                <span class="stat-label"
+                  >تحديد تسرب الهواء الرطب المستمر</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">صيانة الإذابة</span>
+                <span class="stat-label"
+                  >فحص السخان والثرموديسك والـتايمر</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند تراكم الثلج -->
+      <section class="section-padding" id="frost-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند تراكم الثلج بكثافة
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تجاهل جوان الباب والتركيز على الإذابة فقط</h3>
+                <p>
+                  إذا كان السبب هو دخول هواء رطب باستمرار بسبب ضعف جوان
+                  الباب، فسيتراكم الثلج مجدداً ما لم يُعالج إحكام الغلق.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>استخدام لهب مباشر أو ماء مغلي لإذابة الثلج</h3>
+                <p>
+                  الحرارة المباشرة العالية قد تشوّه البلاستيك أو الجوان أو
+                  تضر المكونات الداخلية؛ يُفضل الذوبان التدريجي الآمن.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>عدم فحص مكونات الإذابة في النوفروست</h3>
+                <p>
+                  عند تكرر تراكم الثلج في النوفروست، يجب فحص سخان الإذابة،
+                  الثرموديسك، والـتايمر بدلاً من الاكتفاء بإذابة مؤقتة.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="frost-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تحتاج إلى فحص فني لعطل تراكم الثلج؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>تكرر تراكم الثلج الكثيف في النوفروست:</strong>
+                  يرجّح وجود خلل في سخان الإذابة أو الثرموديسك أو التايمر أو
+                  التصريف.
+                </li>
+                <li>
+                  <strong>صعوبة غلق الباب أو ضعف واضح في الجوان:</strong> يؤدي
+                  إلى دخول هواء رطب باستمرار وتكون ثلج متواصل.
+                </li>
+                <li>
+                  <strong>إعاقة الثلج للأدراج أو ضعف التجميد:</strong> يستدعي
+                  فحصاً منظماً لإعادة كفاءة التبريد والإذابة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً لعطل تراكم الثلج</h3>
+                <p>
+                  إذا كان الديب فريزر يعاني من تراكم الثلج بكثافة أو ضعف جوان
+                  الباب أو خلل في دورة الإذابة، يمكنك حجز زيارة فحص منزلي أو
+                  الاتصال بالخط الساخن.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن عطل تراكم الثلج بكثافة
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                ما أسباب تراكم الثلج بكثافة داخل الديب فريزر؟
+              </summary>
+              <div class="faq-answer">
+                يرتبط ذلك في النوفروست غالباً بتلف سخان الإذابة، أو
+                الثرموديسك، أو التايمر (أو انسداد التصريف)، كما يرتبط في
+                مختلف الموديلات بدخول هواء رطب باستمرار بسبب ضعف جوان الباب أو
+                كثرة فتح الباب أو تأخر الإذابة في الديفروست.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف يؤثر ضعف جوان الباب على تراكم الثلج؟
+              </summary>
+              <div class="faq-answer">
+                عندما يكون جوان الباب ضعيفاً أو غير محكم، يتسرب الهواء الدافئ
+                الرطب إلى داخل الفريزر باستمرار، فتتكثف الرطوبة وتتجمد مكونة
+                طبقة ثلج متزايدة مع مرور الوقت.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ما دور سخان الإذابة والثرموديسك والتايمر في النوفروست؟
+              </summary>
+              <div class="faq-answer">
+                تعمل هذه المنظومة على إذابة الصقيع المتكون على المبخر بشكل
+                دوري ومنظم؛ وعند تلف أي عنصر منها يتراكم الثلج ولا يتم
+                التخلص منه تلقائياً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل تراكم الثلج يسبب ضعف التجميد؟
+              </summary>
+              <div class="faq-answer">
+                نعم، الثلج الكثيف قد يعيق حركة الهواء البارد في النوفروست أو
+                يعمل كعازل يقلل كفاءة التبريد في الديفروست ويعيق إغلاق
+                الأدراج والباب بإحكام.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">أعطال ومقالات مرتبطة بالثلج والباب</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل ضعف التجميد وعدم تجميد الطعام في الديب فريزر</h3>
+                <p>
+                  تعرف على أسباب ضعف التجميد مثل الفريون، الكباس، الترموستات أو
+                  الحساس، والفلتر والكابلري.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">📄</div>
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 7 دقائق قراءة</span>
+                <h3>
+                  اختبار الورقة لفحص كاوتش الباب وإصلاحه في الديب فريزر
+                </h3>
+                <p>
+                  خطوات اختبار إحكام كاوتش الباب بالورقة وكيفية معالجة تسرب
+                  الهواء والرطوبة.
+                </p>
+                <a
+                  href="../اختبار-الورقة-لكاوتش-الباب/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 8 دقائق قراءة</span>
+                <h3>النوفروست أم الديفروست: أيهما أنسب لاحتياجاتك؟</h3>
+                <p>
+                  مقارنة شاملة بين نظام النوفروست والديفروست من حيث منع تكون
+                  الثلج وبساطة دوائر التبريد.
+                </p>
+                <a
+                  href="../النوفروست-ام-الديفروست/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

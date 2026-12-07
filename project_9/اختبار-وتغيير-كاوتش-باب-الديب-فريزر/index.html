@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      اختبار الورقة لفحص كاوتش الباب وإصلاحه في الديب فريزر | مدونة الصيانة
+      19580
+    </title>
+    <meta
+      name="description"
+      content="دليل عملي ومفصل عن اختبار الورقة لفحص كاوتش الباب وإصلاحه في الديب فريزر: خطوات الفحص خطوة بخطوة، طرق تحسين إحكام الغلق وتعديل مفصلات الباب، ومتى يستدعي الكاوتش التغيير الكامل."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>اختبار الورقة لفحص كاوتش الباب وإصلاحه</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">فحص وإصلاح كاوتش الباب</span>
+            <h1 class="section-title">
+              اختبار الورقة لفحص كاوتش الباب وإصلاحه في الديب فريزر
+            </h1>
+            <p class="hero-desc">
+              ضعف إحكام كاوتش الباب (الجوان) يسرّب الهواء البارد ويدخل الرطوبة،
+              مما يسبب تراكم الثلج وارتفاع استهلاك الكهرباء وضعف التجميد.
+              تعرف على طريقة إجراء اختبار الورقة بدقة، وكيف تحدد مكان التسرب،
+              وما الخطوات الآمنة لتحسين الغلق أو إصلاح الكاوتش ومتى يلزم
+              استبداله.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 7 دقائق</span>
+              <span>📄 اختبار الورقة، كاوتش الباب، وإحكام الغلق</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن خطوات اختبار الورقة -->
+      <section class="section-padding" id="paper-test-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص السريع</span>
+            <h2 class="section-title">
+              كيف تجري اختبار الورقة لفحص كاوتش باب الديب فريزر بدقة؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                يعتمد اختبار الورقة على قياس مقاومة الكاوتش المغناطيسي أو
+                الضاغط على ورقة رفيعة (مثل ورقة طباعة A4 أو ورقة نقدية)
+                لرصد النقاط التي يضعف فيها الإحكام حول محيط الباب:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>توزيع الورقة على محيط الباب:</strong> ضع الورقة بين
+                  كاوتش الباب وإطار الكابينة ثم أغلق الباب بالكامل، وكرر
+                  الاختبار على الجوانب والجزء العلوي والسفلي والزوايا.
+                </li>
+                <li>
+                  <strong>سحب الورقة وملاحظة المقاومة:</strong> اسحب الورقة
+                  بهدوء؛ فإذا شعرت بمقاومة واضحة وثابتة فالإحكام جيد، أما إذا
+                  انزلقت بسهولة دون مقاومة فهناك نقطة تسرب هواء في هذا المكان.
+                </li>
+                <li>
+                  <strong>مقارنة المناطق وتحديد السبب:</strong> حدد ما إذا كان
+                  الارتخاء في نقطة محددة بسبب بقايا أو انبعاج في الكاوتش، أم
+                  على جانب كامل بسبب ميل الباب أو عدم استواء الجهاز على الأرض.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">4 جوانب</span>
+                <span class="stat-label"
+                  >افحص الأعلى والأسفل والجانبين والزوايا</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">مقاومة</span>
+                <span class="stat-label"
+                  >شد الورقة يدل على تماسك الكاوتش الجيد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">انزلاق سهل</span>
+                <span class="stat-label"
+                  >يشير إلى فجوة أو ضعف في التلامس</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >تركيب وتعديل كاوتش الأبواب بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن طرق إصلاح وتحسين إحكام كاوتش الباب -->
+      <section class="section-padding bg-light" id="repair-gasket-methods">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">خطوات الإصلاح</span>
+            <h2 class="section-title">
+              طرق إصلاح وتحسين إحكام كاوتش باب الديب فريزر
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الخطوة #1 • التنظيف والتسوية</span>
+                <h3>تنظيف الكاوتش وإزالة العوائق والثلج</h3>
+                <p>
+                  امسح ثنايا الكاوتش وإطار الباب بماء فاتر وصابون لطيف لإزالة
+                  أي سوائل لزجة أو فتات أو ثلج متراكم يمنع التلامس الكامل،
+                  وتأكد أن الأدراج والأكياس لا تبرز للخارج وتعيق غلق الباب.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الخطوة #2 • إعادة التشكيل الآمنة</span>
+                <h3>إعادة مرونة الكاوتش في المناطق المنبعجة</h3>
+                <p>
+                  إذا كان الكاوتش مشدوداً أو منبعجاً في منطقة محددة، يمكنك
+                  تدفئته بلطف بماء دافئ أو هواء دافئ غير مباشر بعيداً عن
+                  البلاستيك الهش، ثم غلق الباب ليتشكل على الإطار وتجنب ترك
+                  الجهاز مائلاً للأمام أو الخلف.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الخطوة #3 • ضبط الميل والمفصلات</span>
+                <h3>تسوية أرجل الجهاز وفحص اتزان الباب</h3>
+                <p>
+                  عدّل أرجل الديب فريزر ليقف مستوياً ومتوازناً مع ميل طفيف
+                  للخلف يساعد الباب على الغلق التلقائي المحكم، وافحص مسامير
+                  المفصلات وتثبيت الكاوتش في مجراه دون شد زائد.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص نتائج اختبار الورقة -->
+      <section class="section-padding" id="paper-test-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">مرجع التشخيص</span>
+            <h2 class="section-title">
+              ماذا تعني نتيجة اختبار الورقة وكيف تتصرف؟
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>نتيجة اختبار الورقة</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>الورقة مشدودة وتخرج بصعوبة متوازنة</strong>
+                  </td>
+                  <td>
+                    الكاوتش سليم والباب مغلق بإحكام على محيط الإطار
+                  </td>
+                  <td>
+                    الحالة طبيعية؛ اكتفِ بالتنظيف الدوري للكاوتش والمحافظة
+                    عليه
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>الورقة تنزلق بسهولة في جزء محدد فقط</strong>
+                  </td>
+                  <td>
+                    انبعاج موضعي، أو بقايا لاصقة، أو بروز درج/كيس خلف الباب
+                  </td>
+                  <td>
+                    تنظيف المكان، وتعديل وضع المحتويات، وتدفئة لطيفة ثم غلق
+                    الباب لاختباره مجدداً
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>الورقة تتحرك بسهولة على جانب كامل</strong>
+                  </td>
+                  <td>
+                    عدم استواء الديب فريزر على الأرض أو خلل في اتزان المفصلات
+                  </td>
+                  <td>
+                    ضبط أرجل التوازن وفحص المفصلات وإعادة إجراء اختبار الورقة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>تشقق أو تمزق أو تيبّس الكاوتش</strong>
+                  </td>
+                  <td>
+                    تقادم الخامة أو تلف في الشريط المغناطيسي الداخلي
+                  </td>
+                  <td>
+                    تغيير كاوتش الباب بالكامل بقطعة مطابقة لموديل الجهاز
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن متى يجب تغيير الكاوتش بدلاً من إصلاحه؟ -->
+      <section class="section-padding bg-light" id="when-replace-gasket">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">القرار الصحيح</span>
+            <h2 class="section-title">
+              متى يكون تغيير كاوتش الباب أفضل من محاولة إصلاحه؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                الإصلاح المؤقت أو التعديل ينفع عندما يكون الكاوتش مرناً وسليماً
+                في خامته، بينما تستدعي الحالات التالية استبداله:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>وجود شقوق أو قطوع واضحة:</strong> تسمح بدخول الهواء
+                  الرطب وتكوّن الثلج الكثيف حتى بعد التنظيف والضبط.
+                </li>
+                <li>
+                  <strong>فقدان المرونة أو التصلب الشديد:</strong> يصبح
+                  الكاوتش ناشفاً ومتشقّقاً ولا يضغط جيداً على حافة الكابينة.
+                </li>
+                <li>
+                  <strong>ضعف المغناطيس أو انفصال الحواف:</strong> لا يلتصق
+                  الطرف المغناطيسي جيداً أو ينفصل عن مجرى التثبيت بسهولة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">شقوق</span>
+                <span class="stat-label"
+                  >القطع أو التشقق يستدعي استبدال الكاوتش</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">تيبّس</span>
+                <span class="stat-label"
+                  >فقدان الليونة يضعف إحكام الغلق باستمرار</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">توفير</span>
+                <span class="stat-label"
+                  >الغلق المحكم يقلل عمل الموتور واستهلاك الكهرباء</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">ثبات</span>
+                <span class="stat-label"
+                  >يمنع تراكم الثلج والرطوبة داخل الأدراج</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند التعامل مع كاوتش الباب -->
+      <section class="section-padding" id="gasket-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند فحص أو إصلاح كاوتش الباب
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>استخدام زيوت أو شحوم على كاوتش الباب</h3>
+                <p>
+                  الزيوت والشحوم تضر بمادة الكاوتش وتجمع الأتربة وتجعل السطح
+                  منزلقاً وغير محكم، لذا يُكتفى بالماء والصابون الخفيف والماء
+                  النظيف.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تعريض الكاوتش لحرارة مباشرة عالية</h3>
+                <p>
+                  توجيه لهب أو مصدر حرارة مرتفعة مباشرة قد يذيب أو يشوّه
+                  الكاوتش والبلاستيك المجاور، ويجب الالتزام بتدفئة معتدلة
+                  وآمنة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>إهمال فحص الأدراج والأكياس قبل الحكم على الكاوتش</h3>
+                <p>
+                  أحياناً يكون سبب عدم إحكام الغلق كيساً بارزاً أو درجاً غير
+                  مضبوط في مكانه وليس تلفاً في الكاوتش نفسه.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="gasket-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص والدعم الفني</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً لكاوتش باب الديب فريزر؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>استمرار تسرب الهواء بعد الضبط:</strong> إذا بقيت
+                  الورقة تتحرك بسهولة في عدة نقاط رغم التنظيف وتعديل التوازن.
+                </li>
+                <li>
+                  <strong>الحاجة لتركيب كاوتش جديد بمقاس دقيق:</strong> تركيب
+                  الكاوتش وتثبيته بشكل متساوٍ يضمن غلقاً محكماً دون التواء.
+                </li>
+                <li>
+                  <strong>تراكم ثلج كثيف أو ضعف واضح في التجميد:</strong> قد
+                  يحتاج الفني للتأكد من سلامة الكاوتش وتفقد منظومة التبريد
+                  والإذابة معاً.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً أو تغيير كاوتش بالمنزل</h3>
+                <p>
+                  إذا لاحظت تسرب هواء من باب الديب فريزر أو احتجت إلى فحص
+                  وتعديل أو تركيب كاوتش مناسب لموديل جهازك، يمكنك حجز زيارة
+                  فنية أو الاتصال بالخط الساخن.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن اختبار الورقة وكاوتش الباب
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                ما نوع الورقة المناسب لإجراء اختبار كاوتش الباب؟
+              </summary>
+              <div class="faq-answer">
+                ورقة عادية رفيعة مثل ورقة الطباعة A4 أو ورقة مالية مناسبة
+                تماماً؛ المهم أن تكون مستوية وغير سميكة جداً حتى تكشف نقاط
+                الارتخاء الحقيقية بدقة.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن إصلاح كاوتش الباب بالماء الدافئ وهل يدوم؟
+              </summary>
+              <div class="faq-answer">
+                يساعد الماء الدافئ أو التدفئة المعتدلة مع التنظيف وضبط توازن
+                الباب في تحسين الحالات البسيطة أو الانبعاجات الخفيفة، أما إذا
+                كان الكاوتش متشققاً أو تالفاً فالأفضل تغييره بكاوتش جديد.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف أعرف أن الباب لا يغلق بسبب ميل الجهاز وليس الكاوتش؟
+              </summary>
+              <div class="faq-answer">
+                إذا كانت الورقة تخرج بسهولة على طول جانب كامل أو عند فتح الباب
+                يرتد للخلف أو يفتح تلقائياً، فغالب السبب عدم استواء أرجل
+                الجهاز أو ميل المفصلات ويجب ضبط التوازن أولاً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كم مرة يُنصح بفحص كاوتش باب الديب فريزر؟
+              </summary>
+              <div class="faq-answer">
+                يُنصح بإجراء اختبار سريع كل بضعة أشهر أو عند ملاحظة زيادة
+                البرودة حول الباب أو تكون ثلج أو ارتفاع ملحوظ في استهلاك
+                الكهرباء.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">نصائح التوفير • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  دون إجهاد الموتور أو زيادة فاتورة الكهرباء.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">🚨</div>
+              <div class="blog-body">
+                <span class="blog-date">المؤشرات الضوئية • 9 دقائق قراءة</span>
+                <h3>
+                  دليل لمبات التنبيه (الحمراء والصفراء) وأكواد الأعطال في الديب
+                  فريزر
+                </h3>
+                <p>
+                  متى تكون اللمبة الحمراء مؤشراً طبيعياً للتجميد السريع، ومتى
+                  تعني ارتفاع الحرارة أو خللاً يستدعي الفحص؟
+                </p>
+                <a
+                  href="../لمبات-التنبيه-واكواد-الاعطال/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      جدول الفحص الوقائي للديب فريزر قبل دخول فصل الصيف | مدونة الصيانة 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل الفحص الوقائي للديب فريزر قبل دخول فصل الصيف: خطوات فحص المكثف الخلفي، الجوان، والتهوية في بداية الصيف لتجنب الأعطال المفاجئة في أوقات الذروة."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>جدول الفحص الوقائي للديب فريزر قبل دخول فصل الصيف</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">خطة وقاية موسمية</span>
+            <h1 class="section-title">
+              جدول الفحص الوقائي للديب فريزر قبل دخول فصل الصيف
+            </h1>
+            <p class="hero-desc">
+              خطوات فحص المكثف الخلفي، الجوان، والتهوية في بداية الصيف لتجنب
+              الأعطال المفاجئة في أوقات الذروة. استعد للأجواء الحارة بخطة
+              عملية تحافظ على كفاءة التجميد وتقلل الإجهاد على الضاغط.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 7 دقائق</span>
+              <span>☀️ استعداد الصيف، المكثف الخلفي، الجوان، والتهوية</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن لماذا يُعد الفحص قبل الصيف ضرورياً؟ -->
+      <section class="section-padding" id="summer-prep-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أهمية الاستعداد المبكر</span>
+            <h2 class="section-title">
+              لماذا يحتاج الديب فريزر لفحص وقائي قبل ارتفاع درجات الحرارة؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                مع دخول الصيف ترتفع حرارة الجو المحيط ويزداد فارق الحرارة بين
+                داخل الديب فريزر وخارجه، مما يضاعف جهد التبريد وطرد الحرارة:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>صعوبة طرد الحرارة عند تراكم الغبار:</strong> المكثف
+                  الخلفي أو السفلي المغطى بالأتربة يجد صعوبة أكبر في تبديد
+                  الحرارة في الأجواء الحارة.
+                </li>
+                <li>
+                  <strong>زيادة تسرب الرطوبة عبر الجوان الضعيف:</strong> أي
+                  فجوة في كاوتش الباب تدخل هواءً أكثر رطوبة وسخونة في الصيف،
+                  مما يسرّع تكون الصقيع ويزيد ساعات تشغيل الموتور.
+                </li>
+                <li>
+                  <strong>تجنب أعطال أوقات الذروة:</strong> اكتشاف ضعف الغلق أو
+                  سوء التهوية مبكراً يجنبك توقف التبريد في ذروة الصيف عندما
+                  تكون الأطعمة أكثر عرضة للتلف.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">قبل الصيف</span>
+                <span class="stat-label"
+                  >فحص استباقي يقلل أعطال ذروة الحرارة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">المكثف</span>
+                <span class="stat-label"
+                  >تنظيف الأتربة يدعم خروج الحرارة بكفاءة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الجوان</span>
+                <span class="stat-label"
+                  >إحكام الباب يمنع تسرب الهواء الرطب</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص وصيانة وقائية للديب فريزر بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن العناصر الثلاثة الأساسية في بداية الصيف -->
+      <section class="section-padding bg-light" id="summer-three-checks">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">نقاط الفحص الرئيسية</span>
+            <h2 class="section-title">
+              فحص المكثف الخلفي، الجوان، والتهوية في بداية الصيف
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المكثف الخلفي</span>
+                <h3>إزالة الأتربة وتحسين طرد الحرارة</h3>
+                <p>
+                  افصل الكهرباء ونظّف الشبكة الخلفية أو المكثف برفق من الغبار
+                  والوبر باستخدام فرشاة ناعمة أو مكنسة؛ فنظافة المكثف تساعد
+                  الضاغط على التبريد دون إجهاد زائد في الأيام الحارة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الجوان (كاوتش الباب)</span>
+                <h3>التأكد من النظافة والمرونة والإحكام</h3>
+                <p>
+                  امسح كاوتش الباب وتأكّد من خلوه من البقايا اللزجة أو الشقوق
+                  أو انبعاجات التلامس، وأجرِ اختبار غلق الباب للتأكد من عدم
+                  تسرب الهواء البارد أو دخول رطوبة الصيف.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">التهوية حول الجهاز</span>
+                <h3>مراجعة الفراغات والبعد عن مصادر الحرارة</h3>
+                <p>
+                  تأكد من وجود مسافة تهوية مناسبة حول الجوانب والخلف، وأبعد
+                  الديب فريزر قدر الإمكان عن أشعة الشمس المباشرة أو البوتاجاز
+                  أو أي أجهزة مولدة للحرارة.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول الفحص الوقائي قبل الصيف -->
+      <section class="section-padding" id="summer-checklist-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول الفحص الوقائي</span>
+            <h2 class="section-title">
+              قائمة الفحص الوقائي للديب فريزر قبل دخول الصيف
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>بند الفحص</th>
+                  <th>ما الذي يجب التحقق منه؟</th>
+                  <th>الإجراء الوقائي الموصى به</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>المكثف الخلفي / شبكة التبريد</strong></td>
+                  <td>
+                    تراكم الأتربة أو الغبار أو وجود عوائق تعيق تبديد الحرارة
+                  </td>
+                  <td>
+                    فصل الكهرباء وتنظيف الشبكة بلطف وإزالة أي عوائق خلف الجهاز
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>الجوان (كاوتش الباب)</strong></td>
+                  <td>
+                    إحكام الغلق، نظافة الثنايا، ومرونة الحواف وعدم وجود شقوق
+                  </td>
+                  <td>
+                    تنظيف الجوان بماء فاتر وصابون لطيف، وتعديل التوازن أو
+                    الاستبدال عند التلف
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>التهوية وموقع الجهاز</strong></td>
+                  <td>
+                    مسافات التهوية، التعرض للشمس أو الحرارة، واستواء الأرجل
+                  </td>
+                  <td>
+                    ترك فراغ كافٍ للتهوية، تجنب مصادر الحرارة المباشرة، وضبط
+                    اتزان الجهاز
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>ضبط الحرارة والتصريف والثلج</strong></td>
+                  <td>
+                    ملاءمة درجة الحرارة، سلامة التصريف، وعدم تراكم ثلج زائد
+                  </td>
+                  <td>
+                    مراجعة الضبط حول -18°C، وإذابة الثلج الزائد في الديفروست
+                    قبل الذروة
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن إجراءات إضافية لراحة البال في الصيف -->
+      <section class="section-padding bg-light" id="summer-extra-tips">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">استعداد إضافي</span>
+            <h2 class="section-title">
+              نصائح إضافية للحفاظ على الأداء أثناء حر الصيف
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                إلى جانب فحص المكثف والجوان والتهوية، تساعدك هذه الخطوات على
+                تخفيف الحمل اليومي على الديب فريزر طوال فصل الصيف:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تقليل زمن فتح الباب:</strong> إخراج الأطعمة المطلوبة
+                  بسرعة يقلل دخول الهواء الدافئ الرطب الشائع في الصيف.
+                </li>
+                <li>
+                  <strong>تنظيم المحتويات وعدم سد مجاري الهواء:</strong> يضمن
+                  انسياب البرودة بانتظام داخل الأدراج أو الحوض.
+                </li>
+                <li>
+                  <strong>عدم إبقاء التجميد السريع مفعّلاً بلا داعٍ:</strong>
+                  إيقافه بعد استقرار درجة التجميد يجنب إجهاد الجهاز والكهرباء.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">سرعة الغلق</span>
+                <span class="stat-label"
+                  >تقلل دخول الهواء الحار الرطب في الصيف</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">توزيع الهواء</span>
+                <span class="stat-label"
+                  >عدم تكديس الأدراج يحافظ على التجميد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">-18°C</span>
+                <span class="stat-label"
+                  >ضبط متوازن دون تبريد مفرط غير ضروري</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">متابعة</span>
+                <span class="stat-label"
+                  >مراقبة الأداء والصوت تكشف الخلل مبكراً</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة في بداية الصيف -->
+      <section class="section-padding" id="summer-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها قبل وأثناء فصل الصيف
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تأجيل تنظيف المكثف حتى ضعف التبريد</h3>
+                <p>
+                  الانتظار حتى يضعف التجميد في ذروة الصيف يجعل الموتور يعمل تحت
+                  حرارة أعلى وربما يعرض الأطعمة للخطر.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تجاهل تسرب بسيط من الجوان أو الباب</h3>
+                <p>
+                  التسرب البسيط يتضاعف أثره مع حرارة ورطوبة الصيف ويزيد تكون
+                  الصقيع واستهلاك الكهرباء.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>وضع أغراض فوق الجهاز أو سد فتحات التهوية</h3>
+                <p>
+                  تكديس أشياء فوق الديب فريزر أو حشره في زاوية خانقة يمنع تصريف
+                  الحرارة بشكل سليم.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="summer-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص والدعم الفني</span>
+            <h2 class="section-title">
+              متى تحتاج إلى فحص فني قبل أو خلال فصل الصيف؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>ملاحظة ضعف في التجميد أو ارتفاع في الحرارة:</strong>
+                  إذا لم يثبت التجميد رغم الفحص الأساسي وتنظيف المكثف.
+                </li>
+                <li>
+                  <strong>تلف واضح في الجوان أو عدم إحكام الغلق:</strong> عند
+                  وجود شقوق أو فقدان مرونة يستدعي الضبط أو الاستبدال.
+                </li>
+                <li>
+                  <strong>ظهور أصوات غير طبيعية أو تنبيهات متكررة:</strong> عند
+                  سماع صوت غير معتاد أو ظهور لمبة/كود تنبيه مستمر.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً وقائياً منزلياً للديب فريزر</h3>
+                <p>
+                  استعد للصيف مبكراً واطمئن على كفاءة الديب فريزر؛ يمكنك حجز
+                  زيارة فحص منزلي أو التواصل عبر الخط الساخن لأي استفسار أو
+                  صيانة.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن الفحص الوقائي قبل الصيف
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                متى يُفضل إجراء الفحص الوقائي للديب فريزر استعداداً للصيف؟
+              </summary>
+              <div class="faq-answer">
+                يُفضّل إجراؤه قبل بداية الموجات الحارة بوقت كافٍ (في أواخر
+                الربيع أو مطلع الصيف) حتى يتسنى معالجة أي ملاحظات في الجوان أو
+                التهوية أو التبريد قبل ذروة الاستخدام.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل أحتاج لفصل الكهرباء عند تنظيف المكثف الخلفي؟
+              </summary>
+              <div class="faq-answer">
+                نعم، يُنصح دائماً بفصل الكهرباء أولاً لضمان الأمان والعمل
+                بهدوء، ثم تنظيف الغبار برفق وتجنب إتلاف المواسير أو الأسلاك.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف أتأكد أن الجوان يغلق بإحكام قبل دخول الصيف؟
+              </summary>
+              <div class="faq-answer">
+                يمكنك فحص الجوان بصرياً للتأكد من نظافته وسلامته، وإجراء
+                اختبار الورقة حول محيط الباب للتأكد من وجود مقاومة مناسبة وعدم
+                وجود تسرب هواء.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يختلف الفحص الوقائي بين الديب فريزر النوفروست والديفروست؟
+              </summary>
+              <div class="faq-answer">
+                العناصر الأساسية مثل المكثف الخلفي والجوان والتهوية مشتركة في
+                كليهما، مع إضافة الاهتمام بإذابة الثلج الزائد في موديلات
+                الديفروست ومتابعة انسياب الهواء في النوفروست.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">نصائح التوفير • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  دون إجهاد الموتور أو زيادة فاتورة الكهرباء.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">📄</div>
+              <div class="blog-body">
+                <span class="blog-date">فحص وإصلاح • 7 دقائق قراءة</span>
+                <h3>
+                  اختبار الورقة لفحص كاوتش الباب وإصلاحه في الديب فريزر
+                </h3>
+                <p>
+                  خطوات اختبار إحكام كاوتش الباب بالورقة وطرق تحسين الغلق أو
+                  تغيير الكاوتش عند الحاجة.
+                </p>
+                <a
+                  href="../اختبار-الورقة-لكاوتش-الباب/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل ضعف التجميد وعدم تجميد الطعام في الديب فريزر | موسوعة الأعطال 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل ضعف التجميد وعدم تجميد الطعام في الديب فريزر: نقص أو تسرب الفريون، ضعف كفاءة الكباس، خلل الترموستات أو الحساس، انسداد الفلتر والكابلري، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل ضعف التجميد وعدم تجميد الطعام</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشخيص الأعطال والحلول</span>
+            <h1 class="section-title">
+              عطل ضعف التجميد وعدم تجميد الطعام في الديب فريزر
+            </h1>
+            <p class="hero-desc">
+              يحدث هذا العطل نتيجة نقص أو تسرب الفريون، ضعف كفاءة الكباس، خلل
+              في الترموستات أو الحساس، أو انسداد الفلتر والكابلري. تعرف على
+              الأعراض الدالة على كل سبب، وكيف يفرق الفني بين الأعطال الميكانيكية
+              والكهربائية والوقائية قبل تلف الأطعمة.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>❄️ ضعف التجميد، الفريون، الكباس، الحساسات والكابلري</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على أسباب ضعف التجميد -->
+      <section class="section-padding" id="fault-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">لماذا يضعف التجميد؟</span>
+            <h2 class="section-title">
+              كيف نفرق بين أسباب ضعف التجميد وعدم تجميد الطعام؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عندما تصبح الأطعمة طرية أو لا تصل لدرجة التجميد الكاملة (-18°C)،
+                يكون السبب غالباً مرتبطاً بدورة التبريد، أو التحكم الحراري، أو
+                تسرب الهواء وتراكم العوائق:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>دورة الفريون والضغط:</strong> نقص أو تسرب الفريون، أو
+                  ضعف كفاءة الكباس، أو انسداد الفلتر والماسورة الشعرية
+                  (الكابلري) يمنع وصول التبريد الكافي إلى المبخر والأدراج.
+                </li>
+                <li>
+                  <strong>منظومة التحكم والإذابة:</strong> خلل في الترموستات أو
+                  حساس الحرارة أو الكارتة الإلكترونية قد يسبب قراءة خاطئة أو
+                  فصلاً مبكراً أو عدم انتظام دورات التبريد والإذابة.
+                </li>
+                <li>
+                  <strong>عوامل مساعدة للتشخيص السريع:</strong> مراقبة درجة
+                  حرارة الجوانب أو الشبكة الخلفية، واستماع صوت الكباس، وفحص
+                  إحكام الباب تساعد في تضييق نطاق العطل قبل الفحص الفني.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الفريون</span>
+                <span class="stat-label"
+                  >نقص أو تسرب الغاز يضعف التبريد تدريجياً أو كلياً</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الكباس</span>
+                <span class="stat-label"
+                  >ضعف كفاءة الضخ يطيل التشغيل دون تجميد كافٍ</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الحساسات</span>
+                <span class="stat-label"
+                  >خلل الترموستات أو الحساس يربك ضبط الحرارة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >تشخيص وإصلاح ضعف التجميد بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب الرئيسية للعطل -->
+      <section class="section-padding bg-light" id="main-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الجذرية</span>
+            <h2 class="section-title">
+              الأسباب الشائعة لضعف التجميد وعدم تجميد الطعام
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">دائرة التبريد</span>
+                <h3>نقص أو تسرب الفريون وضعف كفاءة الكباس</h3>
+                <p>
+                  تسرب الفريون من لحام أو ماسورة يقلل كفاءة امتصاص الحرارة،
+                  كما أن ضعف كفاءة الكباس يجعله غير قادر على بناء الضغط الكافي
+                  للتجميد المطلوب حتى لو استمر في العمل.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">التحكم الحراري</span>
+                <h3>خلل في الترموستات أو الحساس أو الكارتة</h3>
+                <p>
+                  تلف حساس درجة الحرارة أو الترموستات أو وجود خلل في دائرة
+                  التحكم قد يؤدي إلى إشارات غير دقيقة توقف التبريد مبكراً أو
+                  تمنع استقرار الدرجة المناسبة للتجميد.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">سريان الغاز</span>
+                <h3>انسداد الفلتر والكابلري</h3>
+                <p>
+                  انسداد الفلتر المجفف أو الماسورة الشعرية (الكابلري) بسبب
+                  شوائب أو زيت أو رطوبة يعيق تدفق الفريون ويسبب ضعفاً واضحاً في
+                  التبريد وتفاوت البرودة.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="diagnosis-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              ربط الأعراض الظاهرة بالأسباب المحتملة والحلول
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>الموتور يعمل باستمرار والتجميد ضعيف أو شبه معدوم</strong>
+                  </td>
+                  <td>
+                    نقص أو تسرب الفريون، ضعف كفاءة الكباس، أو انسداد جزئي في
+                    الفلتر والكابلري
+                  </td>
+                  <td>
+                    فحص الضغوط والدائرة، تحديد مكان التسرب ومعالجته، أو فحص
+                    الكباس والفلتر والكابلري بواسطة فني متخصص
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>تذبذب درجة التجميد أو عدم وصولها للدرجة المضبوطة</strong>
+                  </td>
+                  <td>
+                    خلل في الترموستات أو حساس الحرارة أو دائرة التحكم
+                  </td>
+                  <td>
+                    اختبار الحساس والترموستات ولوحة التحكم واستبدال القطعة
+                    التالفة بأخرى متوافقة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>تكون صقيع أو ثلج كثيف مع ضعف التجميد</strong>
+                  </td>
+                  <td>
+                    تسرب هواء من الباب، أو تراكم ثلج يعيق مرور الهواء البارد،
+                    أو خلل في منظومة الإذابة
+                  </td>
+                  <td>
+                    فحص كاوتش الباب وتنظيم المحتويات، وفحص عناصر الإذابة
+                    والتصريف إذا استمر تكون الثلج
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>ضعف التجميد بعد فترة من وضع كمية أطعمة كبيرة</strong>
+                  </td>
+                  <td>
+                    حمل حراري مؤقت مرتفع أو ضبط حرارة غير مناسب أو سوء تهوية
+                  </td>
+                  <td>
+                    ضبط الحرارة حول -18°C، تقليل فتح الباب، والتأكد من تهوية
+                    المكثف ومراقبة تحسن التجميد
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن فحوصات سريعة قبل طلب الفني -->
+      <section class="section-padding bg-light" id="quick-checks">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">فحص أولي آمن</span>
+            <h2 class="section-title">
+              خطوات سريعة يمكنك التحقق منها قبل وصول الفني
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                هذه الخطوات لا تغني عن التشخيص الفني لدائرة الفريون أو
+                الكباس، لكنها تساعد على استبعاد الأسباب السريعة وحماية
+                الأطعمة:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>راجع ضبط الحرارة والباب:</strong> تأكد أن المؤشر
+                  مضبوط بشكل صحيح وأن باب الديب فريزر مغلق بإحكام دون عوائق
+                  تمنع غلقه.
+                </li>
+                <li>
+                  <strong>تحقق من التهوية ونظافة المكثف:</strong> تأكد من عدم
+                  سد فتحات التهوية أو تراكم الأتربة الكثيفة خلف الجهاز.
+                </li>
+                <li>
+                  <strong>حافظ على سلامة الأطعمة:</strong> قلل فتح الباب قدر
+                  الإمكان، وإذا استمر ضعف التجميد لفترة طويلة فبادر بنقل
+                  الأطعمة الحساسة وطلب الفحص الفني.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الباب</span>
+                <span class="stat-label"
+                  >تأكد من إحكام الإغلاق وعدم وجود فجوة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الضبط</span>
+                <span class="stat-label"
+                  >تحقق من درجة الحرارة ووضع التشغيل</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">التهوية</span>
+                <span class="stat-label"
+                  >تأكد من عدم حجب الحرارة حول الجهاز</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الملاحظات</span>
+                <span class="stat-label"
+                  >سجّل مدة العطل وأي أصوات أو أكواد</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند ضعف التجميد -->
+      <section class="section-padding" id="fault-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند ملاحظة ضعف التجميد
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>شحن الفريون عشوائياً دون إصلاح التسرب أو الفلتر</h3>
+                <p>
+                  إذا كان هناك تسرب أو انسداد في الفلتر والكابلري، فإن إضافة
+                  الفريون دون معالجة السبب الأصلي لن يحل المشكلة وسيؤدي
+                  لعودتها سريعاً.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تجاهل العطل لفترات طويلة مع ليونة الطعام</h3>
+                <p>
+                  الاستمرار في تشغيل جهاز يعاني من ضعف تجميد قد يفسد الأطعمة
+                  المخزنة ويزيد الإجهاد على الكباس.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>تخمين القطعة التالفة دون فحص الحساس والترموستات</h3>
+                <p>
+                  تشابه بعض أعراض ضعف التجميد بين الحساس والترموستات ودائرة
+                  التبريد يجعل التشخيص الدقيق خطوة أساسية قبل التغيير.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن حجز الفحص الفني -->
+      <section class="section-padding bg-light" id="fault-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً لعطل ضعف التجميد؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>عدم تجميد الطعام رغم مرور وقت كافٍ:</strong> إذا
+                  استمرت الأطعمة في الليونة ولم تنخفض درجة الحرارة كما ينبغي.
+                </li>
+                <li>
+                  <strong>الشك في نقص الفريون أو ضعف الكباس:</strong> عند
+                  ملاحظة عمل مستمر دون تجميد كافٍ أو برودة ضعيفة جداً.
+                </li>
+                <li>
+                  <strong>احتمال وجود خلل في الترموستات أو الحساس أو الكابلري:</strong>
+                  عند عدم انتظام التجميد أو تكرار المشكلة بعد إعادة الضبط.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً لتشخيص ضعف التجميد</h3>
+                <p>
+                  إذا كان الديب فريزر يعاني من ضعف التجميد أو عدم تجميد الطعام،
+                  يمكنك حجز زيارة فحص منزلي أو التواصل عبر الخط الساخن لتحديد
+                  السبب بدقة وإصلاحه.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن عطل ضعف التجميد وعدم تجميد الطعام
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                ما أبرز الأسباب التي تؤدي لضعف التجميد وعدم تجميد الطعام؟
+              </summary>
+              <div class="faq-answer">
+                من أبرز الأسباب نقص أو تسرب الفريون، ضعف كفاءة الكباس، خلل في
+                الترموستات أو الحساس، أو انسداد الفلتر والكابلري، بالإضافة إلى
+                عوامل مثل عدم إحكام الباب أو سوء التهوية.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف يؤثر انسداد الفلتر والكابلري على التجميد؟
+              </summary>
+              <div class="faq-answer">
+                عندما ينسد الفلتر أو الماسورة الشعرية (الكابلري) جزئياً أو
+                كلياً، يقل تدفق الفريون إلى المبخر، فلا يحصل الديب فريزر على
+                التبريد الكافي لتجميد الطعام.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن أن يكون السبب حساساً أو ترموستات وليس نقص فريون؟
+              </summary>
+              <div class="faq-answer">
+                نعم، خلل الترموستات أو الحساس أو الكارتة قد يؤدي إلى عدم
+                انتظام تشغيل دورة التبريد أو قراءة حرارة غير صحيحة، مما يسبب
+                ضعف التجميد دون أن يكون نقص الفريون هو السبب الوحيد.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                متى يجب فصل الجهاز أو طلب الصيانة بشكل عاجل؟
+              </summary>
+              <div class="faq-answer">
+                إذا لاحظت ليونة واضحة في الأطعمة مع استمرار المشكلة، أو سماع
+                أصوات غير طبيعية، أو روائح غير معتادة، يُنصح بطلب الفحص الفني
+                مبكراً لتجنب تلف الأطعمة وتفاقم العطل.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">أعطال ومقالات مرتبطة بالتبريد والصيانة</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">🧊</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل تراكم الثلج الكثيف في الديب فريزر</h3>
+                <p>
+                  تعرف على أسباب تكون الثلج في النوفروست والديفروست وكيف
+                  يؤثر على كفاءة التجميد وحركة الأدراج.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">🚨</div>
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 9 دقائق قراءة</span>
+                <h3>
+                  دليل لمبات التنبيه (الحمراء والصفراء) وأكواد الأعطال في الديب
+                  فريزر
+                </h3>
+                <p>
+                  متى تكون اللمبة الحمراء طبيعية ومتى تدل على ارتفاع الحرارة أو
+                  خلل يستدعي الفحص؟
+                </p>
+                <a
+                  href="../لمبات-التنبيه-واكواد-الاعطال/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  وتدعم كفاءة التشغيل.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

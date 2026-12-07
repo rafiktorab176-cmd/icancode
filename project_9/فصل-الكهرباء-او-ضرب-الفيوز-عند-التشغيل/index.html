@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل فصل الكهرباء أو ضرب القاطع عند التشغيل | موسوعة الأعطال 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل فصل الكهرباء أو ضرب القاطع عند التشغيل في الديب فريزر: قفلة كهربائية في سخان الإذابة، الموتور، مجموعة التشغيل، أو رطوبة وصلت إلى التوصيلات الكهربائية، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل فصل الكهرباء أو ضرب القاطع عند التشغيل</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشخيص الأعطال والحلول</span>
+            <h1 class="section-title">
+              عطل فصل الكهرباء أو ضرب القاطع عند التشغيل
+            </h1>
+            <p class="hero-desc">
+              غالباً يشير إلى قفلة كهربائية في سخان الإذابة، الموتور، مجموعة
+              التشغيل، أو رطوبة وصلت إلى التوصيلات الكهربائية[span_0](start_span)[span_0](end_span). تعرف
+              على أسباب فصل القاطع أو الكهرباء فور التشغيل، وكيف يتم عزل
+              العطل بأمان وتحديد مصدر القفلة أو الرطوبة بدقة.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>⚡ ضرب القاطع، قفلة كهربائية، سخان الإذابة، مجموعة التشغيل</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على فصل الكهرباء أو ضرب القاطع -->
+      <section class="section-padding" id="breaker-trip-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">سلامة كهربائية وتشخيص</span>
+            <h2 class="section-title">
+              لماذا يفصل القاطع أو الكهرباء عند تشغيل الديب فريزر؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عندما يفصل القاطع أو تسقط الكهرباء فور توصيل أو تشغيل الديب
+                فريزر، فهذا مؤشر أمان لوجود ارتفاع مفاجئ في التيار أو قفلة
+                كهربائية أو تسرب عزل[span_1](start_span)[span_1](end_span):
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>قفلة كهربائية في أحد المكونات:</strong> قد تحدث قفلة
+                  في سخان الإذابة، أو الموتور، أو مجموعة التشغيل، مما يسبب
+                  فصل القاطع عند محاولة التغذية أو بدء العمل.
+                </li>
+                <li>
+                  <strong>رطوبة أو ماء وصل إلى التوصيلات:</strong> تسرب الرطوبة
+                  أو ذوبان الثلج أو التكثف إلى أطراف التوصيل أو السخان أو
+                  الأطراف الكهربائية قد يسبب قفلة أو تسرباً كهربائياً عند
+                  التشغيل.
+                </li>
+                <li>
+                  <strong>إجراء أمان لا يجب تجاهله:</strong> تكرار رفع القاطع
+                  وإعادة التشغيل دون تشخيص قد يزيد الضرر على المكونات أو
+                  التوصيلات، لذا يُعد الفحص الفني خطوة أساسية.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">قفلة كهربائية</span>
+                <span class="stat-label"
+                  >في سخان الإذابة، الموتور، أو مجموعة التشغيل[span_2](start_span)[span_2](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">رطوبة وتوصيلات</span>
+                <span class="stat-label"
+                  >وصول رطوبة للتوصيلات الكهربائية قد يسبب الفصل[span_3](start_span)[span_3](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">أمان أولاً</span>
+                <span class="stat-label"
+                  >تجنب تكرار التشغيل العشوائي عند ضرب القاطع</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص وتشخيص أعطال القاطع والقفلة بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب الرئيسية للعطل -->
+      <section class="section-padding bg-light" id="breaker-main-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الجذرية</span>
+            <h2 class="section-title">
+              الأسباب الشائعة لفصل الكهرباء أو ضرب القاطع عند التشغيل
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">منظومة الإذابة والإقلاع</span>
+                <h3>قفلة في سخان الإذابة أو مجموعة التشغيل</h3>
+                <p>
+                  حدوث قفلة كهربائية في سخان الإذابة أو في مجموعة التشغيل
+                  (الريليه/الأوفرلود ومكونات البدء) يؤدي إلى سحب تيار مرتفع أو
+                  قفلة تفصل القاطع عند التشغيل أو عند تفعيل الإذابة[span_4](start_span)[span_4](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الضاغط والملفات</span>
+                <h3>قفلة كهربائية في الموتور</h3>
+                <p>
+                  إذا حدثت قفلة أو تلف عزل في ملفات الموتور (الكباس)، يضرب
+                  القاطع أو يفصل التيار عند محاولة بدء دوران الموتور.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الرطوبة والتوصيلات</span>
+                <h3>رطوبة وصلت إلى التوصيلات الكهربائية</h3>
+                <p>
+                  وصول رطوبة أو ماء متكثف أو ذائب إلى التوصيلات الكهربائية أو
+                  نقاط الربط المكشوفة/المعرضة للبلل يسبب قفلة أو خلل عزل
+                  يفصل القاطع عند التشغيل[span_5](start_span)[span_5](end_span).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="breaker-diagnosis-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              جدول تشخيص أسباب فصل القاطع أو الكهرباء والحلول المناسبة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>ضرب القاطع أو فصل الكهرباء لحظة بدء تشغيل الموتور</strong>
+                  </td>
+                  <td>
+                    قفلة كهربائية في الموتور أو في مجموعة التشغيل
+                  </td>
+                  <td>
+                    فصل الكهرباء وفحص مجموعة التشغيل وملفات الموتور بالقياس
+                    واستبدال العنصر التالف بواسطة فني متخصص
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>فصل القاطع أثناء دورة الإذابة أو بعد تراكم ثلج وذوبان</strong>
+                  </td>
+                  <td>
+                    قفلة كهربائية في سخان الإذابة أو رطوبة وصلت إلى
+                    التوصيلات الكهربائية
+                  </td>
+                  <td>
+                    فحص سخان الإذابة والتوصيلات الكهربائية للتأكد من خلوها من
+                    الرطوبة والقفلات، ومعالجة أو استبدال الجزء المتضرر
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>فصل متكرر بمجرد التوصيل أو مع وجود آثار بلل أو رطوبة</strong>
+                  </td>
+                  <td>
+                    رطوبة وصلت إلى التوصيلات الكهربائية أو تلف عزل في أحد
+                    الأطراف
+                  </td>
+                  <td>
+                    عدم تكرار التشغيل العشوائي، وتجفيف وفحص التوصيلات والعوازل
+                    والنقاط الكهربائية بأمان بواسطة فني
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>فصل القاطع مع رائحة شياط أو سخونة غير طبيعية</strong>
+                  </td>
+                  <td>
+                    قفلة كهربائية حادة في الموتور أو سخان الإذابة أو
+                    التوصيلات
+                  </td>
+                  <td>
+                    إبقاء التيار مفصولاً فوراً وعدم محاولة التشغيل، وحجز فحص
+                    فني عاجل لتحديد مصدر القفلة
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن إجراءات السلامة الفورية عند ضرب القاطع -->
+      <section class="section-padding bg-light" id="breaker-safety-steps">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">إجراءات أمان عاجلة</span>
+            <h2 class="section-title">
+              ماذا تفعل فوراً عند فصل الكهرباء أو ضرب القاطع؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عندما يفصل القاطع أو الكهرباء عند التشغيل، تكون الأولوية
+                للسلامة الكهربائية ومنع تفاقم القفلة قبل تشخيص الجزء المتسبب[span_6](start_span)[span_6](end_span):
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>لا تكرر رفع القاطع وإعادة التشغيل مراراً:</strong>
+                  تكرار التوصيل على قفلة كهربائية قد يرفع الضرر في التوصيلات
+                  أو المكونات.
+                </li>
+                <li>
+                  <strong>تحقق من وجود ماء أو رطوبة ظاهرة حول الجهاز:</strong>
+                  تجنب لمس الأسلاك أو الفيشة بيد مبللة، ولاحظ هل هناك تسرب ماء
+                  أو ذوبان ثلج قريب من التوصيلات.
+                </li>
+                <li>
+                  <strong>اطلب فحصاً فنياً متخصصاً:</strong> تحديد القفلة في
+                  سخان الإذابة أو الموتور أو مجموعة التشغيل أو الرطوبة في
+                  التوصيلات يحتاج فحصاً وقياساً آمناً[span_7](start_span)[span_7](end_span).
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">بدون تكرار</span>
+                <span class="stat-label"
+                  >تجنب إعادة التشغيل المتكررة على قفلة كهربائية</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فحص الرطوبة</span>
+                <span class="stat-label"
+                  >التأكد من عدم وصول بلل أو رطوبة للتوصيلات[span_8](start_span)[span_8](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">عزل العطل</span>
+                <span class="stat-label"
+                  >فحص السخان، الموتور، ومجموعة التشغيل[span_9](start_span)[span_9](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">سلامة المنزل</span>
+                <span class="stat-label"
+                  >حماية الدائرة المنزلية والجهاز من القفلات</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند ضرب القاطع -->
+      <section class="section-padding" id="breaker-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند فصل الكهرباء أو ضرب القاطع
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>الإصرار على رفع القاطع وإعادة التشغيل أكثر من مرة</h3>
+                <p>
+                  إذا كانت هناك قفلة في سخان الإذابة أو الموتور أو مجموعة
+                  التشغيل، فإن تكرار التشغيل يزيد من خطر التلف أو السخونة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تجاهل الرطوبة أو المياه القريبة من التوصيلات</h3>
+                <p>
+                  وصول الرطوبة إلى التوصيلات الكهربائية قد يسبب قفلة أو فصل
+                  قاطع، لذا يجب معالجة مصدر الرطوبة وفحص التوصيلات بأمان.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>استبدال القاطع بأعلى أمبير لحل المشكلة</h3>
+                <p>
+                  رفع سعة القاطع لا يعالج القفلة الكهربائية وقد يلغي الحماية
+                  المصممة للدائرة، والحل الصحيح هو إصلاح سبب القفلة.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="breaker-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً لعطل فصل الكهرباء أو ضرب القاطع؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>ضرب القاطع أو فصل الكهرباء عند التشغيل:</strong> يستدعي
+                  فحص سخان الإذابة، الموتور، مجموعة التشغيل، والتوصيلات.
+                </li>
+                <li>
+                  <strong>الشك في وصول رطوبة إلى التوصيلات الكهربائية:</strong>
+                  يحتاج لفحص دقيق وتجفيف وعزل آمن قبل إعادة التشغيل.
+                </li>
+                <li>
+                  <strong>تكرار الفصل رغم فحص المصدر المنزلي:</strong> يشير إلى
+                  وجود خلل كهربائي داخل الديب فريزر يتطلب تشخيصاً متخصصاً.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً لتشخيص فصل الكهرباء أو القاطع</h3>
+                <p>
+                  إذا كان الديب فريزر يفصل الكهرباء أو يضرب القاطع عند
+                  التشغيل، يمكنك حجز زيارة فحص منزلي أو التواصل عبر الخط
+                  الساخن لتحديد سبب القفلة وإصلاحه بأمان.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن فصل الكهرباء أو ضرب القاطع عند التشغيل
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                ما الذي يشير إليه فصل الكهرباء أو ضرب القاطع عند التشغيل؟
+              </summary>
+              <div class="faq-answer">
+                غالباً يشير إلى قفلة كهربائية في سخان الإذابة، الموتور،
+                مجموعة التشغيل، أو رطوبة وصلت إلى التوصيلات الكهربائية.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن أن يسبب سخان الإذابة ضرب القاطع؟
+              </summary>
+              <div class="faq-answer">
+                نعم، حدوث قفلة كهربائية في سخان الإذابة أو وصول رطوبة إلى
+                أطرافه وتوصيلاته قد يسبب فصل التيار أو ضرب القاطع عند التشغيل
+                أو أثناء دورة الإذابة[span_10](start_span)[span_10](end_span).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف تؤثر الرطوبة على التوصيلات الكهربائية في الديب فريزر؟
+              </summary>
+              <div class="faq-answer">
+                وصول الرطوبة أو الماء إلى التوصيلات الكهربائية قد يسبب قفلة أو
+                ضعفاً في العزل الكهربائي يؤدي إلى فصل القاطع عند توصيل أو
+                تشغيل الجهاز[span_11](start_span)[span_11](end_span).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يجب إعادة تشغيل الجهاز عدة مرات لمعرفة السبب؟
+              </summary>
+              <div class="faq-answer">
+                لا، يُنصح بتجنب تكرار التشغيل العشوائي عند ضرب القاطع وطلب
+                الفحص الفني لتحديد مصدر القفلة أو الرطوبة بأمان[span_12](start_span)[span_12](end_span).
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">أعطال ومقالات مرتبطة بالكهرباء والموتور</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">🔌</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل توقف موتور الديب فريزر عن العمل</h3>
+                <p>
+                  تعرف على أسباب توقف الموتور مثل الريليه أو الأوفرلود،
+                  انقطاع التيار أو ضعف الجهد، الترموستات أو الكارتة، أو احتراق
+                  ملفات الكباس[span_13](start_span)[span_13](end_span).
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">🧊</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل تراكم الثلج بكثافة داخل الديب فريزر</h3>
+                <p>
+                  تعرف على أسباب تراكم الثلج مثل سخان الإذابة، الثرموديسك، أو
+                  التايمر في النوفروست وضعف جوان الباب[span_14](start_span)[span_14](end_span).
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 8 دقائق قراءة</span>
+                <h3>
+                  كيف يعمل موتور الديب فريزر الإنفرتر وما متطلبات صيانته؟
+                </h3>
+                <p>
+                  تعرف على تقنية كباس الإنفرتر ومتطلبات الصيانة واستقرار
+                  التيار الكهربائي.
+                </p>
+                <a
+                  href="../موتور-الديب-فريزر-الانفرتر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

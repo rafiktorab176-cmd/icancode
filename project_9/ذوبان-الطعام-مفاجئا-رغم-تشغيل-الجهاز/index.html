@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل ذوبان الطعام فجأة رغم إضاءة الجهاز | موسوعة الأعطال 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل ذوبان الطعام فجأة رغم إضاءة الجهاز في الديب فريزر: عمل اللمبات أو المروحة بينما يكون الكباس متوقفاً بسبب الأوفرلود أو الريليه أو عطل في الكارتة الإلكترونية، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل ذوبان الطعام فجأة رغم إضاءة الجهاز</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشخيص الأعطال والحلول</span>
+            <h1 class="section-title">
+              عطل ذوبان الطعام فجأة رغم إضاءة الجهاز
+            </h1>
+            <p class="hero-desc">
+              قد تعمل اللمبات أو المروحة بينما يكون الكباس متوقفاً بسبب
+              الأوفرلود أو الريليه أو عطل في الكارتة الإلكترونية. تعرف على معنى
+              إضاءة الجهاز مع ذوبان الطعام، وكيف يتم تشخيص توقف الكباس ومعالجة
+              المشكلة بسرعة لحماية الأطعمة.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>⚠️ ذوبان الطعام، توقف الكباس، الأوفرلود، الريليه والكارتة</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على العطل -->
+      <section class="section-padding" id="thawing-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">لماذا يذوب الطعام واللمبات مضاءة؟</span>
+            <h2 class="section-title">
+              وجود كهرباء وإضاءة لا يعني بالضرورة أن دائرة التبريد تعمل
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                إضاءة المؤشرات أو لمبة الإضاءة الداخلية أو حتى دوران المروحة يدل
+                على وصول التيار إلى أجزاء من الديب فريزر، لكن التجميد الفعلي
+                يتوقف إذا لم يقم الكباس بضغط الفريون في دائرة التبريد:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>اللمبات أو المروحة تعمل والكباس متوقف:</strong> في هذه
+                  الحالة قد تظن أن الجهاز يعمل طبيعياً بسبب الإضاءة أو صوت
+                  المروحة، بينما ترتفع الحرارة داخلياً ويبدأ الطعام في الذوبان
+                  لأن الكباس لا يعمل.
+                </li>
+                <li>
+                  <strong>أسباب توقف الكباس الشائعة:</strong> قد يكون السبب في
+                  الأوفرلود، أو الريليه، أو عطل في الكارتة الإلكترونية (أو
+                  مشكلة في الكباس نفسه أو التوصيلات).
+                </li>
+                <li>
+                  <strong>أهمية التصرف السريع:</strong> ذوبان الطعام المفاجئ
+                  يستدعي مراقبة درجة الحرارة وتقليل فتح الباب وحجز الفحص الفني
+                  لتحديد سبب توقف الكباس بدقة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">إضاءة ≠ تبريد</span>
+                <span class="stat-label"
+                  >اللمبات أو المروحة قد تعمل والكباس متوقف</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الأوفرلود والريليه</span>
+                <span class="stat-label"
+                  >من الأسباب الشائعة لفصل أو عدم بدء الكباس</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الكارتة</span>
+                <span class="stat-label"
+                  >عطلها قد يمنع وصول إشارة أو قدرة تشغيل الكباس</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >تشخيص وإصلاح توقف الكباس وذوبان الطعام بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب الرئيسية لتوقف الكباس -->
+      <section class="section-padding bg-light" id="thawing-main-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الجذرية</span>
+            <h2 class="section-title">
+              الأسباب الشائعة لتوقف الكباس مع إضاءة الجهاز وذوبان الطعام
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">حماية وإقلاع الكباس</span>
+                <h3>الأوفرلود أو الريليه</h3>
+                <p>
+                  قد يفصل الأوفرلود الكباس أو يمنع بدء تشغيله عند وجود حمل أو
+                  حرارة زائدة أو تلف فيه، كما أن تلف الريليه يعيق بدء دوران
+                  الكباس بانتظام فتظل الإضاءة أو المروحة شغالة بينما يتوقف
+                  التبريد.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">لوحة التحكم</span>
+                <h3>عطل في الكارتة الإلكترونية</h3>
+                <p>
+                  أي خلل في الكارتة الإلكترونية أو مرحلات التشغيل أو مسارات
+                  التغذية الخاصة بالضاغط قد يؤدي إلى بقاء الإضاءة والمروحة
+                  نشطتين دون تشغيل الكباس لتبريد الحجرات.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">احتمالات فنية أخرى</span>
+                <h3>توصيلات أو حساس أو مشكلة في الكباس نفسه</h3>
+                <p>
+                  إلى جانب الأوفرلود والريليه والكارتة، قد يرتبط توقف الكباس
+                  بخلل في التوصيلات أو قراءة حساس أو عطل في ملفات/ميكانيكية
+                  الكباس، وهو ما يحدده القياس والفحص الفني.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="thawing-diagnosis-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              جدول تشخيص ذوبان الطعام وتوقف الكباس والحلول المناسبة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>الإضاءة أو المروحة تعمل مع هدوء تام أو عدم بدء الكباس وذوبان الطعام</strong>
+                  </td>
+                  <td>
+                    خلل في الريليه أو الأوفرلود أو عطل في الكارتة الإلكترونية
+                    (أو مشكلة في الكباس)
+                  </td>
+                  <td>
+                    فحص الأوفرلود والريليه والكارتة والتوصيلات والضاغط بأدوات
+                    القياس واستبدال القطعة التالفة بواسطة فني متخصص
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>محاولة تشغيل متقطعة أو صوت طقة/فصل ثم توقف مع ارتفاع الحرارة</strong>
+                  </td>
+                  <td>
+                    فصل الأوفرلود أو تلف الريليه أو إجهاد حراري/كهربائي
+                  </td>
+                  <td>
+                    تجنب تكرار الفصل والتشغيل العشوائي وفحص الأوفرلود والريليه
+                    والتهوية والكباس فوراً
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>اللمبات تعمل ولكن لوحة التحكم أو الاستجابة غير طبيعية مع توقف التبريد</strong>
+                  </td>
+                  <td>
+                    عطل في الكارتة الإلكترونية أو دائرة التحكم
+                  </td>
+                  <td>
+                    فحص الكارتة الإلكترونية ومكوناتها وإصلاحها أو استبدالها
+                    وفق التشخيص الفني
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>ذوبان مفاجئ للأطعمة مع عدم التأكد من عمل الكباس</strong>
+                  </td>
+                  <td>
+                    توقف الكباس لأحد الأسباب الكهربائية أو التحكمية أو الضاغط
+                  </td>
+                  <td>
+                    تقليل فتح الباب لحفظ البرودة المتبقية، وحجز فحص منزلي
+                    عاجل لحماية الأطعمة
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن خطوات سريعة لحماية الأطعمة عند الذوبان المفاجئ -->
+      <section class="section-padding bg-light" id="protect-food-steps">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">إجراء عاجل لحماية الطعام</span>
+            <h2 class="section-title">
+              ماذا تفعل فور ملاحظة ذوبان الطعام مع إضاءة الجهاز؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عندما يبدأ الطعام في الذوبان فجأة، يهمك أولاً تقليل فقدان
+                البرودة المتبقية ومنع تلف المحتويات حتى وصول الفني:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>لا تفتح الباب إلا للضرورة القصوى:</strong> إبقاء
+                  الباب مغلقاً يحافظ على البرودة داخل الجهاز لفترة أطول.
+                </li>
+                <li>
+                  <strong>لاحظ هل الكباس يعمل أم متوقف:</strong> انتبه لصوت
+                  أو اهتزاز الكباس أو هدوئه، وهل اللمبات أو المروحة تعمل
+                  بينما الكباس متوقف.
+                </li>
+                <li>
+                  <strong>تعامل بحذر مع الأطعمة الذائبة:</strong> إذا ذابت
+                  أطعمة بالكامل وارتفعت حرارتها، فاحفظ ما يمكن نقله لمصدر
+                  تبريد بديل وتجنب إعادة تجميد ما فسد أو طال ذوبانه.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">غلق الباب</span>
+                <span class="stat-label"
+                  >يحفظ البرودة المتبقية ويبطئ ذوبان الطعام</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">مراقبة الكباس</span>
+                <span class="stat-label"
+                  >التأكد من عمله أو توقفه يسهّل التشخيص</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">سلامة الغذاء</span>
+                <span class="stat-label"
+                  >التصرف السريع يقلل خسائر الأطعمة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فحص متخصص</span>
+                <span class="stat-label"
+                  >فحص الأوفرلود والريليه والكارتة بدقة</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند ذوبان الطعام المفاجئ -->
+      <section class="section-padding" id="thawing-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند ذوبان الطعام وتوقف الكباس
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>الاعتماد على إضاءة الجهاز كدليل على عمل التبريد</h3>
+                <p>
+                  قد تعمل اللمبات أو المروحة بينما يكون الكباس متوقفاً، لذا
+                  يجب التأكد من عمل التبريد الفعلي عند ملاحظة ارتفاع الحرارة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>فتح الباب مراراً لتفقد حالة الطعام</h3>
+                <p>
+                  فتح الباب المتكرر يسرّع دخول الحرارة ويزيد من سرعة ذوبان
+                  الأطعمة المجمدة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>تأجيل الفحص عند الشك في الأوفرلود أو الريليه أو الكارتة</h3>
+                <p>
+                  ترك العطل دون فحص قد يؤدي إلى ذوبان كامل للمخزون أو تفاقم
+                  المشكلة الكهربائية أو التحكمية.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="thawing-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً لعطل ذوبان الطعام وتوقف الكباس؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>ذوبان الطعام رغم إضاءة الجهاز أو عمل المروحة:</strong>
+                  يرجّح توقف الكباس بسبب الأوفرلود أو الريليه أو عطل في
+                  الكارتة الإلكترونية.
+                </li>
+                <li>
+                  <strong>استمرار ارتفاع الحرارة الداخلية:</strong> يستدعي
+                  تشخيصاً سريعاً لإعادة تشغيل دائرة التبريد بأمان.
+                </li>
+                <li>
+                  <strong>عدم وضوح سبب توقف التبريد:</strong> فحص فني شامل
+                  يحدد القطعة المسؤولة دون تخمين.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً عاجلاً للديب فريزر</h3>
+                <p>
+                  إذا كان الطعام يذوب فجأة رغم إضاءة الجهاز أو عمل المروحة،
+                  يمكنك حجز زيارة فحص منزلي أو التواصل عبر الخط الساخن لتشخيص
+                  توقف الكباس وإصلاحه.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن ذوبان الطعام فجأة رغم إضاءة الجهاز
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                لماذا يذوب الطعام فجأة رغم أن لمبات الجهاز أو المروحة تعمل؟
+              </summary>
+              <div class="faq-answer">
+                قد تعمل اللمبات أو المروحة بينما يكون الكباس متوقفاً بسبب
+                الأوفرلود أو الريليه أو عطل في الكارتة الإلكترونية، وعندما
+                يتوقف الكباس يتوقف التبريد الفعلي فتبدأ الأطعمة في الذوبان.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ما دور الأوفرلود والريليه عندما يتوقف الكباس؟
+              </summary>
+              <div class="faq-answer">
+                يساعد الريليه في بدء تشغيل الكباس، بينما يعمل الأوفرلود على
+                حمايته من التيار أو الحرارة الزائدة؛ وأي خلل فيهما أو في
+                الكارتة الإلكترونية قد يمنع تشغيل الكباس أو يبقيه متوقفاً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن أن يكون السبب في الكارتة الإلكترونية حتى مع وجود إضاءة؟
+              </summary>
+              <div class="faq-answer">
+                نعم، قد تظل الإضاءة أو بعض أجزاء الجهاز نشطة بينما يحدث عطل
+                في الكارتة الإلكترونية يمنع تشغيل أو تغذية الكباس بشكل سليم.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ماذا أفعل فوراً لحماية الطعام عند ملاحظة الذوبان؟
+              </summary>
+              <div class="faq-answer">
+                قلل فتح الباب للحفاظ على البرودة المتبقية، وراقب حالة الكباس،
+                وتواصل لحجز فحص فني سريع لتحديد السبب وإعادة التبريد.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">أعطال ومقالات مرتبطة بالتبريد والكهرباء</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل ضعف التجميد وعدم تجميد الطعام في الديب فريزر</h3>
+                <p>
+                  تعرف على أسباب ضعف التجميد مثل الفريون، الكباس، الترموستات أو
+                  الحساس، والفلتر والكابلري.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">🚨</div>
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 9 دقائق قراءة</span>
+                <h3>
+                  دليل لمبات التنبيه (الحمراء والصفراء) وأكواد الأعطال في الديب
+                  فريزر
+                </h3>
+                <p>
+                  متى تكون اللمبة الحمراء طبيعية ومتى تدل على ارتفاع الحرارة أو
+                  خلل يستدعي الفحص؟
+                </p>
+                <a
+                  href="../لمبات-التنبيه-واكواد-الاعطال/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 8 دقائق قراءة</span>
+                <h3>
+                  كيف يعمل موتور الديب فريزر الإنفرتر وما متطلبات صيانته؟
+                </h3>
+                <p>
+                  تعرف على تقنية كباس الإنفرتر وكيف تحافظ على ثبات درجة التجميد
+                  وتقلل الضوضاء.
+                </p>
+                <a
+                  href="../موتور-الديب-فريزر-الانفرتر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

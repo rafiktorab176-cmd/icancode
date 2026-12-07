@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      النوفروست أم الديفروست: أيهما أنسب لاحتياجاتك؟ | مدونة الصيانة 19580
+    </title>
+    <meta
+      name="description"
+      content="مقارنة شاملة بين الديب فريزر النوفروست والديفروست: توضيح آلية عمل كل نظام، مميزات منع تكون الثلج في النوفروست، وبساطة دوائر التبريد في الديفروست، وأيهما أنسب لاحتياجاتك وصيانته."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>النوفروست أم الديفروست: أيهما أنسب لاحتياجاتك؟</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">مقارنة أنظمة التبريد</span>
+            <h1 class="section-title">
+              النوفروست أم الديفروست: أيهما أنسب لاحتياجاتك؟
+            </h1>
+            <p class="hero-desc">
+              توضيح آلية عمل كل نظام، ومميزات منع تكون الثلج في النوفروست،
+              وبساطة دوائر التبريد في الديفروست. تعرف على الفروق العملية بين
+              النظامين من حيث التشغيل، التجميد، الصيانة، واختيار الأنسب
+              لمنزلك.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>❄️ النوفروست، الديفروست، ومنظومة التبريد</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن آلية عمل كل نظام -->
+      <section class="section-padding" id="cooling-systems-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">آلية العمل</span>
+            <h2 class="section-title">
+              كيف يعمل نظام النوفروست مقابل نظام الديفروست؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                يعتمد كلا النظامين على ضاغط ودورة تبريد لتجميد الأطعمة، لكن
+                الفرق الجوهري يكمن في طريقة توزيع الهواء البارد والتعامل مع
+                الرطوبة وتكون الثلج:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>نظام النوفروست (No-Frost):</strong> يعتمد على مروحة
+                  لتوزيع الهواء البارد بشكل متجانس داخل الحجرات، مع منظومة
+                  إذابة صقيع تلقائية تمنع تراكم طبقات الثلج السميكة على
+                  المبخر والأطعمة.
+                </li>
+                <li>
+                  <strong>نظام الديفروست (Defrost):</strong> يعتمد على تبريد
+                  مباشر عبر جدران أو أرفف التبريد دون مروحة توزيع هواء جاف،
+                  مما يؤدي مع الوقت إلى تكون طبقة من الثلج تحتاج إلى إذابة
+                  دورية.
+                </li>
+                <li>
+                  <strong>أثر ذلك على الاستخدام اليومي:</strong> النوفروست يريحك
+                  من إذابة الثلج اليدوية المتكررة ويحافظ على جفاف الأكياس
+                  وسهولة فصلها، بينما يتميز الديفروست ببساطة دائرته وقلّة
+                  مكونات التحكم والإذابة التلقائية.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">No-Frost</span>
+                <span class="stat-label"
+                  >توزيع هواء بمروحة ومنع تكون الثلج المتراكم</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">Defrost</span>
+                <span class="stat-label"
+                  >بساطة دوائر التبريد وتقليل المكونات الكهربائية</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">-18°C</span>
+                <span class="stat-label"
+                  >درجة التجميد المرجعية لحفظ الأطعمة بأمان</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص وصيانة النوفروست والديفروست بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن مميزات النوفروست وبساطة الديفروست -->
+      <section class="section-padding bg-light" id="nofrost-vs-defrost-cards">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">نقاط القوة</span>
+            <h2 class="section-title">
+              مميزات منع الثلج في النوفروست وبساطة دوائر الديفروست
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">النوفروست</span>
+                <h3>منع تكون الثلج وتجانس التبريد</h3>
+                <p>
+                  يمنع تراكم طبقات الثلج الكثيفة التي تعيق حركة الأدراج أو
+                  تلتصق بالأكياس، ويوزع البرودة بانتظام داخل الحجرات دون
+                  حاجة لتفريغ الجهاز لإزالة الثلج بشكل دوري.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الديفروست</span>
+                <h3>بساطة دوائر التبريد والصيانة</h3>
+                <p>
+                  يعتمد على دائرة تبريد أبسط من حيث المكونات المساعدة للإذابة
+                  التلقائية وتوزيع الهواء، مما يقلل من احتمالات أعطال
+                  حساسات أو مراوح الإذابة الخاصة بالأنظمة النوفروست.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الاختيار العملي</span>
+                <h3>كيف تحدد الأنسب لاحتياجاتك؟</h3>
+                <p>
+                  إذا كنت تفضل راحة عدم تكون الثلج وتوزيع الهواء المنتظم فالنوفروست
+                  عملي جداً، أما إذا كنت تفضل بساطة الدائرة ولا تمانع الإذابة
+                  الدورية للثلج فالديفروست خيار مناسب.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول مقارنة بين النوفروست والديفروست -->
+      <section class="section-padding" id="nofrost-defrost-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">مقارنة تفصيلية</span>
+            <h2 class="section-title">
+              جدول مقارنة بين الديب فريزر النوفروست والديفروست
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>وجه المقارنة</th>
+                  <th>الديب فريزر النوفروست</th>
+                  <th>الديب فريزر الديفروست</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>تكون الثلج والصقيع</strong></td>
+                  <td>
+                    يمنع تراكم الثلج الكثيف بفضل دورة الإذابة وحركة الهواء
+                  </td>
+                  <td>
+                    يتكون ثلج مع الوقت ويحتاج لإذابة دورية عند زيادة سمكه
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>آلية توزيع البرودة</strong></td>
+                  <td>
+                    تعتمد على مروحة لتدوير الهواء البارد داخل الحجرات
+                  </td>
+                  <td>
+                    تعتمد على التبريد المباشر عبر جدران أو أرفف التجميد
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>تعقيد الدائرة والصيانة</strong></td>
+                  <td>
+                    يضم عناصر إضافية مثل المروحة ومنظومة الإذابة والحساسات
+                  </td>
+                  <td>
+                    دائرة تبريد أبسط وتركز الصيانة على الجوان والتبريد
+                    والتصريف
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>ملاءمة الاستخدام</strong></td>
+                  <td>
+                    مناسب لمن يبحث عن سهولة الاستخدام اليومي دون إذابة ثلج
+                  </td>
+                  <td>
+                    مناسب لمن يفضل بساطة المكونات ويتابع الإذابة الدورية
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن نصائح التشغيل والعناية بكل نظام -->
+      <section class="section-padding bg-light" id="system-care-tips">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">عناية وصيانة</span>
+            <h2 class="section-title">
+              كيف تحافظ على كفاءة النوفروست والديفروست؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                لكل نظام تفاصيل تضمن بقاء التبريد قوياً ومنتظماً وتقلل فرص
+                الأعطال المفاجئة:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>في النوفروست:</strong> لا تسد فتحات خروج الهواء
+                  البارد بالأكياس أو العلب، وتأكد من إحكام غلق الباب لتقليل
+                  الرطوبة الداخلة.
+                </li>
+                <li>
+                  <strong>في الديفروست:</strong> قم بإذابة الثلج بانتظام
+                  بطريقة آمنة دون استخدام أدوات حادة، لأن تراكم الثلج السميك
+                  يضعف كفاءة التبريد.
+                </li>
+                <li>
+                  <strong>في كلا النظامين:</strong> حافظ على نظافة كاوتش الباب
+                  وتهوية المكثف الخلفي وضبط الحرارة عند مستوى مناسب.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الهواء</span>
+                <span class="stat-label"
+                  >عدم سد الفتحات يحافظ على كفاءة النوفروست</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الثلج</span>
+                <span class="stat-label"
+                  >إذابة الثلج في الديفروست تحافظ على التبريد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الجوان</span>
+                <span class="stat-label"
+                  >إحكام الباب يمنع الرطوبة في جميع الموديلات</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الفحص</span>
+                <span class="stat-label"
+                  >اكتشاف الخلل مبكراً يحمي الضاغط والدائرة</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة مع النوفروست والديفروست -->
+      <section class="section-padding" id="system-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها في النوفروست والديفروست
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تكديس الأطعمة أمام فتحات الهواء في النوفروست</h3>
+                <p>
+                  إغلاق مجاري الهواء يضعف توزيع البرودة وقد يسبب تفاوت
+                  التجميد بين الأدراج أو تكون صقيع غير معتاد.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>كشط الثلج بأداة حادة في الديفروست</h3>
+                <p>
+                  استخدام السكاكين أو الأجسام المعدنية لإزالة الثلج قد يثقب
+                  مواسير التبريد ويؤدي إلى تسرب الفريون.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>إهمال تسرب الهواء من باب الديب فريزر</h3>
+                <p>
+                  دخول الهواء الدافئ الرطب باستمرار يزيد الحمل على الجهاز في
+                  كلا النظامين ويرفع استهلاك الكهرباء.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="system-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص والدعم الفني</span>
+            <h2 class="section-title">
+              متى تحتاج إلى فحص فني لنظام التبريد أو الإذابة؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>تكون ثلج كثيف أو غير طبيعي في النوفروست:</strong> قد
+                  يشير إلى خلل في منظومة الإذابة أو الحساسات أو تسرب هواء
+                  عبر الباب.
+                </li>
+                <li>
+                  <strong>ضعف واضح في التجميد رغم الضبط السليم:</strong> يستدعي
+                  فحص دائرة التبريد والضاغط والتهوية.
+                </li>
+                <li>
+                  <strong>أصوات غير معتادة أو توقف التبريد:</strong> عند سماع
+                  صوت غير مألوف أو ملاحظة عدم استقرار التشغيل.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً للديب فريزر</h3>
+                <p>
+                  سواء كان جهازك نوفروست أو ديفروست وتواجه ضعفاً في التجميد أو
+                  تكون ثلج أو عطلاً فنياً، يمكنك حجز زيارة فحص منزلي أو
+                  الاتصال بالخط الساخن.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن النوفروست والديفروست
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                هل النوفروست لا يكوّن ثلجاً نهائياً؟
+              </summary>
+              <div class="faq-answer">
+                نظام النوفروست مصمم لمنع تراكم طبقات الثلج السميكة التي
+                تحتاج لإذابة يدوية متكررة، لكن قد يظهر صقيع بسيط مؤقت إذا
+                كان الباب يفتح كثيراً أو لا يغلق بإحكام أو عند وجود خلل فني.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                لماذا توصف دوائر الديفروست بأنها أبسط؟
+              </summary>
+              <div class="faq-answer">
+                لأنها تعتمد على تبريد مباشر دون مروحة توزيع هواء ودون عناصر
+                الإذابة التلقائية الإضافية الموجودة في الأنظمة النوفروست، مما
+                يجعل دائرتها الأساسية أقل تعقيداً في المكونات.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                أيهما يحفظ الطعام بشكل أفضل: النوفروست أم الديفروست؟
+              </summary>
+              <div class="faq-answer">
+                كلاهما يحفظ الأطعمة مجمدة بفعالية عند ضبط الحرارة المناسبة
+                وإحكام التغليف، بينما يساعد النوفروست على منع التصاق الأكياس
+                بفعل الثلج المتراكم ويحافظ على سهولة الوصول.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف أختار بين النوفروست والديفروست عند الشراء أو الفحص؟
+              </summary>
+              <div class="faq-answer">
+                اختر النوفروست إذا كنت تفضل عدم إذابة الثلج وتوزيع الهواء
+                المنتظم، واختر الديفروست إذا كنت تفضل بساطة الدائرة وتلتزم
+                بإذابة الثلج دورياً عند الحاجة.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">نصائح التوفير • 6 دقائق قراءة</span>
+                <h3>أفضل درجة حرارة لضبط الديب فريزر في الصيف والشتاء</h3>
+                <p>
+                  تعرف على الدرجة المثالية التي تحافظ على الأطعمة مجمدة بأمان
+                  دون إجهاد الموتور أو زيادة فاتورة الكهرباء.
+                </p>
+                <a
+                  href="../افضل-درجة-حرارة-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">⚖️</div>
+              <div class="blog-body">
+                <span class="blog-date">مقارنة فنية • 8 دقائق قراءة</span>
+                <h3>
+                  الفرق بين الديب فريزر الرأسي والأفقي من حيث الصيانة
+                </h3>
+                <p>
+                  مقارنة شاملة في استهلاك الكهرباء، وسهولة التنظيم، وتكلفة قطع
+                  الغيار بين الموديلات الرأسية والأفقية.
+                </p>
+                <a
+                  href="../الفرق-بين-الديب-فريزر-الراسي-والافقي/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

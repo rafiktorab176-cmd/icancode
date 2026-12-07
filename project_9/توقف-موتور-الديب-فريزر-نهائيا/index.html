@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل توقف موتور الديب فريزر عن العمل | موسوعة الأعطال 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل توقف موتور الديب فريزر عن العمل: تلف الريليه أو الأوفرلود، انقطاع التيار أو ضعف الجهد، تلف الترموستات أو الكارتة، أو احتراق ملفات الكباس، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل توقف موتور الديب فريزر عن العمل</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشخيص الأعطال والحلول</span>
+            <h1 class="section-title">
+              عطل توقف موتور الديب فريزر عن العمل
+            </h1>
+            <p class="hero-desc">
+              الأسباب الشائعة تشمل تلف الريليه أو الأوفرلود، انقطاع التيار أو
+              ضعف الجهد، تلف الترموستات أو الكارتة، أو احتراق ملفات الكباس.
+              تعرف على كيفية فحص مشكلات بدء التشغيل، والتمييز بين الأعطال
+              الكهربائية والحرارية والضاغط، واتخاذ الإجراء الصحيح لحماية
+              الجهاز والأطعمة.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>🔌 توقف الموتور، الريليه والأوفرلود، الكارتة، ملفات الكباس</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على توقف الموتور -->
+      <section class="section-padding" id="motor-stop-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">فحص مشكلات بدء التشغيل</span>
+            <h2 class="section-title">
+              كيف نفرق بين أسباب توقف موتور الديب فريزر عن العمل؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عندما يتوقف موتور (كباس) الديب فريزر عن الدوران، يتوقف ضخ
+                الفريون وتبدأ درجة الحرارة في الارتفاع؛ وتتنوّع الأسباب بين
+                تغذية الكهرباء وعناصر الإقلاع والتحكم والضاغط نفسه:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>التيار الكهربائي وعناصر الإقلاع والحماية:</strong>
+                  انقطاع التيار أو ضعف الجهد، أو تلف الريليه أو الأوفرلود، يمنع
+                  الكباس من الإقلاع أو يدفعه للفصل المتكرر.
+                </li>
+                <li>
+                  <strong>إشارات التحكم الحراري والإلكتروني:</strong> تلف
+                  الترموستات أو الكارتة الإلكترونية قد يؤدي إلى عدم إرسال أمر
+                  تشغيل للضاغط أو انقطاع مسار التغذية إليه.
+                </li>
+                <li>
+                  <strong>حالة الكباس نفسه:</strong> احتراق ملفات الكباس أو
+                  تعطلها يُعد من الأعطال الجوهرية التي تتطلب قياساً فنياً
+                  دقيقاً لتحديد إمكانية الإصلاح أو الاستبدال.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الريليه والأوفرلود</span>
+                <span class="stat-label"
+                  >من أبرز أسباب تعثر بدء التشغيل أو الفصل</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الجهد والتيار</span>
+                <span class="stat-label"
+                  >انقطاع التيار أو ضعفه يعيق عمل الموتور</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الترموستات والكارتة</span>
+                <span class="stat-label"
+                  >تلفهما قد يوقف إشارة أو قدرة التشغيل</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص وتشخيص توقف الموتور بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب الرئيسية لتوقف الموتور -->
+      <section class="section-padding bg-light" id="motor-main-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب الشائعة</span>
+            <h2 class="section-title">
+              الأسباب الرئيسية لتوقف موتور الديب فريزر عن العمل
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">إقلاع وحماية الضاغط</span>
+                <h3>تلف الريليه أو الأوفرلود</h3>
+                <p>
+                  تلف الريليه يمنع بدء دوران ملفات التشغيل في الكباس، بينما يؤدي
+                  تلف الأوفرلود أو فصله المستمر إلى توقف الموتور أو عدم قدرته
+                  على الاستمرار في العمل.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">التغذية والتحكم</span>
+                <h3>انقطاع التيار أو ضعف الجهد، وتلف الترموستات أو الكارتة</h3>
+                <p>
+                  انقطاع التيار أو ضعف الجهد الكهربائي يعيق تشغيل الضاغط، كما أن
+                  تلف الترموستات أو الكارتة الإلكترونية قد يقطع مسار التشغيل أو
+                  يمنع وصول الأمر للكباس.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الضاغط نفسه</span>
+                <h3>احتراق ملفات الكباس</h3>
+                <p>
+                  احتراق ملفات الكباس يؤدي إلى توقفه عن العمل أو عدم قدرته على
+                  الدوران، ويُفحص بالقياس الكهربائي للوصول إلى قرار فني دقيق
+                  وآمن.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="motor-diagnosis-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              جدول تشخيص أسباب توقف الموتور والحلول المناسبة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>الجهاز فاصل تماماً أو لا يستجيب للتشغيل</strong>
+                  </td>
+                  <td>
+                    انقطاع التيار أو ضعف الجهد، أو خلل في التغذية أو الكارتة
+                  </td>
+                  <td>
+                    التأكد من سلامة الفيشة والمصدر الكهربائي واستقرار الجهد،
+                    وفحص الكارتة والتوصيلات بواسطة فني متخصص
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>محاولة إقلاع أو طقة ثم توقف الموتور مع بقاء بعض أجزاء الجهاز نشطة</strong>
+                  </td>
+                  <td>
+                    تلف الريليه أو الأوفرلود (أو مشكلة في الكباس)
+                  </td>
+                  <td>
+                    فحص الريليه والأوفرلود والضاغط بالقياس، وتغيير القطعة
+                    التالفة بأخرى مناسبة للموديل
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>توقف الموتور دون استجابة للتبريد رغم وصول الكهرباء</strong>
+                  </td>
+                  <td>
+                    تلف الترموستات أو الكارتة الإلكترونية أو انقطاع مسار
+                    التشغيل
+                  </td>
+                  <td>
+                    اختبار الترموستات والكارتة الإلكترونية والحساسات وإصلاح أو
+                    استبدال العنصر المتعطل
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>توقف مفاجئ مع رائحة احتراق أو فصل متكرر للفيوز/القاطع</strong>
+                  </td>
+                  <td>
+                    احتراق ملفات الكباس أو قفلة كهربائية في الدائرة أو الريليه
+                  </td>
+                  <td>
+                    فصل التيار الكهربائي فوراً وعدم تكرار التشغيل، وحجز فحص
+                    فني لقياس ملفات الكباس والدائرة
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن خطوات فحص آمنة قبل طلب الصيانة -->
+      <section class="section-padding bg-light" id="safe-motor-checks">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">احتياطات السلامة</span>
+            <h2 class="section-title">
+              ماذا تتحقق منه بأمان عند توقف الموتور؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                التعامل الحذر يحمي الدوائر الكهربائية والموتور ويمنع تفاقم
+                الأعطال حتى وصول الفني:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تحقق من التيار والفيشة:</strong> تأكد من عدم انقطاع
+                  التيار أو ارتخاء الفيشة، وتجنب التشغيل على جهد ضعيف أو غير
+                  مستقر.
+                </li>
+                <li>
+                  <strong>لا تكرر فصل وتشغيل الجهاز بسرعة:</strong> تكرار
+                  الفصل والتشغيل المتلاحق قد يضغط على الأوفرلود والريليه
+                  والكباس.
+                </li>
+                <li>
+                  <strong>افصل الكهرباء فوراً عند وجود رائحة أو قفلة:</strong>
+                  في حال شم رائحة احتراق أو فصل القاطع، افصل الكهرباء تماماً
+                  وانتظر الفحص الفني.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">التيار والجهد</span>
+                <span class="stat-label"
+                  >تأكد من سلامة التغذية واستقرارها</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">بدون تكرار عشوائي</span>
+                <span class="stat-label"
+                  >تجنب إجهاد الريليه والأوفرلود والكباس</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فصل عند الخطر</span>
+                <span class="stat-label"
+                  >افصل الكهرباء فوراً عند أي رائحة أو قفلة</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">قياس دقيق</span>
+                <span class="stat-label"
+                  >فحص الملفات والريليه والكارتة بأدوات فنية</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة عند توقف الموتور -->
+      <section class="section-padding" id="motor-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند توقف موتور الديب فريزر
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تجاهل ضعف الجهد الكهربائي</h3>
+                <p>
+                  تشغيل الديب فريزر على جهد منخفض أو متذبذب قد يمنع إقلاع
+                  الموتور أو يرفع حرارته ويضر بالريليه والأوفرلود.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تغيير الريليه أو الأوفرلود دون فحص ملفات الكباس</h3>
+                <p>
+                  إذا كانت ملفات الكباس محترقة، فإن استبدال الريليه أو
+                  الأوفرلود وحده دون قياس الملفات قد لا يحل المشكلة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>تأخير الفحص وترك الطعام يذوب</h3>
+                <p>
+                  توقف الموتور يعني توقف التبريد، لذا يُفضل تقليل فتح الباب
+                  وحجز الفحص الفني مبكراً لحماية الأطعمة.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="motor-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً لعطل توقف الموتور عن العمل؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>توقف الموتور مع استمرار الحاجة للتجميد:</strong>
+                  يستدعي تشخيص الريليه والأوفرلود والترموستات والكارتة
+                  والكباس.
+                </li>
+                <li>
+                  <strong>عدم استقرار التشغيل أو تكرار التوقف:</strong> لتحديد
+                  هل السبب في الجهد أو عناصر الإقلاع أو دائرة التحكم.
+                </li>
+                <li>
+                  <strong>الشك في تلف الكارتة أو احتراق ملفات الكباس:</strong>
+                  يتطلب فحصاً منزلياً متخصصاً لتقديم الحل الأنسب.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً لتشخيص توقف الموتور</h3>
+                <p>
+                  إذا توقف موتور الديب فريزر عن العمل وتحتاج إلى فحص الريليه أو
+                  الأوفرلود أو الترموستات أو الكارتة أو الكباس، يمكنك حجز
+                  زيارة منزلية أو الاتصال بالخط الساخن.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن عطل توقف موتور الديب فريزر عن العمل
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                ما الأسباب الشائعة لتوقف موتور الديب فريزر عن العمل؟
+              </summary>
+              <div class="faq-answer">
+                تشمل الأسباب الشائعة تلف الريليه أو الأوفرلود، انقطاع التيار
+                أو ضعف الجهد، تلف الترموستات أو الكارتة، أو احتراق ملفات
+                الكباس.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف يفرق الفني بين تلف الريليه/الأوفرلود واحتراق ملفات الكباس؟
+              </summary>
+              <div class="faq-answer">
+                يقوم الفني بفحص الريليه والأوفرلود والتغذية الكهربائية، وقياس
+                مقاومة وسلامة ملفات الكباس بالأجهزة المختصة لتحديد ما إذا كان
+                الخلل في عناصر الإقلاع والحماية أم في الكباس نفسه.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن أن يسبب تلف الترموستات أو الكارتة توقف الموتور؟
+              </summary>
+              <div class="faq-answer">
+                نعم، إذا لم يرسل الترموستات أو الكارتة الإلكترونية إشارة
+                التشغيل أو لم تكتمل دائرة التغذية نحو الضاغط، يتوقف الموتور عن
+                العمل حتى لو كان سليماً.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ماذا أفعل إذا كان ضعف الجهد هو السبب في توقف الموتور؟
+              </summary>
+              <div class="faq-answer">
+                يجب معالجة ضعف الجهد أو عدم استقرار الكهرباء وتجنب تشغيل
+                الجهاز تحت جهد غير مناسب، ثم التأكد من عمل الموتور بشكل طبيعي
+                بعد استقرار التغذية.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">أعطال ومقالات مرتبطة بالموتور والتبريد</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">🔥</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل ذوبان الطعام فجأة رغم إضاءة الجهاز</h3>
+                <p>
+                  تعرف على الحالات التي تعمل فيها اللمبات أو المروحة بينما
+                  يكون الكباس متوقفاً بسبب الأوفرلود أو الريليه أو الكارتة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">🔄</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل عمل الموتور دون فصل</h3>
+                <p>
+                  تعرف على أسباب استمرار عمل الموتور دون فصل مثل تلف حساس أو
+                  الترموستات أو تسرب الغاز أو ضعف غلق الباب.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 8 دقائق قراءة</span>
+                <h3>
+                  كيف يعمل موتور الديب فريزر الإنفرتر وما متطلبات صيانته؟
+                </h3>
+                <p>
+                  تعرف على تقنية السرعات المتغيرة لكباس الإنفرتر ومتطلبات
+                  صيانته وحماية دوائر التحكم.
+                </p>
+                <a
+                  href="../موتور-الديب-فريزر-الانفرتر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

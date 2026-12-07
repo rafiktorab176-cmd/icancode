@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      عطل ثقل فتح الباب أو ميل المفصلات في الفريزر | موسوعة الأعطال 19580
+    </title>
+    <meta
+      name="description"
+      content="دليل تشخيص وحل عطل ثقل فتح الباب أو ميل المفصلات في الفريزر: قد يكون طبيعياً بسبب تفريغ الهواء بعد الغلق، أو ناتجاً عن ميل في مفصلات الباب أو عدم استواء أرجل الجهاز على الأرض، وجدول الأعطال والحلول."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li><a href="../المدونات/" class="nav-link">المدونات</a></li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link active"
+                >موسوعة الاعطال</a
+              >
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس صفحة العطل ومسار التنقل -->
+      <section class="section-padding bg-light" id="fault-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../موسوعة-الاعطال/">موسوعة الأعطال</a>
+            <span>/</span>
+            <span>عطل ثقل فتح الباب أو ميل المفصلات</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تشخيص الأعطال والحلول</span>
+            <h1 class="section-title">
+              عطل ثقل فتح الباب أو ميل المفصلات
+            </h1>
+            <p class="hero-desc">
+              قد يكون طبيعياً بسبب تفريغ الهواء بعد الغلق، أو ناتجاً عن ميل في
+              مفصلات الباب أو عدم استواء أرجل الجهاز على الأرض[span_0](start_span)[span_0](end_span). تعرف
+              على الفرق بين الثقل الطبيعي الناتج عن تفريغ الهواء بعد الغلق،
+              وبين الحالات الميكانيكية مثل ميل المفصلات أو عدم استواء الأرجل
+              وكيفية ضبطها[span_1](start_span)[span_1](end_span).
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>🚪 ثقل فتح الباب، تفريغ الهواء، ميل المفصلات، استواء الأرجل</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن نظرة عامة على ثقل الباب وميل المفصلات -->
+      <section class="section-padding" id="door-hinge-overview">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تمييز الحالة بدقة</span>
+            <h2 class="section-title">
+              متى يكون ثقل فتح الباب طبيعياً ومتى يدل على خلل ميكانيكي؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                عند ملاحظة ثقل في فتح باب الفريزر أو ميل في حركته، يُعد التفريق
+                بين السبب الطبيعي وتأثير المفصلات أو الأرجل خطوة مهمة قبل اتخاذ
+                أي إجراء[span_2](start_span)[span_2](end_span):
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تفريغ الهواء بعد الغلق:</strong> قد يكون ثقل فتح الباب
+                  طبيعياً بسبب تفريغ الهواء بعد الغلق وتبريد الهواء الداخل مما
+                  يخلق فرق ضغط مؤقت يسهل زواله أو التعامل معه بهدوء[span_3](start_span)[span_3](end_span).
+                </li>
+                <li>
+                  <strong>ميل في مفصلات الباب:</strong> قد يسبب ميل المفصلات
+                  احتكاكاً أو صعوبة في الفتح والغلق أو عدم انتظام مسار الباب[span_4](start_span)[span_4](end_span).
+                </li>
+                <li>
+                  <strong>عدم استواء أرجل الجهاز على الأرض:</strong> عدم اتزان
+                  الأرجل قد يؤدي إلى ميل الهيكل أو الباب وزيادة الثقل أو عدم
+                  استقرار الإغلاق[span_5](start_span)[span_5](end_span).
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">تفريغ الهواء</span>
+                <span class="stat-label"
+                  >قد يكون سبباً طبيعياً للثقل بعد غلق الباب[span_6](start_span)[span_6](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">ميل المفصلات</span>
+                <span class="stat-label"
+                  >قد يسبب ثقل الفتح أو عدم انتظام حركة الباب[span_7](start_span)[span_7](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">استواء الأرجل</span>
+                <span class="stat-label"
+                  >عدم استواء الأرجل على الأرض يؤثر على الاتزان[span_8](start_span)[span_8](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >ضبط المفصلات والأرجل وفحص الباب بالمنزل</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن الأسباب والاحتمالات الرئيسية -->
+      <section class="section-padding bg-light" id="door-hinge-causes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الأسباب والاحتمالات</span>
+            <h2 class="section-title">
+              أسباب ثقل فتح الباب أو ميل المفصلات في الفريزر
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">حالة طبيعية محتملة</span>
+                <h3>تفريغ الهواء بعد الغلق</h3>
+                <p>
+                  قد يكون ثقل فتح الباب طبيعياً بسبب تفريغ الهواء بعد الغلق،
+                  حيث يؤدي انكماش/تبريد الهواء المحبوس داخل الفريزر إلى إحساس
+                  بمقاومة مؤقتة عند محاولة الفتح الفوري[span_9](start_span)[span_9](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">مفصلات الباب</span>
+                <h3>ميل في مفصلات الباب</h3>
+                <p>
+                  حدوث ميل في مفصلات الباب قد يجعل حركة الفتح أو الغلق غير
+                  سلسة أو ثقيلة، وقد يؤثر على استواء الباب وإحكامه مع الجسم[span_10](start_span)[span_10](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">اتزان الجهاز</span>
+                <h3>عدم استواء أرجل الجهاز على الأرض</h3>
+                <p>
+                  عدم استواء أرجل الجهاز على الأرض يؤدي إلى ميل الفريزر، مما
+                  ينعكس على ميل المفصلات وحركة الباب ويسبب ثقلاً أو انحرافاً في
+                  الفتح والغلق[span_11](start_span)[span_11](end_span).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول تشخيص الأعراض والحلول -->
+      <section class="section-padding" id="door-hinge-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">جدول التشخيص</span>
+            <h2 class="section-title">
+              جدول تشخيص ثقل فتح الباب أو ميل المفصلات والحلول المناسبة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>العرض الملاحظ</th>
+                  <th>السبب المحتمل</th>
+                  <th>الإجراء والحل الفني المناسب</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>ثقل مؤقت عند محاولة فتح الباب بعد غلقه مباشرة</strong>
+                  </td>
+                  <td>
+                    تفريغ الهواء بعد الغلق (قد يكون طبيعياً)[span_12](start_span)[span_12](end_span)
+                  </td>
+                  <td>
+                    الفتح بهدوء دون شد مفاجئ، ومراقبة ما إذا كان الثقل مرتبطاً
+                    بفترة ما بعد الغلق فقط أم مستمراً مع حركة الباب
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>ميل ظاهر في الباب أو احتكاك/ثقل مستمر أثناء الفتح</strong>
+                  </td>
+                  <td>
+                    ميل في مفصلات الباب[span_13](start_span)[span_13](end_span)
+                  </td>
+                  <td>
+                    فحص وضبط مفصلات الباب ومعالجة الميل بواسطة فني متخصص
+                    لضمان حركة متوازنة
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>اهتزاز أو عدم ثبات الفريزر مع ثقل أو ميل في الباب</strong>
+                  </td>
+                  <td>
+                    عدم استواء أرجل الجهاز على الأرض[span_14](start_span)[span_14](end_span)
+                  </td>
+                  <td>
+                    ضبط استواء أرجل الجهاز على الأرض لتأمين اتزان الفريزر،
+                    وإعادة فحص استواء الباب والمفصلات
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>استمرار الثقل أو الميل مع ضعف إحكام إغلاق الباب</strong>
+                  </td>
+                  <td>
+                    ميل في مفصلات الباب أو عدم استواء الأرجل وتأثر الإغلاق
+                  </td>
+                  <td>
+                    إجراء فحص شامل لضبط الأرجل والمفصلات والتأكد من سلامة
+                    إغلاق الباب
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن خطوات فحص وتوازن الباب والأرجل -->
+      <section class="section-padding bg-light" id="door-hinge-steps">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">خطوات عملية</span>
+            <h2 class="section-title">
+              كيف تتحقق من استواء الأرجل ومفصلات الباب؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                التحقق من استواء الأرضية وملاحظة حركة المفصلات يساعد على تحديد
+                ما إذا كان الأمر طبيعياً أو يحتاج إلى ضبط ميكانيكي[span_15](start_span)[span_15](end_span):
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تحقق من استواء أرجل الجهاز على الأرض:</strong> لاحظ
+                  هل يرتكز الفريزر بثبات واستواء على جميع الأرجل دون ميل
+                  واضح[span_16](start_span)[span_16](end_span).
+                </li>
+                <li>
+                  <strong>راقب مفصلات الباب أثناء الفتح والغلق:</strong> تفقد
+                  وجود أي ميل في مفصلات الباب أو انحراف في خط غلق الباب.
+                </li>
+                <li>
+                  <strong>فرق بين تفريغ الهواء والميل الفعلي:</strong> إذا كان
+                  الثقل ناتجاً عن تفريغ الهواء بعد الغلق فقد يكون طبيعياً،
+                  بينما يستدعي ميل المفصلات أو عدم استواء الأرجل ضبطاً مناسباً[span_17](start_span)[span_17](end_span).
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">أرجل مستوية</span>
+                <span class="stat-label"
+                  >تمنع ميل الهيكل وتدعم اتزان الباب[span_18](start_span)[span_18](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">مفصلات مضبوطة</span>
+                <span class="stat-label"
+                  >تمنح حركة فتح وغلق أكثر سلاسة[span_19](start_span)[span_19](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">فهم السبب</span>
+                <span class="stat-label"
+                  >التمييز بين تفريغ الهواء والخلل الميكانيكي[span_20](start_span)[span_20](end_span)</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">غلق متزن</span>
+                <span class="stat-label"
+                  >يساعد على الحفاظ على إحكام الباب[span_21](start_span)[span_21](end_span)[span_22](start_span)[span_22](end_span)</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة مع ثقل الباب والمفصلات -->
+      <section class="section-padding" id="door-hinge-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها عند ثقل فتح الباب أو ميل المفصلات
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>شد الباب بعنف أو فجائية عند الشعور بثقل</h3>
+                <p>
+                  سواء كان الثقل بسبب تفريغ الهواء بعد الغلق أو ميل في
+                  المفصلات، فإن الشد العنيف قد يجهد المفصلات أو يسبب إجهاداً
+                  ميكانيكياً إضافياً[span_23](start_span)[span_23](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تجاهل عدم استواء أرجل الجهاز على الأرض</h3>
+                <p>
+                  ترك الجهاز غير مستوٍ على الأرض يبقي الميل قائماً ويؤثر على
+                  انتظام حركة الباب والمفصلات[span_24](start_span)[span_24](end_span).
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>إهمال ميل المفصلات حتى يتأثر إغلاق الباب</h3>
+                <p>
+                  قد يؤدي استمرار ميل المفصلات إلى عدم انتظام إغلاق الباب، مما
+                  قد يرتبط بتسرب الهواء أو تكون الثلج حول الباب[span_25](start_span)[span_25](end_span)[span_26](start_span)[span_26](end_span).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="door-hinge-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الدعم والصيانة المنزلية</span>
+            <h2 class="section-title">
+              متى تطلب فحصاً فنياً لثقل فتح الباب أو ميل المفصلات؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>وجود ميل واضح في مفصلات الباب:</strong> يستدعي ضبط
+                  المفصلات وإعادة توازن الباب[span_27](start_span)[span_27](end_span).
+                </li>
+                <li>
+                  <strong>عدم استواء أرجل الجهاز على الأرض:</strong> يحتاج لضبط
+                  مستوى الأرجل وتثبيت الجهاز بشكل سليم[span_28](start_span)[span_28](end_span).
+                </li>
+                <li>
+                  <strong>استمرار الثقل أو تأثر إحكام الغلق:</strong> للتأكد
+                  من سلامة المفصلات والأرجل وعدم وجود تسرب هواء[span_29](start_span)[span_29](end_span)[span_30](start_span)[span_30](end_span).
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً لضبط الباب والمفصلات</h3>
+                <p>
+                  إذا لاحظت ثقل فتح الباب أو ميلاً في المفصلات أو عدم استواء
+                  أرجل الجهاز على الأرض، يمكنك حجز زيارة فحص منزلي أو الاتصال
+                  بالخط الساخن لضبط الحالة.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن ثقل فتح الباب أو ميل المفصلات
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                ما أسباب ثقل فتح الباب أو ميل المفصلات في الفريزر؟
+              </summary>
+              <div class="faq-answer">
+                قد يكون طبيعياً بسبب تفريغ الهواء بعد الغلق، أو ناتجاً عن ميل
+                في مفصلات الباب أو عدم استواء أرجل الجهاز على الأرض[span_31](start_span)[span_31](end_span).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يكون ثقل فتح الباب طبيعياً في بعض الأحيان؟
+              </summary>
+              <div class="faq-answer">
+                نعم، قد يكون طبيعياً بسبب تفريغ الهواء بعد الغلق[span_32](start_span)[span_32](end_span).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف يؤثر عدم استواء أرجل الجهاز على الأرض على الباب والمفصلات؟
+              </summary>
+              <div class="faq-answer">
+                عدم استواء أرجل الجهاز على الأرض قد يسبب ميلاً في الهيكل أو
+                الباب، مما يرتبط بميل المفصلات وصعوبة أو عدم انتظام الفتح
+                والغلق[span_33](start_span)[span_33](end_span).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                متى يستدعي الأمر ضبط المفصلات أو الأرجل؟
+              </summary>
+              <div class="faq-answer">
+                عند وجود ميل في مفصلات الباب أو عدم استواء أرجل الجهاز على
+                الأرض أو استمرار الثقل وعدم انتظام حركة الباب[span_34](start_span)[span_34](end_span).
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن أعطال ومقالات ذات صلة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تصفح أيضاً في الموسوعة والمدونة</span>
+            <h2 class="section-title">
+              أعطال ومقالات مرتبطة بالباب والثلج وتسريب المياه
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">🚪</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل تلف أو ارتخاء كاوتش باب الفريزر</h3>
+                <p>
+                  تعرف على كيف يؤدي تلف أو ارتخاء كاوتش الباب إلى تسرب الهواء
+                  البارد وتكون شبورة أو ثلج كثيف حول الباب وفحص المغناطيس أو
+                  استبدال الجوان[span_35](start_span)[span_35](end_span).
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">💧</div>
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>عطل تسريب المياه أسفل أو داخل الفريزر</h3>
+                <p>
+                  تعرف على أسباب تسريب المياه مثل انسداد فتحة أو خرطوم الصرف
+                  بالثلج أو الشوائب أو خروج حوض الصرف الخلفي عن مكانه أو
+                  تشققه[span_36](start_span)[span_36](end_span).
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">المدونات • 8 دقائق قراءة</span>
+                <h3>
+                  8 عادات تقلل استهلاك الكهرباء للديب فريزر بنسبة تصل إلى 30%
+                </h3>
+                <p>
+                  عادات تساعد على الحفاظ على كفاءة الفريزر وتقليل تسرب البرودة
+                  والحمل على التبريد.
+                </p>
+                <a
+                  href="../تقليل-استهلاك-الكهرباء-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

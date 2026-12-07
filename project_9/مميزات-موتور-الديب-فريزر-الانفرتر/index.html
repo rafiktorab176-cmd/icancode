@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      كيف يعمل موتور الديب فريزر الإنفرتر وما متطلبات صيانته؟ | مدونة الصيانة
+      19580
+    </title>
+    <meta
+      name="description"
+      content="تعرف على تقنية السرعات المتغيرة لكباس الديب فريزر الإنفرتر وكيف تحافظ على ثبات درجة التجميد وتقلل الضوضاء، مع متطلبات الصيانة وحماية الكارتة والكهرباء."
+    />
+
+    <!-- أيقونة المتصفح في الـ URL (Favicon) -->
+    <link rel="icon" type="image/png" href="../assest/logo.jpg" />
+
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- تنسيقات تكميلية لضمان احتواء النصوص والجداول والأسئلة الشائعة بشكل منسق وريسبونسف -->
+    <style>
+      .article-page-wrap *,
+      .article-page-wrap *::before,
+      .article-page-wrap *::after {
+        box-sizing: border-box;
+      }
+
+      .article-page-wrap {
+        width: 100%;
+        overflow-x: clip;
+      }
+
+      .article-page-wrap .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(16px, 4vw, 32px);
+      }
+
+      .article-page-wrap .breadcrumb-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.92rem;
+        margin-bottom: 18px;
+        word-break: break-word;
+      }
+
+      .article-page-wrap .article-header-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .section-title,
+      .article-page-wrap .hero-desc,
+      .article-page-wrap p,
+      .article-page-wrap li,
+      .article-page-wrap h2,
+      .article-page-wrap h3,
+      .article-page-wrap h4 {
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+      }
+
+      .article-page-wrap .article-meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        margin-top: 16px;
+        font-size: 0.92rem;
+      }
+
+      .article-page-wrap .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+        gap: clamp(20px, 3.5vw, 36px);
+        align-items: start;
+      }
+
+      .article-page-wrap .about-text,
+      .article-page-wrap .about-stats-box,
+      .article-page-wrap .blogs-grid,
+      .article-page-wrap .blog-card,
+      .article-page-wrap .blog-body {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .article-page-wrap .about-list {
+        padding-inline-start: 20px;
+        margin-block: 14px 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .article-page-wrap .about-stats-box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .article-page-wrap .stat-card {
+        min-width: 0;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+
+      .article-page-wrap .table-responsive-box {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.16));
+        border-radius: 14px;
+      }
+
+      .article-page-wrap .comparison-table {
+        width: 100%;
+        min-width: 640px;
+        border-collapse: collapse;
+        text-align: right;
+      }
+
+      .article-page-wrap .comparison-table thead th {
+        background: var(--light-bg, #f8fafc);
+        font-weight: 800;
+        border-bottom: 1.5px solid var(--border-color, rgba(15, 23, 42, 0.18));
+      }
+
+      .article-page-wrap .comparison-table th,
+      .article-page-wrap .comparison-table td {
+        padding: 14px 16px;
+        vertical-align: top;
+        line-height: 1.7;
+        border: 1px solid var(--border-color, rgba(15, 23, 42, 0.12));
+      }
+
+      .article-page-wrap .comparison-table thead th:first-child,
+      .article-page-wrap .comparison-table tbody td:first-child {
+        border-right: none;
+      }
+
+      .article-page-wrap .comparison-table thead th:last-child,
+      .article-page-wrap .comparison-table tbody td:last-child {
+        border-left: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .article-page-wrap .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .article-page-wrap .blogs-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .article-page-wrap .blog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .article-page-wrap .blog-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 12px;
+      }
+
+      .article-page-wrap .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .article-page-wrap .hero-actions .btn {
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .article-page-wrap .faq-list {
+        display: grid;
+        gap: 12px;
+        max-width: 920px;
+        margin-inline: auto;
+      }
+
+      .article-page-wrap .faq-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      .article-page-wrap .faq-question {
+        cursor: pointer;
+        font-weight: 700;
+        line-height: 1.6;
+        list-style-position: inside;
+      }
+
+      .article-page-wrap .faq-answer {
+        margin-top: 10px;
+        padding-inline-start: 12px;
+        line-height: 1.8;
+      }
+
+      @media (max-width: 992px) {
+        .article-page-wrap .about-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .article-page-wrap .about-stats-box,
+        .article-page-wrap .blogs-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .article-page-wrap .hero-actions .btn {
+          width: 100%;
+        }
+
+        .article-page-wrap .comparison-table th,
+        .article-page-wrap .comparison-table td {
+          padding: 12px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. الناف بار -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="nav-brand-group">
+          <a href="../index.html" class="logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <div class="navbar-badge-slogan">
+            <div class="slogan-text">
+              <span class="main-slogan">المركز المعتمد للديب فريزر</span>
+              <span class="sub-slogan">صيانة فورية للأجهزة المنزلية</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">الرئيسية</a></li>
+            <li><a href="../من-نحن/" class="nav-link">من نحن</a></li>
+            <li><a href="../خدمتنا/" class="nav-link">خدمتنا</a></li>
+            <li><a href="../محافظتنا/" class="nav-link">محافظتنا</a></li>
+            <li><a href="../الماركات/" class="nav-link">الماركات</a></li>
+            <li>
+              <a href="../المدونات/" class="nav-link active">المدونات</a>
+            </li>
+            <li>
+              <a href="../موسوعة-الاعطال/" class="nav-link">موسوعة الاعطال</a>
+            </li>
+            <li>
+              <a href="../التواصل-معنا/" class="nav-link nav-cta"
+                >التواصل معنا</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="القائمة الرئيسية"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="article-page-wrap">
+      <!-- 2. سكشن رأس المقال ومسار التنقل -->
+      <section class="section-padding bg-light" id="article-hero">
+        <div class="container">
+          <div class="breadcrumb-bar">
+            <a href="../index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="../المدونات/">المدونات</a>
+            <span>/</span>
+            <span>كيف يعمل موتور الديب فريزر الإنفرتر وما متطلبات صيانته؟</span>
+          </div>
+
+          <div class="article-header-box">
+            <span class="section-tag">تقنيات حديثة وصيانة متخصصة</span>
+            <h1 class="section-title">
+              كيف يعمل موتور الديب فريزر الإنفرتر وما متطلبات صيانته؟
+            </h1>
+            <p class="hero-desc">
+              تعرف على تقنية السرعات المتغيرة لكباس الإنفرتر وكيف تحافظ على ثبات
+              درجة التجميد وتقلل الضوضاء، مع أهم متطلبات الصيانة والتهوية وحماية
+              دوائر التحكم لضمان أداء مستقر وعمر أطول للجهاز.
+            </p>
+            <div class="article-meta-row">
+              <span>📅 تحديث 2026</span>
+              <span>⏱️ وقت القراءة: 8 دقائق</span>
+              <span>⚙️ كباس إنفرتر، ثبات التجميد، وتقليل الضوضاء</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. سكشن آلية عمل كباس الإنفرتر -->
+      <section class="section-padding" id="inverter-mechanism">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">آلية التشغيل</span>
+            <h2 class="section-title">
+              كيف تعمل تقنية السرعات المتغيرة في موتور الديب فريزر الإنفرتر؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                بدلاً من الاعتماد على التشغيل الكامل ثم الإيقاف التام المتكرر،
+                يضبط موتور الإنفرتر سرعة دورانه تدريجياً وفقاً للحاجة الفعلية
+                للتبريد:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>تعديل السرعة حسب الحمل الحراري:</strong> تزداد سرعة
+                  الضاغط عند إضافة أطعمة جديدة أو فتح الباب، ثم تهدأ وتستمر
+                  بسرعة منخفضة للحفاظ على البرودة المطلوبة.
+                </li>
+                <li>
+                  <strong>ثبات أكبر لدرجة التجميد:</strong> تقليل التذبذب بين
+                  الارتفاع والانخفاض المفاجئ يساعد على بقاء بيئة التجميد أكثر
+                  استقراراً.
+                </li>
+                <li>
+                  <strong>ضوضاء أقل وتقليل الصدمات الميكانيكية:</strong> تجنب
+                  الإقلاع والتوقف المفاجئ المتكرر يقلل الاهتزاز والصوت المزعج
+                  ويخفف الإجهاد على المكونات.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">سرعات متغيرة</span>
+                <span class="stat-label"
+                  >تتكيف مع حمل التبريد دون إقلاع متكرر عنيف</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">ثبات التجميد</span>
+                <span class="stat-label"
+                  >يحافظ على استقرار البرودة داخل الحجرات</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">ضوضاء أقل</span>
+                <span class="stat-label"
+                  >تشغيل أكثر هدوءاً مقارنة بالتشغيل التقليدي</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">19580</span>
+                <span class="stat-label"
+                  >فحص وصيانة موديلات الديب فريزر الإنفرتر</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. سكشن مميزات ومتطلبات الصيانة الأساسية -->
+      <section class="section-padding bg-light" id="inverter-care-pillars">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">متطلبات الصيانة</span>
+            <h2 class="section-title">
+              ما الذي يحتاجه الديب فريزر الإنفرتر ليعمل بكفاءة وأمان؟
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">التهوية وتبديد الحرارة</span>
+                <h3>تنظيف المكثف والحفاظ على فراغات التهوية</h3>
+                <p>
+                  تراكم الأتربة على المكثف أو سد فتحات التهوية يرفع حرارة
+                  التشغيل ويزيد الضغط على الموتور ولوحة التحكم، لذا يجب تنظيف
+                  الشبكة دورياً وترك مسافة تهوية مناسبة.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">استقرار التيار الكهربائي</span>
+                <h3>حماية دوائر التحكم والموتور من التذبذب</h3>
+                <p>
+                  تعتمد أنظمة الإنفرتر على دوائر إلكترونية دقيقة لتنظيم السرعة،
+                  مما يجعل استقرار التغذية الكهربائية وسلامة التوصيلات أمراً
+                  مهماً لتفادي الأعطال الكهربائية.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">الفحص والتشخيص المتخصص</span>
+                <h3>الاعتماد على تشخيص دقيق عند ظهور خلل</h3>
+                <p>
+                  عند ظهور كود خطأ أو ضعف تبريد أو صوت غير طبيعي، يُفضّل فحص
+                  الحساسات والمروحة والكارتة والضاغط بأدوات تشخيص مناسبة تجنباً
+                  للاجتهاد العشوائي.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. سكشن جدول مقارنة بين الإنفرتر والتشغيل التقليدي -->
+      <section class="section-padding" id="inverter-comparison-table">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">مقارنة سريعة</span>
+            <h2 class="section-title">
+              الفرق بين موتور الإنفرتر والموتور التقليدي في الاستخدام والصيانة
+            </h2>
+          </div>
+
+          <div class="table-responsive-box">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>وجه المقارنة</th>
+                  <th>موتور الإنفرتر (سرعات متغيرة)</th>
+                  <th>الموتور التقليدي (تشغيل/إيقاف)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>أسلوب العمل</strong></td>
+                  <td>يغيّر سرعة الدوران تدريجياً حسب احتياج التبريد</td>
+                  <td>يعمل بكامل طاقته ثم يتوقف تماماً عند الوصول للدرجة</td>
+                </tr>
+                <tr>
+                  <td><strong>الضوضاء والاهتزاز</strong></td>
+                  <td>أقل ضوضاء غالباً بفضل تجنب الإقلاع المتكرر المفاجئ</td>
+                  <td>قد يظهر صوت أو اهتزاز أوضح عند بدء التشغيل والتوقف</td>
+                </tr>
+                <tr>
+                  <td><strong>ثبات درجة الحرارة</strong></td>
+                  <td>يساعد على استقرار أكبر لدرجة التجميد مع تغير الأحمال</td>
+                  <td>تتأرجح الحرارة نسبياً بين دورات التشغيل والتوقف</td>
+                </tr>
+                <tr>
+                  <td><strong>متطلبات الفحص والصيانة</strong></td>
+                  <td>
+                    يهتم بالتهوية، واستقرار الكهرباء، وتشخيص دوائر التحكم
+                    والحساسات
+                  </td>
+                  <td>يهتم بالتهوية، ومكونات البدء والتبريد، وإحكام الغلق</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. سكشن نصائح يومية للحفاظ على كفاءة الإنفرتر -->
+      <section class="section-padding bg-light" id="inverter-daily-habits">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">عادات داعمة</span>
+            <h2 class="section-title">
+              كيف تدعم أداء موتور الإنفرتر وتقلل الضوضاء؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                التشغيل الذكي للكباس يكتمل عندما تهيئ له بيئة عمل مريحة وتمنع
+                تسرب الحرارة والرطوبة إلى داخل الديب فريزر:
+              </p>
+              <ul class="about-list">
+                <li>
+                  <strong>إحكام غلق الباب وكاوتش الباب:</strong> منع تسرب الهواء
+                  الدافئ يجنب الموتور العمل بسرعة مرتفعة لفترات طويلة.
+                </li>
+                <li>
+                  <strong>تنظيم الأطعمة وعدم سد مجاري الهواء:</strong> يتيح
+                  توزيعاً منتظماً للبرودة دون إجهاد إضافي.
+                </li>
+                <li>
+                  <strong>التنظيف الدوري والتهوية الجيدة:</strong> يبقي حرارة
+                  التشغيل ضمن الحدود الطبيعية ويدعم هدوء الجهاز.
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-stats-box">
+              <div class="stat-card primary-stat">
+                <span class="stat-num">الباب</span>
+                <span class="stat-label"
+                  >إحكام الغلق يقلل ذروة سرعة الموتور</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">المكثف</span>
+                <span class="stat-label"
+                  >إزالة الغبار تحسن تبديد الحرارة والهدوء</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">الهواء</span>
+                <span class="stat-label"
+                  >انسياب البرودة يحافظ على استقرار التجميد</span
+                >
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">المتابعة</span>
+                <span class="stat-label"
+                  >رصد أي تغير مبكر يمنع تفاقم الأعطال</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. سكشن أخطاء شائعة مع أجهزة الإنفرتر -->
+      <section class="section-padding" id="inverter-mistakes">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">تنبيهات مهمة</span>
+            <h2 class="section-title">
+              أخطاء شائعة يجب تجنبها في الديب فريزر الإنفرتر
+            </h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #1</span>
+                <h3>تجاهل ضعف التهوية أو تراكم الأتربة</h3>
+                <p>
+                  حبس الحرارة حول الجهاز أو ترك الغبار على المكثف يرفع درجة
+                  حرارة المكونات ويؤثر على كفاءة التشغيل.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #2</span>
+                <h3>تعديل أو العبث بالتوصيلات دون فني مختص</h3>
+                <p>
+                  التعامل العشوائي مع الكارتة أو التوصيلات الكهربائية قد يسبب
+                  تلفاً أكبر، لذا يُفضل الفحص الفني المتخصص.
+                </p>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">خطأ شائع #3</span>
+                <h3>تأجيل فحص الأصوات أو التنبيهات المستمرة</h3>
+                <p>
+                  ظهور صوت غير معتاد أو مؤشر تنبيه مستمر يستدعي المتابعة المبكرة
+                  لتحديد السبب بدقة.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. سكشن متى تطلب فحصاً فنياً -->
+      <section class="section-padding bg-light" id="inverter-service-call">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">الفحص والدعم الفني</span>
+            <h2 class="section-title">
+              متى تحتاج إلى فحص فني للديب فريزر الإنفرتر؟
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <ul class="about-list">
+                <li>
+                  <strong>ضعف التجميد أو عدم استقرار البرودة:</strong> إذا لاحظت
+                  تراجعاً في التجميد رغم الضبط السليم وإغلاق الباب.
+                </li>
+                <li>
+                  <strong>ظهور كود عطل أو وميض تنبيه متكرر:</strong> عند رصد رمز
+                  خطأ على الشاشة أو تنبيه مستمر يحتاج لتشخيص.
+                </li>
+                <li>
+                  <strong>زيادة الضوضاء أو الاهتزاز غير المعتاد:</strong> عند
+                  سماع صوت غير مألوف أثناء عمل الضاغط أو المروحة.
+                </li>
+              </ul>
+            </div>
+
+            <div class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">تواصل معنا</span>
+                <h3>احجز فحصاً منزلياً للديب فريزر الإنفرتر</h3>
+                <p>
+                  إذا واجهت ضعفاً في التجميد أو كود عطل أو صوتاً غير معتاد في
+                  ديب فريزر إنفرتر، يمكنك حجز زيارة فحص منزلي أو التواصل عبر
+                  الخط الساخن.
+                </p>
+                <div class="hero-actions">
+                  <a href="../التواصل-معنا/" class="btn btn-primary"
+                    >احجز فحصاً منزلياً</a
+                  >
+                  <a href="tel:19580" class="btn btn-outline"
+                    >الخط الساخن: 19580</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. سكشن الأسئلة الشائعة -->
+      <section class="section-padding" id="faq">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">أسئلة شائعة</span>
+            <h2 class="section-title">
+              إجابات سريعة عن موتور الديب فريزر الإنفرتر وصيانته
+            </h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                هل يعمل موتور الإنفرتر دون توقف نهائياً؟
+              </summary>
+              <div class="faq-answer">
+                في كثير من الأحيان يستمر الموتور بسرعات منخفضة أو متغيرة للحفاظ
+                على استقرار التجميد بدلاً من الدورات الحادة المتكررة للتشغيل
+                الكامل والإيقاف التام، وذلك حسب تصميم الموديل وظروف التشغيل.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                كيف يساعد الإنفرتر على تقليل الضوضاء؟
+              </summary>
+              <div class="faq-answer">
+                لأنه يتدرج في سرعة التشغيل ويتجنب صدمات الإقلاع والتوقف المتكررة
+                عند أقصى قدرة، مما يقلل الاهتزاز والصوت مقارنة بالتشغيل
+                التقليدي.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                ما أهم متطلبات الصيانة الدورية للديب فريزر الإنفرتر؟
+              </summary>
+              <div class="faq-answer">
+                الحفاظ على التهوية ونظافة المكثف، وإحكام غلق الباب، وتوفير تغذية
+                كهربائية مستقرة، والفحص الفني المتخصص عند ظهور أي تنبيه أو خلل.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                هل يمكن فحص أعطال الإنفرتر في المنزل؟
+              </summary>
+              <div class="faq-answer">
+                نعم، يمكن إجراء الفحص والتشخيص المنزلي لمكونات التبريد والحساسات
+                والمروحة ودوائر التحكم وتحديد الإجراء المناسب حسب الحالة.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. سكشن مقالات ذات صلة من المدونة -->
+      <section class="blogs section-padding bg-light" id="related-blogs">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-tag">اقرأ أيضاً في المدونة</span>
+            <h2 class="section-title">مقالات إضافية للحفاظ على الديب فريزر</h2>
+          </div>
+
+          <div class="blogs-grid">
+            <article class="blog-card">
+              <div class="blog-thumb thumb-1">❄️</div>
+              <div class="blog-body">
+                <span class="blog-date">مقارنة أنظمة • 8 دقائق قراءة</span>
+                <h3>النوفروست أم الديفروست: أيهما أنسب لاحتياجاتك؟</h3>
+                <p>
+                  توضيح آلية عمل كل نظام، ومميزات منع تكون الثلج في النوفروست،
+                  وبساطة دوائر التبريد في الديفروست.
+                </p>
+                <a
+                  href="../النوفروست-ام-الديفروست/"
+                  class="read-more-btn"
+                  data-blog="0"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-thumb thumb-2">⚡</div>
+              <div class="blog-body">
+                <span class="blog-date">توفير الطاقة • 8 دقائق قراءة</span>
+                <h3>
+                  8 عادات تقلل استهلاك الكهرباء للديب فريزر بنسبة تصل إلى 30%
+                </h3>
+                <p>
+                  عادات يومية ودورية بسيطة تخفف الحمل عن الموتور وتخفض فاتورة
+                  الكهرباء مع ثبات التجميد.
+                </p>
+                <a
+                  href="../تقليل-استهلاك-الكهرباء-للديب-فريزر/"
+                  class="read-more-btn"
+                  data-blog="1"
+                >
+                  اقرأ المقال كاملاً ←
+                </a>
+              </div>
+            </article>
+
+            <article class="blog-card">
+              <div class="blog-body">
+                <span class="blog-date">موسوعة الأعطال</span>
+                <h3>دليل تشخيص أعطال الموتور والكارتة الإلكترونية</h3>
+                <p>
+                  تعرف على علامات تلف الضاغط أو لوحة التحكم ومتى تحتاج إلى تدخل
+                  مهندس صيانة.
+                </p>
+                <a href="../موسوعة-الاعطال/" class="read-more-btn">
+                  تصفح موسوعة الأعطال ←
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- أزرار التواصل السريع العائمة على الجانب الأيسر -->
+    <div class="floating-cta-left">
+      <a
+        href="tel:19580"
+        class="float-btn hotline-btn"
+        aria-label="اتصل بالخط الساخن 19580"
+      >
+        <span class="float-icon">📞</span>
+        <div class="float-text">
+          <small>الخط الساخن</small>
+          <strong>19580</strong>
+        </div>
+      </a>
+      <a
+        href="../التواصل-معنا/"
+        class="float-btn whatsapp-btn"
+        aria-label="انتقل لصفحة التواصل والحجز"
+      >
+        <span class="float-icon">📋</span>
+        <div class="float-text">
+          <small>طلب خدمة</small>
+          <strong>احجز الآن</strong>
+        </div>
+      </a>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="logo footer-logo">
+            <img
+              src="../assest/logo.jpg"
+              alt="لوجو مركز صيانة الديب فريزر"
+              class="logo-img"
+            />
+          </a>
+          <p class="footer-about">
+            مركز متخصص في صيانة جميع موديلات الديب فريزر ومختلف الماركات بالمنزل
+            بأحدث التقنيات وقطع الغيار الأصلية وبضمان معتمد.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">الرئيسية</a></li>
+            <li><a href="../من-نحن/">من نحن</a></li>
+            <li><a href="../خدمتنا/">خدمتنا</a></li>
+            <li><a href="../محافظتنا/">محافظتنا</a></li>
+            <li><a href="../الماركات/">الماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المعرفة والدعم</h4>
+          <ul class="footer-links">
+            <li><a href="../المدونات/">المدونات</a></li>
+            <li><a href="../موسوعة-الاعطال/">موسوعة الاعطال</a></li>
+            <li><a href="../التواصل-معنا/">التواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات قانونية</h4>
+          <ul class="footer-links">
+            <li>
+              <button class="legal-link-btn" data-modal="privacyModal">
+                سياسة الخصوصية
+              </button>
+            </li>
+            <li>
+              <button class="legal-link-btn" data-modal="disclaimerModal">
+                إخلاء المسؤولية
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-flex">
+          <p>©️ 2026 مركز فريزر الصيانة الديب فريزر. جميع الحقوق محفوظة.</p>
+          <div class="bottom-legal">
+            <button class="legal-link-btn" data-modal="privacyModal">
+              سياسة الخصوصية
+            </button>
+            <span>|</span>
+            <button class="legal-link-btn" data-modal="disclaimerModal">
+              إخلاء المسؤولية
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- النوافذ المنبثقة (Modals) -->
+    <div class="modal-overlay" id="privacyModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="privacyModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>سياسة الخصوصية</h3>
+        <div class="modal-body">
+          <p>
+            نحن في <strong>مركز فريزر تيك</strong> نلتزم بحماية خصوصية بيانات
+            عملائنا بشكل كامل...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="disclaimerModal">×</button>
+        <span class="section-tag">وثيقة قانونية</span>
+        <h3>إخلاء المسؤولية</h3>
+        <div class="modal-body">
+          <p>يرجى قراءة بنود إخلاء المسؤولية التالية بعناية...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي -->
+    <script src="../script.js"></script>
+  </body>
+</html>

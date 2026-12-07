@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# رابط خريطة الموقع (sitemap)
+Sitemap: https://deepfreezer-eg.com/sitemap.xml
