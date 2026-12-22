@@ -13,7 +13,7 @@ html,
 body {
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden; /* منع التمرير الأفقي تماماً */
+  overflow-x: hidden;
 }
 
 body {
@@ -23,7 +23,6 @@ body {
   line-height: 1.6;
 }
 
-/* صور وفيديوهات متجاوبة دائماً */
 img,
 svg,
 video {
@@ -41,130 +40,62 @@ video {
   width: 100%;
 }
 
-/* الشريط العلوي */
-.top-bar {
-  background: linear-gradient(90deg, #000000, #6fa5b7);
-  color: #94a3b8;
-  font-size: 0.85rem;
-  padding: 0.55rem 1rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  width: 100%;
-}
-
-.top-bar-content {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem;
-  color: #000000;
-}
-
-@media (min-width: 640px) {
-  .top-bar-content {
-    flex-direction: row;
-  }
-}
-
-.info-group {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-@media (min-width: 640px) {
-  .info-group {
-    gap: 1.25rem;
-  }
-}
-
-.time-info {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.time-info i {
-  color: #000000;
-}
-
-.location-info {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: #3888f8;
-  font-weight: 600;
-}
-
-.social-link {
-  width: 30px;
-  height: 30px;
-  background: rgba(255, 255, 255, 0.08);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #e2e8f0;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.social-link:hover {
-  background: #0958b8;
-  color: #ffffff;
-  transform: translateY(-3px) scale(1.05);
-}
-
-/* الهيدر الرئيسي */
-.main-header {
-  background-color: #ffffff;
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
+/* =================================================================
+   الناف بار العائم المودرن (nav-floating)
+   ================================================================= */
+header.main-header,
+header.main-header.nav-floating {
   position: sticky;
-  top: 0;
-  z-index: 40;
-  transition: all 0.3s ease;
-  width: 100%;
+  top: 12px;
+  z-index: 9999;
+  width: min(1240px, calc(100% - 24px));
+  margin: 12px auto 0;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.5);
+  overflow: visible;
 }
 
-.header-flex {
+header.main-header .header-flex {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 0.75rem;
-  padding-bottom: 0.95rem;
-  gap: 0.5rem;
+  gap: 1rem;
+  padding: 0.65rem 1.15rem;
+  flex-wrap: nowrap;
 }
 
-.menu-toggle-btn {
+header.main-header .menu-toggle-btn {
   display: flex;
-  background: #6ad1bb;
-  border: none;
-  color: #0f172a;
-  font-size: 1.35rem;
-  cursor: pointer;
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
   align-items: center;
   justify-content: center;
-  transition: all 0.3s ease;
   flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
 }
 
-.menu-toggle-btn:hover {
-  background: #25eb60;
+header.main-header .menu-toggle-btn:hover {
+  background: #f97316;
+  border-color: #f97316;
   color: #ffffff;
 }
 
 @media (min-width: 1024px) {
-  .menu-toggle-btn {
+  header.main-header .menu-toggle-btn {
     display: none;
   }
 }
 
-/* تنسيق اللوجو */
 .logo-area {
   display: flex;
   align-items: center;
@@ -173,12 +104,25 @@ video {
   min-width: 0;
 }
 
+header.main-header .logo-area {
+  gap: 0.65rem;
+  flex-shrink: 0;
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
 .logo-img {
   height: 42px;
   width: auto;
   object-fit: contain;
   transition: transform 0.3s ease;
   flex-shrink: 0;
+}
+
+header.main-header .logo-img {
+  height: 36px;
 }
 
 .logo-img.small {
@@ -196,97 +140,81 @@ video {
   margin: 0;
 }
 
-/* القائمة الرئيسية للشاشات الكبيرة */
-.desktop-nav {
+header.main-header .logo-text h2 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 0.98rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+header.main-header .desktop-nav {
   display: none;
   align-items: center;
-  gap: 1.25rem;
+  gap: 0.25rem;
+  margin-inline-start: auto;
+  font-size: 0.87rem;
   font-weight: 700;
-  font-size: 0.9rem;
 }
 
 @media (min-width: 1024px) {
-  .desktop-nav {
+  header.main-header .desktop-nav {
     display: flex;
   }
 }
 
-@media (min-width: 1200px) {
-  .desktop-nav {
-    gap: 1.75rem;
-  }
-}
-
-.nav-link {
-  text-decoration: none;
-  color: #334155;
-  position: relative;
-  padding: 0.5rem 0;
-  transition: color 0.3s ease;
-  white-space: nowrap;
-}
-
-.nav-link::after {
-  content: "";
-  position: absolute;
-  bottom: -2px;
-  right: 0;
-  width: 0;
-  height: 3px;
-  background: linear-gradient(90deg, #37a9c0, #1b8bb4);
-  transition: width 0.3s ease;
-  border-radius: 3px;
-}
-
-.nav-link.active,
-.nav-link:hover {
-  color: #000000;
-}
-
-.nav-link:hover::after,
-.nav-link.active::after {
-  width: 100%;
-}
-
-/* القوائم المنسدلة في سطح المكتب */
-.dropdown-container {
-  position: relative;
-  cursor: pointer;
-  padding: 0.5rem 0;
-}
-
-.dropdown-toggle {
-  display: flex;
+header.main-header .nav-link,
+header.main-header .dropdown-toggle {
+  display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  color: #334155;
-  transition: color 0.3s ease;
+  padding: 0.5rem 0.85rem;
+  border-radius: 11px;
+  color: #cbd5e1;
+  text-decoration: none;
   white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
-.dropdown-container:hover .dropdown-toggle {
-  color: #1e919d;
+header.main-header .nav-link.active {
+  background: #f97316;
+  color: #ffffff;
 }
 
-.dropdown-menu {
-  position: absolute;
-  top: 100%;
-  right: 0;
-  width: 14rem;
-  background-color: #d0e7ea;
-  box-shadow: 0 20px 35px -5px rgba(0, 0, 0, 0.15);
-  border-radius: 12px;
-  padding: 0.6rem 0;
+header.main-header .nav-link:hover:not(.active),
+header.main-header .dropdown-container:hover .dropdown-toggle {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+header.main-header .dropdown-container {
+  position: relative;
+}
+
+header.main-header .dropdown-menu {
   display: none;
-  border: 1px solid #175a9d;
-  animation: slideDown 0.3s ease forwards;
-  z-index: 50;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 215px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding: 0.45rem;
+  border-radius: 14px;
+  background: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow: 0 20px 40px rgba(2, 6, 23, 0.72);
+  z-index: 10000;
+  animation: slideDown 0.25s ease forwards;
 }
 
 @keyframes slideDown {
   from {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -294,80 +222,29 @@ video {
   }
 }
 
-.dropdown-container:hover .dropdown-menu {
+header.main-header .dropdown-container:hover .dropdown-menu,
+header.main-header .dropdown-container:focus-within .dropdown-menu {
   display: block;
 }
 
-.brands-menu {
-  max-height: 18rem;
-  overflow-y: auto;
-}
-
-.dropdown-menu a {
+header.main-header .dropdown-menu a {
   display: block;
-  padding: 0.65rem 1.25rem;
-  color: #475569;
-  text-decoration: none;
-  font-size: 0.825rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 9px;
+  color: #e2e8f0;
+  font-size: 0.82rem;
   font-weight: 600;
-  transition: all 0.25s ease;
-  border-right: 3px solid transparent;
-}
-
-.dropdown-menu a:hover {
-  background-color: #f0f6ff;
-  color: #2563eb;
-  border-right-color: #2563eb;
-  padding-right: 1.5rem;
-}
-
-/* أزرار الاتصال بالهيدر */
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  flex-shrink: 0;
-}
-
-.btn-hotline,
-.btn-phone {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-weight: 800;
-  padding: 0.5rem 0.825rem;
-  border-radius: 50px;
   text-decoration: none;
-  color: #ffffff;
-  font-size: 0.78rem;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-  transition: all 0.3s ease;
-  position: relative;
-  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    padding-right 0.2s ease;
 }
 
-@media (min-width: 640px) {
-  .btn-hotline,
-  .btn-phone {
-    padding: 0.65rem 1.25rem;
-    font-size: 0.875rem;
-    gap: 0.5rem;
-  }
-}
-
-.btn-hotline {
-  background: linear-gradient(135deg, #ff6b00 0%, #ff8800 100%);
-}
-
-.btn-phone {
-  display: none;
-  background: linear-gradient(135deg, #0052cc 0%, #0066ff 100%);
-}
-
-@media (min-width: 768px) {
-  .btn-phone {
-    display: flex;
-  }
+header.main-header .dropdown-menu a:hover {
+  background: rgba(249, 115, 22, 0.18);
+  color: #fb923c;
+  padding-right: 1.1rem;
 }
 
 /* أنيميشن النبض */
@@ -416,18 +293,13 @@ video {
   }
 }
 
-.btn-hotline:hover,
-.btn-phone:hover {
-  transform: translateY(-3px) scale(1.03);
-}
-
 /* القائمة الجانبية للجوال (Mobile Drawer) */
 .drawer-overlay {
   position: fixed;
   inset: 0;
   background-color: rgba(15, 23, 42, 0.75);
   backdrop-filter: blur(4px);
-  z-index: 50;
+  z-index: 10001;
   display: none;
   opacity: 0;
   transition: opacity 0.3s ease;
@@ -446,7 +318,7 @@ video {
   max-width: 320px;
   height: 100%;
   background-color: #ffffff;
-  z-index: 51;
+  z-index: 10002;
   box-shadow: -10px 0 35px rgba(0, 0, 0, 0.25);
   display: flex;
   flex-direction: column;
@@ -529,7 +401,6 @@ video {
   text-align: center;
 }
 
-/* القوائم المنسدلة للموبايل */
 .drawer-dropdown-btn {
   width: 100%;
   display: flex;
@@ -668,7 +539,6 @@ video {
   background-color: #ff8800;
 }
 
-/* دوران الأسهم */
 .rotate-180 {
   transform: rotate(180deg);
 }
@@ -682,7 +552,7 @@ video {
   position: relative;
   background-color: #0b1329;
   background-image: linear-gradient(135deg, #2d58ce 0%, #000f31 100%);
-  padding: 2.5rem 1rem 3.5rem 1rem;
+  padding: 4.5rem 1rem 3.5rem;
   overflow: hidden;
   color: #ffffff;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -690,7 +560,7 @@ video {
 
 @media (min-width: 768px) {
   .sub-hero-section {
-    padding: 3.5rem 1rem 4.5rem 1rem;
+    padding: 5.25rem 1rem 4.5rem;
   }
 }
 
@@ -715,7 +585,6 @@ video {
   margin: 0 auto;
 }
 
-/* مسار التنقل (Breadcrumbs) */
 .breadcrumb-nav {
   display: flex;
   align-items: center;
@@ -730,7 +599,6 @@ video {
   text-decoration: none;
   transition: color 0.3s ease;
 }
-
 .breadcrumb-nav a:hover {
   color: #38bdf8;
 }
@@ -766,7 +634,6 @@ video {
   text-align: right;
   flex: 1;
 }
-
 .sub-hero-title {
   font-size: 1.5rem;
   font-weight: 900;
@@ -774,7 +641,6 @@ video {
   margin: 0;
   line-height: 1.3;
 }
-
 @media (min-width: 640px) {
   .sub-hero-title {
     font-size: 1.8rem;
@@ -785,7 +651,6 @@ video {
     font-size: 2.2rem;
   }
 }
-
 .sub-hero-desc {
   font-size: 0.9rem;
   color: #94a3b8;
@@ -794,7 +659,7 @@ video {
   max-width: 750px;
 }
 
-/* قسم التغطية الجغرافية الأنيق */
+/* قسم التغطية وكروت الأعطال */
 .coverage-section {
   background-color: #f8fafc;
   padding: 3.5rem 1rem;
@@ -827,13 +692,11 @@ video {
   color: #0f172a;
   margin: 0;
 }
-
 @media (min-width: 640px) {
   .coverage-header h2 {
     font-size: 2rem;
   }
 }
-
 .coverage-header p {
   font-size: 0.9rem;
   color: #64748b;
@@ -854,16 +717,14 @@ video {
     grid-template-columns: repeat(3, 1fr);
   }
 }
-
 @media (min-width: 768px) {
   .coverage-grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
-
 @media (min-width: 1024px) {
   .coverage-grid {
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 1.1rem;
   }
 }
@@ -879,6 +740,7 @@ video {
   align-items: center;
   justify-content: center;
   gap: 0.6rem;
+  text-decoration: none;
   transition: all 0.3s ease;
   cursor: pointer;
 }
@@ -888,19 +750,16 @@ video {
   color: #2563eb;
   transition: transform 0.3s ease;
 }
-
 .coverage-card span {
   font-size: 0.88rem;
   font-weight: 700;
   color: #1e293b;
 }
-
 .coverage-card:hover {
   transform: translateY(-5px);
   border-color: #2563eb;
   box-shadow: 0 10px 25px rgba(37, 99, 235, 0.12);
 }
-
 .coverage-card:hover i {
   transform: scale(1.2);
   color: #1d4ed8;
@@ -911,7 +770,6 @@ video {
   background-color: #f8fafc;
   padding: 2rem 1rem;
 }
-
 .service-layout {
   display: flex;
   flex-direction: column-reverse;
@@ -919,23 +777,20 @@ video {
   max-width: 1200px;
   margin: 0 auto;
 }
-
 @media (min-width: 992px) {
   .service-layout {
     flex-direction: row;
     align-items: flex-start;
   }
 }
-
 .service-sidebar {
   width: 100%;
 }
-
 @media (min-width: 992px) {
   .service-sidebar {
     width: 340px;
     position: sticky;
-    top: 5rem;
+    top: 5.5rem;
   }
 }
 
@@ -954,26 +809,22 @@ video {
   gap: 0.75rem;
   margin-bottom: 0.75rem;
 }
-
 .booking-header i {
   font-size: 1.5rem;
   color: #2563eb;
 }
-
 .booking-header h3 {
   font-size: 1.2rem;
   font-weight: 900;
   color: #0f172a;
   margin: 0;
 }
-
 .booking-card p {
   font-size: 0.88rem;
   color: #64748b;
   line-height: 1.6;
   margin-bottom: 1.5rem;
 }
-
 .booking-actions {
   display: flex;
   flex-direction: column;
@@ -1004,13 +855,11 @@ video {
 .whatsapp-btn {
   background: linear-gradient(135deg, #10b981, #059669);
 }
-
 .booking-btn:hover {
   transform: translateY(-2px);
   opacity: 0.95;
 }
 
-/* منطقة المحتوى والمقالات */
 .service-content-area {
   flex: 1;
   background: #ffffff;
@@ -1027,20 +876,17 @@ video {
     padding: 2.5rem;
   }
 }
-
 .content-block {
   margin-bottom: 2rem;
 }
-
 .content-block h2 {
+  position: relative;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
   font-size: 1.25rem;
   font-weight: 900;
   color: #0f172a;
-  margin-bottom: 1rem;
-  position: relative;
-  padding-bottom: 0.5rem;
 }
-
 .content-block h2::after {
   content: "";
   position: absolute;
@@ -1051,7 +897,6 @@ video {
   background-color: #2563eb;
   border-radius: 2px;
 }
-
 .content-block p {
   font-size: 0.92rem;
   color: #475569;
@@ -1066,14 +911,12 @@ video {
   border-radius: 0 12px 12px 0;
   margin-bottom: 1rem;
 }
-
 .fault-item h3 {
   font-size: 1rem;
   font-weight: 800;
   color: #1e293b;
   margin: 0 0 0.4rem 0;
 }
-
 .fault-item p {
   font-size: 0.88rem;
   color: #64748b;
@@ -1106,28 +949,23 @@ video {
     padding: 3rem;
   }
 }
-
 .page-main-section {
   padding: 1rem 0;
 }
-
 .content-centered-wrapper {
   max-width: 1000px;
   margin: 0 auto;
 }
-
 .section-title-box {
   text-align: center;
   margin-bottom: 1.5rem;
 }
-
 .section-title-box h2 {
   font-size: 1.3rem;
   font-weight: 900;
   color: #0f172a;
   margin-bottom: 0.5rem;
 }
-
 .title-underline {
   width: 50px;
   height: 3px;
@@ -1136,14 +974,11 @@ video {
   border-radius: 2px;
 }
 
-/* =========================================================
-   الحل الجذري المطور للجداول - أمان تام في الموبايل والديسكتوب
-   ========================================================= */
+/* الجداول المتجاوبة */
 .table-responsive-wrapper {
   width: 100%;
   background: transparent;
 }
-
 .custom-repair-table {
   width: 100%;
   border-collapse: collapse;
@@ -1151,12 +986,10 @@ video {
   font-size: 0.9rem;
 }
 
-/* شاشات الموبايل (أقل من 768px): تحويل الجدول لكروت مكدسة شيك بأسلوب أسياب */
 @media (max-width: 767px) {
   .custom-repair-table thead {
     display: none;
   }
-
   .custom-repair-table,
   .custom-repair-table tbody,
   .custom-repair-table tr,
@@ -1164,7 +997,6 @@ video {
     display: block;
     width: 100%;
   }
-
   .custom-repair-table tr {
     background: #ffffff;
     border: 1px solid #e2e8f0;
@@ -1173,19 +1005,16 @@ video {
     margin-bottom: 1.25rem;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
   }
-
   .custom-repair-table td {
     padding: 0.6rem 0;
     border-bottom: 1px dashed #f1f5f9;
     color: #334155;
     line-height: 1.7;
   }
-
   .custom-repair-table td:last-child {
     border-bottom: none;
     padding-bottom: 0;
   }
-
   .custom-repair-table td:first-child {
     padding-top: 0;
     font-size: 1.05rem;
@@ -1194,7 +1023,6 @@ video {
     padding-bottom: 0.75rem;
     margin-bottom: 0.5rem;
   }
-
   .custom-repair-table td::before {
     content: attr(data-label);
     display: block;
@@ -1203,13 +1031,11 @@ video {
     font-size: 0.825rem;
     margin-bottom: 0.2rem;
   }
-
   .custom-repair-table td:first-child::before {
     display: none;
   }
 }
 
-/* شاشات الديسكتوب والتابلت (أكبر من 768px): جدول تقليدي منظم وصريح */
 @media (min-width: 768px) {
   .table-responsive-wrapper {
     background: #ffffff;
@@ -1218,7 +1044,6 @@ video {
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
     overflow: hidden;
   }
-
   .custom-repair-table th {
     background-color: #0253b3;
     color: #ffffff;
@@ -1227,35 +1052,30 @@ video {
     font-size: 0.95rem;
     white-space: nowrap;
   }
-
   .custom-repair-table td {
     padding: 1rem;
     border-bottom: 1px solid #f1f5f9;
     color: #334155;
     line-height: 1.7;
   }
-
   .custom-repair-table tr:last-child td {
     border-bottom: none;
   }
-
   .custom-repair-table tr:hover {
     background-color: #f8fafc;
   }
 }
 
-/* شبكة الماركات المتجاوبة */
+/* شبكة الماركات */
 .brands-section {
   padding: 1.5rem 0;
 }
-
 .brands-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
   gap: 0.75rem;
   margin-top: 1.5rem;
 }
-
 @media (min-width: 480px) {
   .brands-grid {
     grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
@@ -1283,7 +1103,6 @@ video {
   border-color: #2563eb;
   box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
 }
-
 .brand-en {
   font-weight: 900;
   font-size: 0.9rem;
@@ -1295,11 +1114,10 @@ video {
   font-weight: 700;
 }
 
-/* بانر الدعوة لاتخاذ إجراء (CTA Banner) */
+/* بانر CTA */
 .cta-banner-section {
   padding: 1rem 0;
 }
-
 .cta-blue-card {
   background: linear-gradient(135deg, #0253b3 0%, #003e8a 100%);
   border-radius: 18px;
@@ -1312,14 +1130,12 @@ video {
   align-items: center;
   gap: 1rem;
 }
-
 .cta-blue-card h2 {
   font-size: 1.25rem;
   font-weight: 900;
   margin: 0;
   color: #ffffff;
 }
-
 .cta-blue-card p {
   font-size: 0.88rem;
   color: #e0f2fe;
@@ -1327,7 +1143,6 @@ video {
   max-width: 650px;
   line-height: 1.7;
 }
-
 .cta-phone-btn {
   background-color: #d90429;
   color: #ffffff;
@@ -1342,7 +1157,6 @@ video {
   box-shadow: 0 6px 20px rgba(217, 4, 41, 0.4);
   transition: all 0.3s ease;
 }
-
 .cta-phone-btn:hover {
   background-color: #ef233c;
   transform: scale(1.04);
@@ -1356,20 +1170,17 @@ video {
   padding: 1.25rem 1rem;
   text-align: right;
 }
-
 .keywords-card h2 {
   font-size: 1.2rem;
   font-weight: 900;
   color: #0f172a;
   margin-bottom: 1rem;
 }
-
 .keywords-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-
 .keyword-tag {
   display: inline-block;
   background-color: #ffffff;
@@ -1382,14 +1193,14 @@ video {
   border: 1px solid #cbd5e1;
   transition: all 0.3s ease;
 }
-
 .keyword-tag:hover {
   background-color: #2563eb;
   color: #ffffff;
   border-color: #2563eb;
   transform: translateY(-2px);
 }
-/* تنسيقات الفوتر (Footer Section) الثاني */
+
+/* الفوتر */
 .main-footer {
   background-color: #2c3347;
   color: #94a3b8;
@@ -1397,26 +1208,21 @@ video {
   border-top: 1px solid rgba(255, 255, 255, 0.05);
   text-align: right;
 }
-
 .footer-grid {
   display: grid;
-  -ms-grid-columns: 1fr;
   gap: 2.5rem;
   padding-bottom: 3rem;
 }
-
 @media (min-width: 640px) {
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
-
 @media (min-width: 1024px) {
   .footer-grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
-
 .footer-col h3 {
   color: #ffffff;
   font-size: 1.05rem;
@@ -1425,7 +1231,6 @@ video {
   position: relative;
   padding-bottom: 0.5rem;
 }
-
 .footer-col h3::after {
   content: "";
   position: absolute;
@@ -1436,7 +1241,6 @@ video {
   background-color: #2563eb;
   border-radius: 2px;
 }
-
 .footer-links {
   list-style: none;
   padding: 0;
@@ -1446,7 +1250,6 @@ video {
   gap: 0.75rem;
   font-size: 0.85rem;
 }
-
 .footer-links li,
 .footer-links a {
   display: flex;
@@ -1458,53 +1261,36 @@ video {
     color 0.3s ease,
     transform 0.3s ease;
 }
-
 .footer-links a:hover {
   color: #38bdf8;
   transform: translateX(-4px);
 }
-
 .footer-links i {
   color: #38bdf8;
   font-size: 0.75rem;
 }
 
-/* معلومات الشعار والنبذة في الفوتر */
 .footer-logo-area {
   display: flex;
   align-items: center;
   gap: 0.75rem;
   margin-bottom: 1rem;
 }
-
-.footer-logo-icon {
-  font-size: 1.75rem;
-  color: #38bdf8;
-}
-
 .footer-logo-text h3 {
   color: #ffffff;
   font-size: 1.1rem;
   margin: 0;
 }
-
-.footer-logo-text span {
-  color: #64748b;
-  font-size: 0.7rem;
-}
-
 .footer-about {
   font-size: 0.82rem;
   line-height: 1.7;
   color: #94a3b8;
   margin-bottom: 1.25rem;
 }
-
 .footer-social {
   display: flex;
   gap: 0.75rem;
 }
-
 .social-icon {
   width: 36px;
   height: 36px;
@@ -1518,14 +1304,12 @@ video {
   text-decoration: none;
   transition: all 0.3s ease;
 }
-
 .social-icon:hover {
   background-color: #2563eb;
   border-color: #2563eb;
   transform: translateY(-3px);
 }
 
-/* شريط حقوق النشر السفلي */
 .footer-bottom {
   background-color: #050a15;
   padding: 1.25rem 1rem;
@@ -1533,23 +1317,19 @@ video {
   font-size: 0.8rem;
   color: #64748b;
 }
-
 .footer-bottom-flex {
   display: flex;
   flex-direction: column;
   align-items: center;
-
   gap: 0.5rem;
   text-align: center;
 }
-/* تنسيق صورة الشعار في الفوتر */
 .footer-logo-img {
-  width: 48px; /* العرض المطلوب للشعار، يمكنك تعديله حسب رغبتك (مثلاً 40px أو 50px) */
-  height: 48px; /* الارتفاع */
-  object-fit: contain; /* لضمان عدم قص أطراف اللوجو وتناسبه داخل المربع */
-  border-radius: 8px; /* زوايا دائرية خفيفة إذا أردت، أو احذفها */
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
 }
-
 @media (min-width: 640px) {
   .footer-bottom-flex {
     flex-direction: row;

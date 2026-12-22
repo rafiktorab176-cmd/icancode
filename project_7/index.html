@@ -7,6 +7,8 @@
       name="google-site-verification"
       content="DVt7zGJBKZlOu2V-dDOQTHqzPKHYpEd5oKWt0N8exiw"
     />
+    <link rel="stylesheet" href="./anti-copy.css" />
+    <script src="./anti-copy.js" defer></script>
 
     <!-- ================================================================= -->
     <!-- 1. المقتطفات الأولية والعناوين (SEO Meta Tags)                     -->
@@ -113,7 +115,6 @@
             "image": "https://screens-eg.com/assets/tv-.webp",
             "url": "https://screens-eg.com/",
             "telephone": "+201289966660",
-            ,
             "address": {
               "@type": "PostalAddress",
               "addressCountry": "EG"
@@ -142,44 +143,8 @@
     </script>
   </head>
   <body>
-    <!-- الشريط العلوي -->
-    <div class="top-bar">
-      <div class="container-custom">
-        <div class="top-bar-content">
-          <div class="info-group">
-            <span class="time-info">
-              <i class="fa-regular fa-clock"></i>
-              السبت - الخميس: 9 صباحاً - 10 مساءً
-            </span>
-          </div>
-          <div class="info-group">
-            <span class="location-info">
-              <i class="fa-solid fa-location-dot"></i>
-              نغطي جميع المحافظات
-            </span>
-            <a
-              href="https://www.facebook.com/lgg.19580/"
-              class="social-link"
-              aria-label="رابط صفحة الفيسبوك"
-            >
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- الشريط الرئيسي -->
-    <header class="main-header">
-      <div class="container-custom header-flex">
-        <button
-          id="menuBtn"
-          class="menu-toggle-btn"
-          aria-label="فتح القائمة الرئيسية"
-        >
-          <i class="fa-solid fa-bars"></i>
-        </button>
-
+    <header class="main-header nav-floating">
+      <div class="header-flex">
         <a href="#" class="logo-area">
           <img
             src="./assets/tv-.webp"
@@ -196,7 +161,7 @@
 
           <div class="dropdown-container">
             <span class="dropdown-toggle"
-              >أنواع الشاشات <i class="fa-solid fa-chevron-down text-xs"></i
+              >صيانة شاشات <i class="fa-solid fa-chevron-down text-xs"></i
             ></span>
             <div class="dropdown-menu">
               <a href="صيانة-شاشات-led/">صيانة شاشات LED</a>
@@ -209,7 +174,7 @@
 
           <div class="dropdown-container">
             <span class="dropdown-toggle"
-              >الماركات <i class="fa-solid fa-chevron-down text-xs"></i
+              >صيانة الماركات <i class="fa-solid fa-chevron-down text-xs"></i
             ></span>
             <div class="dropdown-menu brands-menu">
               <a href="سامسونج/">سامسونج</a>
@@ -227,30 +192,20 @@
               <a href="هاير/">هاير</a>
             </div>
           </div>
-          <a href="مناطق-الخدمة/" class="nav-link">مناطق الخدمة</a>
-          <a href="الاعطال-الشائعة/" class="nav-link">الأعطال الشائعة</a>
+
+          <a href="مناطق-الخدمة/" class="nav-link">المحافظات </a>
+          <a href="الاعطال-الشائعة/" class="nav-link">موسوعة الأعطال</a>
           <a href="المدونة/" class="nav-link">المدونة</a>
           <a href="اتصل-بنا/" class="nav-link">اتصل بنا</a>
         </nav>
 
-        <div class="header-actions">
-          <a
-            href="tel:19580"
-            class="btn-hotline pulse-orange"
-            aria-label="الاتصال بالخط الساخن 19580"
-          >
-            <i class="fa-solid fa-headset"></i>
-            <span>19580</span>
-          </a>
-          <a
-            href="tel:01289966660"
-            class="btn-phone pulse-blue"
-            aria-label="الاتصال برقم الموبايل 01289966660"
-          >
-            <i class="fa-solid fa-phone"></i>
-            <span>01289966660</span>
-          </a>
-        </div>
+        <button
+          id="menuBtn"
+          class="menu-toggle-btn"
+          aria-label="فتح القائمة الرئيسية"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
     </header>
 
@@ -325,10 +280,11 @@
         </div>
 
         <a href="مناطق-الخدمة/" class="drawer-link"
-          ><i class="fa-solid fa-map-location-dot"></i> مناطق الخدمة</a
+          ><i class="fa-solid fa-map-location-dot"></i> المحافظات</a
         >
         <a href="الاعطال-الشائعة/" class="drawer-link"
-          ><i class="fa-solid fa-screwdriver-wrench"></i> الأعطال الشائعة</a
+          ><i class="fa-solid fa-screwdriver-wrench"></i> موسوعة الأعطال
+          الشائعة</a
         >
         <a href="المدونة/" class="drawer-link"
           ><i class="fa-solid fa-blog"></i> المدونة</a
@@ -389,7 +345,7 @@
 
     <!-- تغليف المحتوى الرئيسي بـ main لتحقيق معيار Landmark -->
     <main>
-      <!-- قسم البطل الرئيسي (Hero Section) مع مسار الصورة الأصلي -->
+      <!-- قسم البطل الرئيسي (Hero Section) -->
       <section class="hero-section">
         <img
           src="./assets/hero-1.jpg"
@@ -402,16 +358,14 @@
 
         <div class="container-custom hero-content">
           <span class="hero-subtitle"
-            >مركز متخصص في صيانة جميع أنواع الشاشات والتلفزيونات</span
+            >فحص وتشخيص دقيق لأعطال الشاشات في بيتك</span
           >
 
-          <h1 class="hero-title">خبراء صيانة الشاشات في مصر</h1>
+          <h1 class="hero-title">إصلاح شاشات التلفزيون داخل المنزل</h1>
 
           <p class="hero-description">
-            نحن في خبراء صيانة الشاشات نقدم خدمات صيانة احترافية لجميع أنواع
-            الشاشات والتلفزيونات بأحدث الأجهزة والمعتمد. فريقنا من الفنيين
-            المتخصصين بخبرة تتجاوز 15 عاماً يضمن لك إصلاح شاشتك بأعلى جودة
-            وبأسعار منافسة.
+            بنشتغل على أعطال الإضاءة والباور واللوحات الأم والسوفت وير بأدوات
+            قياس متخصصة، عشان ترجع الصورة واضحة من غير بهدلة نقل أو انتظار طويل.
           </p>
 
           <div class="stats-grid">
@@ -482,12 +436,11 @@
         <div class="container-custom">
           <div class="section-header">
             <span class="section-badge">
-              <i class="fa-solid fa-tv"></i> خدماتنا
+              <i class="fa-solid fa-tv"></i> التخصصات التقنية
             </span>
-            <h2 class="section-title">أنواع الشاشات التي نصلحها</h2>
+            <h2 class="section-title">كل تقنية شاشة ولها أسلوب فحص</h2>
             <p class="section-desc">
-              نحن متخصصون في صيانة وإصلاح جميع أنواع وتقنيات الشاشات الحديثة
-              والقديمة
+              بنتعامل مع اختلاف دوائر الإضاءة والمعالجة حسب الجيل والموديل
             </p>
           </div>
 
@@ -592,11 +545,11 @@
         <div class="container-custom">
           <div class="section-header">
             <span class="section-badge">
-              <i class="fa-solid fa-tags"></i> الماركات
+              <i class="fa-solid fa-tags"></i> دعم الماركات
             </span>
-            <h2 class="section-title">الماركات التي نتخصص فيها</h2>
+            <h2 class="section-title">الماركات المدعومة بالقطع</h2>
             <p class="section-desc">
-              نتعامل مع جميع الماركات العالمية والمحلية بقطع غيار أصلية ومعتمدة
+              توافر مكونات ومساطر إضاءة وكروت متوافقة مع أغلب الموديلات الشائعة
             </p>
           </div>
 
@@ -666,12 +619,11 @@
         <div class="container-custom">
           <div class="section-header">
             <span class="section-badge">
-              <i class="fa-solid fa-award"></i> مميزاتنا
+              <i class="fa-solid fa-award"></i> معايير العمل
             </span>
-            <h2 class="section-title">ليه تختار خبراء صيانة الشاشات؟</h2>
+            <h2 class="section-title">الفرق في طريقة التشخيص والتسليم</h2>
             <p class="section-desc">
-              أكبر مركز متخصص في صيانة الشاشات في مصر - قطع غيار أصلية، ضمان
-              حقيقي، وفنيين بخبرة +15 سنة
+              وضوح في التسعير، التزام بالموعد، وتوثيق الضمان بعد الاختبار
             </p>
           </div>
 
@@ -762,12 +714,11 @@
         <div class="container-custom">
           <div class="section-header">
             <span class="section-badge">
-              <i class="fa-solid fa-location-dot"></i> التغطية
+              <i class="fa-solid fa-location-dot"></i> نطاق الوصول
             </span>
-            <h2 class="section-title">مناطق تغطية خدمتنا</h2>
+            <h2 class="section-title">وين بنوصل بالفرق الفنية؟</h2>
             <p class="section-desc">
-              نغطي جميع المحافظات والمناطق في مصر بفريق فنيين متخصصين في كل
-              منطقة
+              توزيع جغرافي يخدم المدن الرئيسية والمراكز لتقليل زمن الانتظار
             </p>
           </div>
 
@@ -853,11 +804,11 @@
         <div class="container-custom">
           <div class="section-header">
             <span class="section-badge">
-              <i class="fa-solid fa-star"></i> التقييمات
+              <i class="fa-solid fa-star"></i> تجارب فعلية
             </span>
-            <h2 class="section-title">آراء عملائنا</h2>
+            <h2 class="section-title">انطباعات أصحاب الشاشات</h2>
             <p class="section-desc">
-              اطلع على تجارب عملائنا الحقيقية مع خدمات صيانة الشاشات لدينا
+              ملاحظات مختصرة من عملاء سبق لهم حجز الفحص أو الإصلاح
             </p>
           </div>
 
@@ -871,7 +822,7 @@
                 <div class="testimonial-card">
                   <div class="testimonial-header">
                     <div class="user-info">
-                      <h3>أحمد محمود</h3>
+                      <h3>محمد عبدالغفار احمد</h3>
                       <span
                         ><i class="fa-solid fa-location-dot"></i> مدينة
                         نصر</span
@@ -899,7 +850,7 @@
                 <div class="testimonial-card">
                   <div class="testimonial-header">
                     <div class="user-info">
-                      <h3>سارة عبد الرحمن</h3>
+                      <h3>نيرة محمد القللي</h3>
                       <span
                         ><i class="fa-solid fa-location-dot"></i> المعادي</span
                       >
@@ -926,7 +877,7 @@
                 <div class="testimonial-card">
                   <div class="testimonial-header">
                     <div class="user-info">
-                      <h3>محمد السيد</h3>
+                      <h3>محمد الفرجاني</h3>
                       <span
                         ><i class="fa-solid fa-location-dot"></i> الهرم</span
                       >
@@ -952,7 +903,7 @@
                 <div class="testimonial-card">
                   <div class="testimonial-header">
                     <div class="user-info">
-                      <h3>فاطمة حسن</h3>
+                      <h3>فاطمة سعيد محمد</h3>
                       <span
                         ><i class="fa-solid fa-location-dot"></i> الإسكندرية -
                         سموحة</span
@@ -980,7 +931,7 @@
                 <div class="testimonial-card">
                   <div class="testimonial-header">
                     <div class="user-info">
-                      <h3>عمرو خالد</h3>
+                      <h3>عمرو السيد احمد</h3>
                       <span
                         ><i class="fa-solid fa-location-dot"></i> مصر
                         الجديدة</span
@@ -1008,7 +959,7 @@
                 <div class="testimonial-card">
                   <div class="testimonial-header">
                     <div class="user-info">
-                      <h3>نورا مصطفى</h3>
+                      <h3>نورا محمد احمد</h3>
                       <span
                         ><i class="fa-solid fa-location-dot"></i> الدقي</span
                       >
@@ -1048,11 +999,12 @@
         <div class="container-custom">
           <div class="section-header">
             <span class="section-badge">
-              <i class="fa-solid fa-circle-question"></i> أسئلة شائعة
+              <i class="fa-solid fa-circle-question"></i> أسئلة متكررة
             </span>
-            <h2 class="section-title">الأسئلة الشائعة</h2>
+            <h2 class="section-title">توضيحات قبل حجز الفني</h2>
             <p class="section-desc">
-              إجابات على أكثر الأسئلة شيوعاً حول خدمات صيانة الشاشات
+              ردود مختصرة على التكلفة، النقل، الضمان، والتعامل مع الأعطال
+              الشائعة
             </p>
           </div>
 
@@ -1060,17 +1012,16 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: كم تكلفة صيانة الشاشة؟"
+                aria-label="سؤال: إزاي بيتم تحديد سعر التصليح قبل الشغل؟"
               >
-                <span>كم تكلفة صيانة الشاشة؟</span>
+                <span>إزاي بيتم تحديد سعر التصليح قبل الشغل؟</span>
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  تختلف تكلفة صيانة الشاشة بناءً على نوع العطل وحجم الشاشة
-                  والقطع المراد استبدالها (مثل البانل، الليد، أو البوردة). نقوم
-                  بعمل معاينة وفحص دقيق وإعطاء العميل فاتورة تفصيلية بالتكلفة
-                  قبل البدء في أي صيانة.
+                  بعد الفحص الدقيق وتحديد العطل بدقة، بنوضح لك التكلفة كاملة
+                  مسبقاً حسب نوع القطعة أو العطل (باك لايت، ماذر بورد، أو
+                  تيكون)، ومفيش أي تنفيذ بيتم غير بموافقتك.
                 </p>
               </div>
             </div>
@@ -1078,15 +1029,16 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: ما هي المناطق التي تغطيها خدمة الصيانة؟"
+                aria-label="سؤال: هل الشاشة بتتصلح في البيت ولا لازم تتنقل للمركز؟"
               >
-                <span>ما هي المناطق التي تغطيها خدمة الصيانة؟</span>
+                <span>هل الشاشة بتتصلح في البيت ولا لازم تتنقل للمركز؟</span>
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  نغطي جميع المحافظات والمناطق في جمهورية مصر العربية من خلال
-                  فريق فنيين محترفين وجهات صيانة متنقلة تصلك أينما كنت.
+                  أغلب أعطال الإضاءة والباور والسوفت وير بتتصلح في المنزل في نفس
+                  الزيارة، وبننقل الشاشة للمركز فقط في الحالات اللي تحتاج
+                  تجهيزات معملية أو اختبار طويل.
                 </p>
               </div>
             </div>
@@ -1094,16 +1046,15 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: كم يستغرق إصلاح الشاشة؟"
+                aria-label="سؤال: إيه مدة الضمان بعد استلام الشاشة؟"
               >
-                <span>كم يستغرق إصلاح الشاشة؟</span>
+                <span>إيه مدة الضمان بعد استلام الشاشة؟</span>
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  معظم الأعطال البسيطة وأعطال الإضاءة (الباك لايت) يتم إصلاحها
-                  في منزل العميلة خلال أقل من ساعة إلى ساعتين. الأعطال المعقدة
-                  قد تستغرق يوماً أو يومين في المركز.
+                  تحصل على ضمان مكتوب ومعتمد يصل إلى 12 شهراً على قطع الغيار
+                  المستبدلة وأعمال الإصلاح المنفذة داخل المركز أو المنزل.
                 </p>
               </div>
             </div>
@@ -1111,15 +1062,16 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: هل تقدمون ضمان على الصيانة؟"
+                aria-label="سؤال: إزاي أحجز فني أو أتابع طلب الصيانة؟"
               >
-                <span>هل تقدمون ضمان على الصيانة؟</span>
+                <span>إزاي أحجز فني أو أتابع طلب الصيانة؟</span>
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  نعم، نقدم ضماناً حقيقياً وموثقاً يصل إلى 12 شهراً على قطع
-                  الغيار الأصلية المستبدلة وأعمال الصيانة التي تم إنجازها.
+                  تقدر تحجز مباشرة عبر الخط الساخن 19580 أو واتساب على
+                  01289966660 مع ذكر الماركة والمقاس ونوع العطل لتحديد أقرب موعد
+                  متاح.
                 </p>
               </div>
             </div>
@@ -1127,17 +1079,16 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: ما الفرق بين شاشة LED وشاشة LCD؟"
+                aria-label="سؤال: إيه الفرق العملي بين شاشات QLED وOLED وLED؟"
               >
-                <span>ما الفرق بين شاشة LED وشاشة LCD؟</span>
+                <span>إيه الفرق العملي بين شاشات QLED وOLED وLED؟</span>
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  الشاشتان تعتمدان على تقنية الكريستال السائل، لكن شاشات LED
-                  تستخدم إضاءة خلفية تعتمد على الدايودات المضيئة (LEDs) مما
-                  يجعلها أنحف، توفّر في الكهرباء، وذات جودة صورة أعلى مقارنة بـ
-                  LCD.
+                  شاشات LED وQLED تعتمد على إضاءة خلفية لرفع السطوع والألوان،
+                  بينما OLED تعتمد على بيكسلات ذاتية الإضاءة بتباين عالٍ، وكل
+                  تقنية ليها أسلوب فحص وقطع غيار مخصصة.
                 </p>
               </div>
             </div>
@@ -1145,16 +1096,16 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: شاشتي فيها خطوط على الشاشة، ما السبب؟"
+                aria-label="سؤال: ظهور خطوط ملونة أو رفيعة على الشاشة معناه إيه؟"
               >
-                <span>شاشتي فيها خطوط على الشاشة، ما السبب؟</span>
+                <span>ظهور خطوط ملونة أو رفيعة على الشاشة معناه إيه؟</span>
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  ظهور الخطوط الرأسية أو الأفقية غالباً ما يكون ناتجاً عن مشكلة
-                  في كابلات التوصيل الداخلية (LVDS)، أو تلف في الفلاتة الخاصة
-                  بالبانل، ويلزم فحصها فنياً لتحديد ما إذا كانت قابلة للإصلاح.
+                  السبب غالباً بيكون خلل في كابل الإشارة، أو مشكلة في كارت
+                  التيكون، أو تلف في فلاتات البانل، والفحص الفني هو اللي بيحسم
+                  إمكانية الإصلاح من عدمه.
                 </p>
               </div>
             </div>
@@ -1162,16 +1113,16 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: الشاشة فيها صوت بس مفيش صورة، إيه المشكلة؟"
+                aria-label="سؤال: الشاشة شغالة صوت بس والصورة سوداء.. أعمل إيه؟"
               >
-                <span>الشاشة فيها صوت بس مفيش صورة، إيه المشكلة؟</span>
+                <span>الشاشة شغالة صوت بس والصورة سوداء.. أعمل إيه؟</span>
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  هذه العلامة تدل بنسبة كبيرة على تلف إضاءة الشاشة الخلفية
-                  (الباك لايت - Backlight) أو عطل في دائرة الـ Inverter بداخل
-                  الشاشة، ويتم إصلاحها أو تغيير لمبات الليد في المنزل.
+                  افصل الكهرباء عن الشاشة لبضع دقائق وجرّب كشاف موبايل قريب من
+                  السطح؛ لو ظهر خيال للصورة فالعطل غالباً في مساطر الليد أو
+                  دائرة التغذية الخاصة بيها.
                 </p>
               </div>
             </div>
@@ -1179,16 +1130,18 @@
             <div class="faq-item">
               <button
                 class="faq-question"
-                aria-label="سؤال: هل يمكن إصلاح شاشة سامسونج سمارت في المنزل؟"
+                aria-label="سؤال: هل بتصلحوا مشاكل السوفت وير والواي فاي في الشاشات السمارت؟"
               >
-                <span>هل يمكن إصلاح شاشة سامسونج سمارت في المنزل؟</span>
+                <span
+                  >هل بتصلحوا مشاكل السوفت وير والواي فاي في الشاشات
+                  السمارت؟</span
+                >
                 <i class="fa-solid fa-chevron-down faq-icon"></i>
               </button>
               <div class="faq-answer">
                 <p>
-                  نعم، نوفر خدمة الإصلاح الفوري بالمنزل لجميع ماركات الشاشات
-                  السمارت بما فيها سامسونج، إلا في حالات نادرة تستدعي نقل الشاشة
-                  للمركز.
+                  نعم، نعالج أعطال التهنيج والوقوف على الشعار وفصل الواي فاي أو
+                  تأخر التطبيقات، مع الحفاظ على استقرار النظام قدر الإمكان.
                 </p>
               </div>
             </div>
@@ -1199,10 +1152,10 @@
       <!-- CTA Section -->
       <section class="cta-section">
         <div class="container-custom cta-content">
-          <h2 class="cta-title">شاشتك محتاجة صيانة؟ اتصل بينا دلوقتي!</h2>
+          <h2 class="cta-title">ابدأ بلاغ العطل وحدد موعد الفحص</h2>
           <p class="cta-desc">
-            فريقنا المتخصص جاهز لخدمتك على مدار الساعة. اتصل الآن واحصل على خصم
-            خاص للعملاء الجدد.
+            سجّل موديل الشاشة ووصف المشكلة عبر الواتساب أو الخط الساخن لتنسيق
+            أقرب زيارة.
           </p>
 
           <div class="cta-actions">
@@ -1266,12 +1219,6 @@
                 <i class="fa-solid fa-envelope"></i> info@almoatamed-group.com
               </a>
             </li>
-            <li>
-              <a href="#" class="time-link" aria-label="مواعيد العمل">
-                <i class="fa-solid fa-clock"></i> السبت - الخميس: 9 صباحاً - 10
-                مساءً
-              </a>
-            </li>
           </ul>
         </div>
 
@@ -1321,13 +1268,13 @@
             </li>
             <li>
               <a href="مناطق-الخدمة/"
-                ><i class="fa-solid fa-angle-left"></i> مناطق الخدمة</a
+                ><i class="fa-solid fa-angle-left"></i> المحافظات</a
               >
             </li>
             <li>
               <a href="الاعطال-الشائعة/"
-                ><i class="fa-solid fa-angle-left"></i> الاعطال الشائعة</a
-              >
+                ><i class="fa-solid fa-angle-left"></i> موسوعة الأعطال
+              </a>
             </li>
             <li>
               <a href="المدونة/"

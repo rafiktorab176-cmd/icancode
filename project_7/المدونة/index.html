@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+    <link rel="stylesheet" href="./anti-copy.css" />
+    <script src="./anti-copy.js" defer></script>
     <!-- ================================================================= -->
     <!-- 1. المقتطفات والعناوين الجذابة لجوجل (SEO Meta Tags)               -->
     <!-- ================================================================= -->
@@ -132,40 +133,9 @@
     </script>
   </head>
   <body>
-    <!-- الشريط العلوي -->
-    <div class="top-bar">
-      <div class="container-custom">
-        <div class="top-bar-content">
-          <div class="info-group">
-            <span class="time-info">
-              <i class="fa-regular fa-clock"></i>
-              السبت - الخميس: 9 صباحاً - 10 مساءً
-            </span>
-          </div>
-          <div class="info-group">
-            <span class="location-info">
-              <i class="fa-solid fa-location-dot"></i>
-              نغطي جميع المحافظات
-            </span>
-            <a
-              href="https://www.facebook.com/lgg.19580/"
-              class="social-link"
-              aria-label="فيسبوك"
-            >
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- الشريط الرئيسي -->
-    <header class="main-header">
-      <div class="container-custom header-flex">
-        <button id="menuBtn" class="menu-toggle-btn" aria-label="فتح القائمة">
-          <i class="fa-solid fa-bars"></i>
-        </button>
-
+    <!-- الناف بار العائم المودرن -->
+    <header class="main-header nav-floating">
+      <div class="header-flex">
         <a href="../" class="logo-area">
           <img
             src="../assets/tv-.webp"
@@ -179,9 +149,10 @@
 
         <nav class="desktop-nav">
           <a href="../" class="nav-link">الرئيسية</a>
+
           <div class="dropdown-container">
             <span class="dropdown-toggle"
-              >أنواع الشاشات <i class="fa-solid fa-chevron-down text-xs"></i
+              >صيانة شاشات <i class="fa-solid fa-chevron-down text-xs"></i
             ></span>
             <div class="dropdown-menu">
               <a href="../صيانة-شاشات-led/">صيانة شاشات LED</a>
@@ -191,9 +162,10 @@
               <a href="../صيانة-شاشات-بلازما/">صيانة شاشات بلازما</a>
             </div>
           </div>
+
           <div class="dropdown-container">
             <span class="dropdown-toggle"
-              >الماركات <i class="fa-solid fa-chevron-down text-xs"></i
+              >صيانة الماركات <i class="fa-solid fa-chevron-down text-xs"></i
             ></span>
             <div class="dropdown-menu brands-menu">
               <a href="../سامسونج/">سامسونج</a>
@@ -211,22 +183,20 @@
               <a href="../هاير/">هاير</a>
             </div>
           </div>
-          <a href="../مناطق-الخدمة/" class="nav-link">مناطق الخدمة</a>
-          <a href="../الاعطال-الشائعة/" class="nav-link">الأعطال الشائعة</a>
+
+          <a href="../مناطق-الخدمة/" class="nav-link">المحافظات</a>
+          <a href="../الاعطال-الشائعة/" class="nav-link">موسوعة الأعطال</a>
           <a href="./" class="nav-link active">المدونة</a>
           <a href="../اتصل-بنا/" class="nav-link">اتصل بنا</a>
         </nav>
 
-        <div class="header-actions">
-          <a href="tel:19580" class="btn-hotline pulse-orange">
-            <i class="fa-solid fa-headset"></i>
-            <span>19580</span>
-          </a>
-          <a href="tel:01289966660" class="btn-phone pulse-blue">
-            <i class="fa-solid fa-phone"></i>
-            <span>01289966660</span>
-          </a>
-        </div>
+        <button
+          id="menuBtn"
+          class="menu-toggle-btn"
+          aria-label="فتح القائمة الرئيسية"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
     </header>
 
@@ -253,9 +223,10 @@
         <a href="../" class="drawer-link">
           <i class="fa-solid fa-house"></i> الرئيسية
         </a>
+
         <div class="drawer-dropdown">
           <button id="screensDropdownBtn" class="drawer-dropdown-btn">
-            <span><i class="fa-solid fa-tv"></i> أنواع الشاشات</span>
+            <span><i class="fa-solid fa-tv"></i> صيانة شاشات</span>
             <i id="screensArrow" class="fa-solid fa-chevron-down"></i>
           </button>
           <div id="screensSubMenu" class="drawer-submenu hidden">
@@ -269,7 +240,7 @@
 
         <div class="drawer-dropdown">
           <button id="brandsDropdownBtn" class="drawer-dropdown-btn">
-            <span><i class="fa-solid fa-tags"></i> الماركات</span>
+            <span><i class="fa-solid fa-tags"></i> صيانة الماركات</span>
             <i id="brandsArrow" class="fa-solid fa-chevron-down"></i>
           </button>
           <div id="brandsSubMenu" class="drawer-submenu hidden scrollable">
@@ -290,10 +261,10 @@
         </div>
 
         <a href="../مناطق-الخدمة/" class="drawer-link"
-          ><i class="fa-solid fa-map-location-dot"></i> مناطق الخدمة</a
+          ><i class="fa-solid fa-map-location-dot"></i> المحافظات</a
         >
         <a href="../الاعطال-الشائعة/" class="drawer-link"
-          ><i class="fa-solid fa-screwdriver-wrench"></i> الأعطال الشائعة</a
+          ><i class="fa-solid fa-screwdriver-wrench"></i> موسوعة الأعطال</a
         >
         <a href="../المدونة/" class="drawer-link main-color active"
           ><i class="fa-solid fa-blog"></i> المدونة</a
@@ -376,7 +347,7 @@
       </div>
     </section>
 
-    <!-- قسم مقالات المدونة (بدون تنسيقات مضمنة معقدة، الاعتماد على CSS) -->
+    <!-- قسم مقالات المدونة -->
     <section
       class="blog-section"
       style="padding: 60px 0; background-color: #f9f9f9"
@@ -561,8 +532,9 @@
             </li>
           </ul>
         </div>
+
         <div class="footer-col">
-          <h3>خدماتنا</h3>
+          <h3>صيانة شاشات</h3>
           <ul class="footer-links">
             <li>
               <a href="../صيانة-شاشات-led/"
@@ -589,8 +561,14 @@
                 ><i class="fa-solid fa-angle-left"></i> صيانة شاشات بلازما</a
               >
             </li>
+            <li>
+              <a href="../سامسونج/"
+                ><i class="fa-solid fa-angle-left"></i> صيانة الماركات</a
+              >
+            </li>
           </ul>
         </div>
+
         <div class="footer-col">
           <h3>روابط سريعة</h3>
           <ul class="footer-links">
@@ -604,12 +582,12 @@
             </li>
             <li>
               <a href="../مناطق-الخدمة/"
-                ><i class="fa-solid fa-angle-left"></i> مناطق الخدمة</a
+                ><i class="fa-solid fa-angle-left"></i> المحافظات</a
               >
             </li>
             <li>
               <a href="../الاعطال-الشائعة/"
-                ><i class="fa-solid fa-angle-left"></i> الاعطال الشائعة</a
+                ><i class="fa-solid fa-angle-left"></i> موسوعة الأعطال</a
               >
             </li>
             <li>
@@ -624,6 +602,7 @@
             </li>
           </ul>
         </div>
+
         <div class="footer-col brand-col">
           <div class="footer-logo-area">
             <img
@@ -650,6 +629,7 @@
           </div>
         </div>
       </div>
+
       <div class="footer-bottom">
         <div class="container-custom footer-bottom-flex">
           <p>©️ 2026 خبراء صيانة الشاشات. جميع الحقوق محفوظة.</p>

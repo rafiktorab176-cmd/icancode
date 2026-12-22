@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+    <link rel="stylesheet" href="./anti-copy.css" />
+    <script src="./anti-copy.js" defer></script>
     <!-- ================================================================= -->
     <!-- 1. المقتطفات والعناوين الجذابة لجوجل (SEO Meta Tags)               -->
     <!-- ================================================================= -->
@@ -55,20 +56,16 @@
     <!-- ================================================================= -->
     <!-- 3. الأيقونات والملفات الخارجية (Favicons & Stylesheets)            -->
     <!-- ================================================================= -->
-    <!-- أيقونة المتصفح في الـ URL -->
     <link
       rel="icon"
       type="image/png"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/svgs/solid/tv.svg"
     />
     <link rel="icon" type="image/png" href="../assets/tv-.webp" />
-    <!-- FontAwesome للأيقونات -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-
-    <!-- ملف الـ CSS الخارجي -->
     <link rel="stylesheet" href="../style.css" />
 
     <!-- ================================================================= -->
@@ -78,7 +75,6 @@
       {
         "@context": "https://schema.org",
         "@graph": [
-          /* --- سكيما صفحة الاتصال والنشاط التجاري (ContactPage & LocalBusiness) --- */
           {
             "@type": "ContactPage",
             "@id": "https://screens-eg.com/اتصل-بنا#contactpage",
@@ -90,22 +86,19 @@
               "name": "مركز صيانة الشاشات",
               "image": "https://screens-eg.com/assets/19580-logo.png",
               "telephone": "+201289966660",
-              ,
               "address": {
                 "@type": "PostalAddress",
                 "addressCountry": "EG"
               },
               "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "+201000000000",
+                "telephone": "+201289966660",
                 "contactType": "Customer Service",
                 "areaServed": "EG",
                 "availableLanguage": "Arabic"
               }
             }
           },
-
-          /* --- سكيما التتبع (Breadcrumbs) --- */
           {
             "@type": "BreadcrumbList",
             "@id": "https://screens-eg.com/اتصل-بنا#breadcrumb",
@@ -124,8 +117,6 @@
               }
             ]
           },
-
-          /* --- سكيما أسئلة شائعة تخص التواصل والخدمة --- */
           {
             "@type": "FAQPage",
             "@id": "https://screens-eg.com/اتصل-بنا#faq",
@@ -153,42 +144,9 @@
     </script>
   </head>
   <body>
-    <!-- الشريط العلوي -->
-    <div class="top-bar">
-      <div class="container-custom">
-        <div class="top-bar-content">
-          <div class="info-group">
-            <span class="time-info">
-              <i class="fa-regular fa-clock"></i>
-              السبت - الخميس: 9 صباحاً - 10 مساءً
-            </span>
-          </div>
-          <div class="info-group">
-            <span class="location-info">
-              <i class="fa-solid fa-location-dot"></i>
-              نغطي جميع المحافظات
-            </span>
-            <a
-              href="https://www.facebook.com/lgg.19580/"
-              class="social-link"
-              aria-label="فيسبوك"
-            >
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- الشريط الرئيسي -->
-    <header class="main-header">
-      <div class="container-custom header-flex">
-        <!-- زر الهمبرجر للجوال فقط -->
-        <button id="menuBtn" class="menu-toggle-btn" aria-label="فتح القائمة">
-          <i class="fa-solid fa-bars"></i>
-        </button>
-
-        <!-- اللوجو (صورة) -->
+    <!-- الناف بار العائم المودرن -->
+    <header class="main-header nav-floating">
+      <div class="header-flex">
         <a href="../" class="logo-area">
           <img
             src="../assets/tv-.webp"
@@ -200,14 +158,12 @@
           </div>
         </a>
 
-        <!-- الروابط الرئيسية للشاشات الكبيرة -->
         <nav class="desktop-nav">
           <a href="../" class="nav-link">الرئيسية</a>
 
-          <!-- أنواع الشاشات -->
           <div class="dropdown-container">
             <span class="dropdown-toggle"
-              >أنواع الشاشات <i class="fa-solid fa-chevron-down text-xs"></i
+              >صيانة شاشات <i class="fa-solid fa-chevron-down text-xs"></i
             ></span>
             <div class="dropdown-menu">
               <a href="../صيانة-شاشات-led/">صيانة شاشات LED</a>
@@ -218,10 +174,9 @@
             </div>
           </div>
 
-          <!-- الماركات -->
           <div class="dropdown-container">
             <span class="dropdown-toggle"
-              >الماركات <i class="fa-solid fa-chevron-down text-xs"></i
+              >صيانة الماركات <i class="fa-solid fa-chevron-down text-xs"></i
             ></span>
             <div class="dropdown-menu brands-menu">
               <a href="../سامسونج/">سامسونج</a>
@@ -239,30 +194,25 @@
               <a href="../هاير/">هاير</a>
             </div>
           </div>
-          <a href="../مناطق-الخدمة/" class="nav-link">مناطق الخدمة</a>
-          <a href="../الاعطال-الشائعة/" class="nav-link">الأعطال الشائعة</a>
+
+          <a href="../مناطق-الخدمة/" class="nav-link">المحافظات</a>
+          <a href="../الاعطال-الشائعة/" class="nav-link">موسوعة الأعطال</a>
           <a href="../المدونة/" class="nav-link">المدونة</a>
           <a href="./" class="nav-link active">اتصل بنا</a>
         </nav>
 
-        <!-- أزرار الخط الساخن والاتصال -->
-        <div class="header-actions">
-          <a href="tel:19580" class="btn-hotline pulse-orange">
-            <i class="fa-solid fa-headset"></i>
-            <span>19580</span>
-          </a>
-          <a href="tel:01289966660" class="btn-phone pulse-blue">
-            <i class="fa-solid fa-phone"></i>
-            <span>01289966660</span>
-          </a>
-        </div>
+        <button
+          id="menuBtn"
+          class="menu-toggle-btn"
+          aria-label="فتح القائمة الرئيسية"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
     </header>
 
-    <!-- الخلفية المعتمة للقائمة الجانبية -->
     <div id="overlay" class="drawer-overlay"></div>
 
-    <!-- القائمة الجانبية للجوال -->
     <div id="mobileDrawer" class="mobile-drawer">
       <div class="drawer-header">
         <a href="../" class="logo-area">
@@ -285,10 +235,9 @@
           <i class="fa-solid fa-house"></i> الرئيسية
         </a>
 
-        <!-- أنواع الشاشات - موبايل -->
         <div class="drawer-dropdown">
           <button id="screensDropdownBtn" class="drawer-dropdown-btn">
-            <span><i class="fa-solid fa-tv"></i> أنواع الشاشات</span>
+            <span><i class="fa-solid fa-tv"></i> صيانة شاشات</span>
             <i id="screensArrow" class="fa-solid fa-chevron-down"></i>
           </button>
           <div id="screensSubMenu" class="drawer-submenu hidden">
@@ -300,10 +249,9 @@
           </div>
         </div>
 
-        <!-- الماركات - موبايل -->
         <div class="drawer-dropdown">
           <button id="brandsDropdownBtn" class="drawer-dropdown-btn">
-            <span><i class="fa-solid fa-tags"></i> الماركات</span>
+            <span><i class="fa-solid fa-tags"></i> صيانة الماركات</span>
             <i id="brandsArrow" class="fa-solid fa-chevron-down"></i>
           </button>
           <div id="brandsSubMenu" class="drawer-submenu hidden scrollable">
@@ -324,15 +272,15 @@
         </div>
 
         <a href="../مناطق-الخدمة/" class="drawer-link"
-          ><i class="fa-solid fa-map-location-dot"></i> مناطق الخدمة</a
+          ><i class="fa-solid fa-map-location-dot"></i> المحافظات</a
         >
         <a href="../الاعطال-الشائعة/" class="drawer-link"
-          ><i class="fa-solid fa-screwdriver-wrench"></i> الأعطال الشائعة</a
+          ><i class="fa-solid fa-screwdriver-wrench"></i> موسوعة الأعطال</a
         >
-        <a href="../المدونة/" class="drawer-link main-color active"
+        <a href="../المدونة/" class="drawer-link"
           ><i class="fa-solid fa-blog"></i> المدونة</a
         >
-        <a href="../اتصل-بنا/" class="drawer-link"
+        <a href="../اتصل-بنا/" class="drawer-link main-color active"
           ><i class="fa-solid fa-envelope"></i> اتصل بنا</a
         >
       </div>
@@ -354,7 +302,6 @@
       </div>
     </div>
 
-    <!-- الأزرار العائمة -->
     <div class="floating-buttons">
       <a
         href="https://wa.me/201289966660"
@@ -368,7 +315,6 @@
       </a>
     </div>
 
-    <!-- رأس الصفحة الداخلية (Page Header / Breadcrumb) -->
     <section
       class="page-header-section"
       style="
@@ -412,7 +358,6 @@
       </div>
     </section>
 
-    <!-- قسم تفاصيل الاتصال ونموذج المراسلة -->
     <section
       class="contact-section"
       style="padding: 60px 0; background-color: #f9f9f9"
@@ -425,7 +370,6 @@
             gap: 30px;
           "
         >
-          <!-- بطاقات معلومات التواصل -->
           <div
             style="
               background: #fff;
@@ -611,7 +555,6 @@
             </ul>
           </div>
 
-          <!-- نموذج إرسال استفسار أو طلب صيانة -->
           <div
             style="
               background: #fff;
@@ -735,7 +678,6 @@
       </div>
     </section>
 
-    <!-- زر الصعود إلى أعلى الصفحة -->
     <button
       id="scrollTopBtn"
       class="scroll-top-btn"
@@ -744,7 +686,6 @@
       <i class="fa-solid fa-arrow-up"></i>
     </button>
 
-    <!-- القسم الأول: دعوة لاتخاذ إجراء (CTA Section) -->
     <section class="cta-section">
       <div class="container-custom cta-content">
         <h2 class="cta-title">شاشتك تواجه أي مشكلة فنية؟ اتصل بينا دلوقتي!</h2>
@@ -768,10 +709,8 @@
       </div>
     </section>
 
-    <!-- القسم الثاني: تذييل الصفحة (Footer Section) -->
     <footer class="main-footer">
       <div class="container-custom footer-grid">
-        <!-- العمود الأول: معلومات التواصل -->
         <div class="footer-col">
           <h3>تواصل معنا</h3>
           <ul class="footer-links">
@@ -812,9 +751,8 @@
           </ul>
         </div>
 
-        <!-- العمود الثاني: خدماتنا -->
         <div class="footer-col">
-          <h3>خدماتنا</h3>
+          <h3>صيانة شاشات</h3>
           <ul class="footer-links">
             <li>
               <a href="../صيانة-شاشات-led/"
@@ -841,10 +779,14 @@
                 ><i class="fa-solid fa-angle-left"></i> صيانة شاشات بلازما</a
               >
             </li>
+            <li>
+              <a href="../سامسونج/"
+                ><i class="fa-solid fa-angle-left"></i> صيانة الماركات</a
+              >
+            </li>
           </ul>
         </div>
 
-        <!-- العمود الثالث: روابط سريعة -->
         <div class="footer-col">
           <h3>روابط سريعة</h3>
           <ul class="footer-links">
@@ -858,12 +800,12 @@
             </li>
             <li>
               <a href="../مناطق-الخدمة/"
-                ><i class="fa-solid fa-angle-left"></i> مناطق الخدمة</a
+                ><i class="fa-solid fa-angle-left"></i> المحافظات</a
               >
             </li>
             <li>
               <a href="../الاعطال-الشائعة/"
-                ><i class="fa-solid fa-angle-left"></i> الاعطال الشائعة</a
+                ><i class="fa-solid fa-angle-left"></i> موسوعة الأعطال</a
               >
             </li>
             <li>
@@ -878,7 +820,7 @@
             </li>
           </ul>
         </div>
-        <!-- العمود الرابع: نبذة عن الشركة والشعار -->
+
         <div class="footer-col brand-col">
           <div class="footer-logo-area">
             <img
@@ -906,14 +848,14 @@
           </div>
         </div>
       </div>
-      <!-- حقوق النشر في الأسفل -->
+
       <div class="footer-bottom">
         <div class="container-custom footer-bottom-flex">
           <p>©️ 2026 خبراء صيانة الشاشات. جميع الحقوق محفوظة.</p>
         </div>
       </div>
     </footer>
-    <!-- ملف الـ JavaScript الخارجي -->
+
     <script src="../script.js"></script>
   </body>
 </html>
